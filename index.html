@@ -75,6 +75,41 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .facts b{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:2.8rem;color:var(--text);line-height:1.1}
 @media(max-width:860px){.side{position:static;display:block}.stage{flex-direction:column;align-items:center}.side.l{margin-bottom:-6px}.side.r{margin-top:-6px}.intro{grid-template-columns:1fr;gap:40px;margin-top:64px}.strip b{display:none}}
 
+/* badge hero */
+.hero2{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:48px;min-height:calc(100vh - 66px);padding:0 0 40px}
+.hl{text-align:right}.hr{text-align:left}
+.hl .label{display:block;margin-bottom:10px;font-size:.8rem;letter-spacing:.18em}
+.hname{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(3.6rem,8vw,7.2rem);line-height:.95;letter-spacing:-.04em;color:var(--text)}
+.hr .hname{font-style:italic}
+.hsub{color:var(--muted);font-size:1.12rem;margin-top:22px;line-height:1.6}
+.hr .explore{margin:30px 0 0;display:inline-block}
+.badge-wrap{position:relative;width:340px;margin-top:-66px;touch-action:none;user-select:none}
+.swing{width:100%;transform-origin:50% 0;cursor:grab}
+.swing:active{cursor:grabbing}
+.strap{width:44px;height:130px;margin:0 auto;background:repeating-linear-gradient(135deg,#4A1F24 0 6px,#5c2a30 6px 12px);border-radius:0 0 4px 4px;position:relative}
+.strap::after{content:"";position:absolute;left:-4px;right:-4px;bottom:-14px;height:20px;background:#8A6F66;border-radius:3px}
+.ring{width:22px;height:22px;border:4px solid #F9F6F1;border-radius:50%;margin:-2px auto -12px;position:relative;z-index:2;background:#4A1F24}
+.card3d{perspective:1400px}
+.cardin{position:relative;transition:transform .7s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.cardin.flip{transform:rotateY(180deg)}
+.face{background:var(--card);border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(74,31,36,.35),0 0 0 1px var(--line);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.face.back{position:absolute;inset:0;transform:rotateY(180deg);display:flex;flex-direction:column}
+.bhead{background:var(--text);color:var(--bg);padding:34px 26px 18px;display:flex;justify-content:space-between;font-size:.74rem;letter-spacing:.18em;font-weight:600;position:relative}
+.bhead::before{content:"";position:absolute;top:12px;left:50%;width:58px;height:9px;margin-left:-29px;border-radius:9px;background:var(--bg)}
+.bphoto{height:300px;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;position:relative}
+.bphoto::before{content:"";position:absolute;width:290px;height:290px;border-radius:50%;background:#E8DDCF;top:28px}
+.bphoto img{position:relative;height:290px;object-fit:contain;object-position:bottom}
+.binfo{padding:16px 26px 18px;border-top:1px solid var(--line)}
+.binfo h3{font-size:1.9rem;letter-spacing:-.02em}
+.binfo p{font-size:.85rem;color:var(--muted);font-weight:500;margin-top:2px}
+.bfoot{display:flex;justify-content:space-between;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:.66rem;letter-spacing:.16em;color:#B3A39C;font-weight:600}
+.bfoot b{color:var(--text);font-weight:600}
+.bback{flex:1;padding:22px 26px;display:flex;flex-direction:column;gap:14px;font-size:.9rem}
+.bback div{border-bottom:1px solid var(--line);padding-bottom:10px}
+.bback small{display:block;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--acc2);font-weight:600}
+@media(max-width:960px){.hero2{grid-template-columns:minmax(0,1fr);gap:28px;text-align:center;padding-top:24px;min-height:0}.badge-wrap{margin-top:0;max-width:100%}.hl,.hr{text-align:center}.badge-wrap{margin:0 auto;order:-1}.hl{order:0}.hr{order:1}}
+@media(max-width:400px){.badge-wrap,.swing{width:290px}.bphoto{height:250px}.bphoto img,.bphoto::before{height:240px;width:auto}.bphoto::before{width:240px}}
+
 /* marquee */
 .marq{border-block:1px solid var(--line);overflow:hidden;padding:22px 0;background:var(--bg2)}
 .marq div{display:flex;gap:48px;width:max-content;animation:mq 30s linear infinite;font-family:"Instrument Serif",Georgia,serif;font-size:1.5rem;font-weight:600;color:var(--muted);font-style:italic;font-weight:400}
@@ -350,19 +385,40 @@ footer .big{width:100%;font-family:"Instrument Serif",Georgia,serif;font-weight:
 <main>
 <div class="top" id="top">
   <div class="wrap">
-    <div class="strip"><span>Professional Portfolio</span><b>Data Analysis &middot; Business Analysis &middot; Project Management &middot; Supply Chain</b></div>
-    <h1 class="first">Hello, I&#39;m</h1>
-    <div class="stage">
-      <em class="side l">Gracela</em>
-      <div class="circle">
-        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
-        <span data-t="photo"></span>
-        <!-- FOTO: simpan file bernama foto.png (background transparan) di folder foto/, otomatis tampil di lingkaran -->
-        <img src="foto/foto.png" alt="Gracela Triana" onerror="this.remove()">
+    <div class="hero2">
+      <div class="hl">
+        <span class="label">Professional Portfolio</span>
+        <div class="hname">Gracela</div>
+        <p class="hsub">Data Analysis &middot; Business Analysis &middot;<br>Project Management</p>
       </div>
-      <em class="side r">Triana</em>
+      <div class="badge-wrap" id="badge">
+        <div class="swing" id="swing">
+          <div class="strap"></div><div class="ring"></div>
+          <div class="card3d"><div class="cardin" id="cardin">
+            <div class="face front">
+              <div class="bhead"><span>PORTFOLIO PASS</span><span>2026</span></div>
+              <div class="bphoto"><img src="foto/foto.png" alt="Gracela Triana" draggable="false" onerror="this.remove()"></div>
+              <div class="binfo"><h3>Gracela Triana</h3><p>DA &middot; BA &middot; Project Management</p>
+                <div class="bfoot"><span>DRAG TO SWING</span><b>CLICK TO FLIP &#8635;</b></div></div>
+            </div>
+            <div class="face back">
+              <div class="bhead"><span>PORTFOLIO PASS</span><span>2026</span></div>
+              <div class="bback">
+                <div><small>Study</small>Information Systems, BINUS<br>Business Intelligence</div>
+                <div><small>Experience</small>Data Analyst Intern<br>Kalbe Farma, 12 months</div>
+                <div><small>Based in</small>Jakarta, Indonesia</div>
+                <div><small>Contact</small>gracelatriana04049@gmail.com</div>
+              </div>
+            </div>
+          </div></div>
+        </div>
+      </div>
+      <div class="hr">
+        <div class="hname">Triana</div>
+        <p class="hsub">Turning data and problems into clear decisions and delivered projects.</p>
+        <a href="#tentang" class="explore" data-home>Explore profile &darr;</a>
+      </div>
     </div>
-    <a href="#tentang" class="explore" data-home>Explore profile &darr;</a>
 
     <div class="about" id="tentang" style="margin-top:96px">
       <div class="rv">
@@ -780,6 +836,16 @@ $$(".copy[data-c]").forEach(b=>b.onclick=async()=>{try{await navigator.clipboard
 
 setLang(detectLang(),false);
 route();
+</script>
+<script>
+(()=>{const sw=document.getElementById("swing"),ci=document.getElementById("cardin");if(!sw)return;
+let a=0,v=0,drag=false,moved=false,sx=0,sa=0;
+const loop=()=>{if(!drag){v+=-a*0.02;v*=0.96;a+=v}sw.style.transform=`rotate(${a}deg)`;requestAnimationFrame(loop)};loop();
+setTimeout(()=>{v=2.2},500);
+sw.addEventListener("pointerdown",e=>{drag=true;moved=false;sx=e.clientX;sa=a;sw.setPointerCapture(e.pointerId)});
+sw.addEventListener("pointermove",e=>{if(!drag)return;const d=e.clientX-sx;if(Math.abs(d)>4)moved=true;const n=Math.max(-35,Math.min(35,sa+d*0.12));v=n-a;a=n});
+sw.addEventListener("pointerup",()=>{drag=false;if(!moved)ci.classList.toggle("flip")});
+})();
 </script>
 </body>
 </html>
