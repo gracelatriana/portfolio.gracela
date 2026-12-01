@@ -27,8 +27,8 @@ section{padding:120px 0}
 .rv.in{opacity:1;transform:none}
 
 /* header */
-header{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(249,246,241,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;border-bottom:1px solid var(--text);max-width:1360px;padding:0 28px}
+header{position:fixed;top:0;left:0;right:0;z-index:20;border-bottom:1px solid var(--line);background:rgba(249,246,241,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;max-width:none;padding:0 clamp(24px,3vw,56px)}
 .brand{font-family:"Instrument Serif",Georgia,serif;color:var(--text);font-size:1.7rem;letter-spacing:-.01em}
 .menu{display:flex;align-items:center;gap:4px}
 .menu a{color:var(--text);font-size:.95rem;padding:6px 14px}
@@ -60,6 +60,9 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .side.l{left:3%}.side.r{right:3%}
 .explore{display:block;width:max-content;margin:20px auto 0;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 .explore:hover{color:var(--text)}
+.explore .arr{display:inline-block;margin-left:4px}
+.explore:hover .arr,.explore:focus .arr,.explore:active .arr{animation:bob .7s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
 .intro{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;margin-top:96px;padding-top:44px;border-top:1px solid var(--line);align-items:start}
 .pill{display:inline-flex;align-items:center;gap:10px;font-size:.85rem;color:var(--muted)}
 .pill i{width:8px;height:8px;border-radius:50%;background:#5E8B4A}
@@ -77,17 +80,17 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 @media(max-width:860px){.side{position:static;display:block}.stage{flex-direction:column;align-items:center}.side.l{margin-bottom:-6px}.side.r{margin-top:-6px}.intro{grid-template-columns:1fr;gap:40px;margin-top:64px}.strip b{display:none}}
 
 /* badge hero */
-.hero2{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:48px;min-height:calc(100vh - 66px);padding:0 0 40px}
+.hero2{width:min(1560px,94vw);position:relative;left:50%;transform:translateX(-50%);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:clamp(40px,4vw,80px);min-height:calc(100vh - 66px);padding:0 0 40px}
 .hl{text-align:right}.hr{text-align:left}
 .hl .label{display:block;margin-bottom:10px;font-size:.8rem;letter-spacing:.18em}
-.hname{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(3.6rem,8vw,7.2rem);line-height:.95;letter-spacing:-.04em;color:var(--text)}
+.hname{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(3.6rem,7.6vw,8.6rem);line-height:.95;letter-spacing:-.04em;color:var(--text)}
 .hr .hname{font-style:italic}
-.hsub{color:var(--muted);font-size:1.12rem;margin-top:22px;line-height:1.6}
+.hsub{color:var(--muted);font-size:clamp(1.05rem,1.2vw,1.3rem);margin-top:22px;line-height:1.6}
 .hr .explore{margin:30px 0 0;display:inline-block}
-.badge-wrap{position:relative;width:340px;margin-top:-66px;touch-action:none;user-select:none}
+.badge-wrap{position:relative;width:clamp(330px,24vw,420px);margin-top:-66px;touch-action:none;user-select:none}
 .swing{width:100%;transform-origin:50% 0;cursor:grab}
 .swing:active{cursor:grabbing}
-.strap{width:44px;height:130px;margin:0 auto;background:repeating-linear-gradient(135deg,#4A1F24 0 6px,#5c2a30 6px 12px);border-radius:0 0 4px 4px;position:relative}
+.strap{width:52px;height:clamp(130px,15vh,170px);margin:0 auto;background:repeating-linear-gradient(135deg,#4A1F24 0 6px,#5c2a30 6px 12px);border-radius:0 0 4px 4px;position:relative}
 .strap::after{content:"";position:absolute;left:-4px;right:-4px;bottom:-14px;height:20px;background:#8A6F66;border-radius:3px}
 .ring{width:22px;height:22px;border:4px solid #F9F6F1;border-radius:50%;margin:-2px auto -12px;position:relative;z-index:2;background:#4A1F24}
 .card3d{perspective:1400px}
@@ -97,19 +100,19 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .face.back{position:absolute;inset:0;transform:rotateY(180deg);display:flex;flex-direction:column}
 .bhead{background:var(--text);color:var(--bg);padding:34px 26px 18px;display:flex;justify-content:space-between;font-size:.74rem;letter-spacing:.18em;font-weight:600;position:relative}
 .bhead::before{content:"";position:absolute;top:12px;left:50%;width:58px;height:9px;margin-left:-29px;border-radius:9px;background:var(--bg)}
-.bphoto{height:300px;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;position:relative}
-.bphoto::before{content:"";position:absolute;width:290px;height:290px;border-radius:50%;background:#E8DDCF;top:28px}
-.bphoto img{position:relative;height:290px;object-fit:contain;object-position:bottom}
+.bphoto{height:clamp(290px,21vw,370px);display:flex;align-items:flex-end;justify-content:center;overflow:hidden;position:relative}
+.bphoto::before{content:"";position:absolute;width:86%;aspect-ratio:1;border-radius:50%;background:#E8DDCF;top:28px}
+.bphoto img{position:relative;height:96%;object-fit:contain;object-position:bottom}
 .binfo{padding:16px 26px 18px;border-top:1px solid var(--line)}
-.binfo h3{font-size:1.9rem;letter-spacing:-.02em}
+.binfo h3{font-size:2.1rem;letter-spacing:-.02em}
 .binfo p{font-size:.85rem;color:var(--muted);font-weight:500;margin-top:2px}
 .bfoot{display:flex;justify-content:space-between;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:.66rem;letter-spacing:.16em;color:#B3A39C;font-weight:600}
 .bfoot b{color:var(--text);font-weight:600}
 .bback{flex:1;padding:22px 26px;display:flex;flex-direction:column;gap:14px;font-size:.9rem}
 .bback div{border-bottom:1px solid var(--line);padding-bottom:10px}
 .bback small{display:block;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--acc2);font-weight:600}
-@media(max-width:960px){.hero2{grid-template-columns:minmax(0,1fr);gap:28px;text-align:center;padding-top:24px;min-height:0}.badge-wrap{margin-top:0;max-width:100%}.hl,.hr{text-align:center}.badge-wrap{margin:0 auto;order:-1}.hl{order:0}.hr{order:1}}
-@media(max-width:400px){.badge-wrap,.swing{width:290px}.bphoto{height:250px}.bphoto img,.bphoto::before{height:240px;width:auto}.bphoto::before{width:240px}}
+@media(max-width:960px){.hero2{width:auto;left:0;transform:none;grid-template-columns:minmax(0,1fr);gap:28px;text-align:center;padding-top:24px;min-height:0}.badge-wrap{margin-top:0;max-width:100%}.hl,.hr{text-align:center}.badge-wrap{margin:0 auto;order:-1}.hl{order:0}.hr{order:1}}
+@media(max-width:400px){.badge-wrap,.swing{width:290px}.bphoto{height:250px}}
 
 /* marquee */
 .marq{border-block:1px solid var(--line);overflow:hidden;padding:22px 0;background:var(--bg2)}
@@ -464,7 +467,7 @@ footer .big{width:100%;font-family:"Instrument Serif",Georgia,serif;font-weight:
       <div class="hr">
         <div class="hname">Triana</div>
         <p class="hsub">Turning data and problems into clear decisions and delivered projects.</p>
-        <a href="#tentang" class="explore" data-home>Explore profile &darr;</a>
+        <a href="#tentang" class="explore" data-home>Explore profile <span class="arr">&darr;</span></a>
       </div>
     </div>
 
@@ -909,12 +912,15 @@ route();
 </script>
 <script>
 (()=>{const sw=document.getElementById("swing"),ci=document.getElementById("cardin");if(!sw)return;
-let a=0,v=0,drag=false,moved=false,sx=0,sa=0;
-const loop=()=>{if(!drag){v+=-a*0.02;v*=0.96;a+=v}sw.style.transform=`rotate(${a}deg)`;requestAnimationFrame(loop)};loop();
-setTimeout(()=>{v=2.2},500);
-sw.addEventListener("pointerdown",e=>{drag=true;moved=false;sx=e.clientX;sa=a;sw.setPointerCapture(e.pointerId)});
-sw.addEventListener("pointermove",e=>{if(!drag)return;const d=e.clientX-sx;if(Math.abs(d)>4)moved=true;const n=Math.max(-35,Math.min(35,sa+d*0.12));v=n-a;a=n});
-sw.addEventListener("pointerup",()=>{drag=false;if(!moved)ci.classList.toggle("flip")});
+let a=0,v=0,drag=false,moved=false,px=0,py=0,last=0,lt=0,sx=0,sy=0;
+const R=Math.PI/180;
+const loop=()=>{if(!drag){v+=-Math.sin(a*R)*0.9;v*=0.985;a+=v}sw.style.transform=`rotate(${a}deg)`;requestAnimationFrame(loop)};loop();
+setTimeout(()=>{v=1.6},500);
+const ang=e=>{const d=Math.atan2(e.clientX-px,e.clientY-py)/R;return -Math.max(-70,Math.min(70,d))};
+sw.addEventListener("pointerdown",e=>{const r=sw.getBoundingClientRect();px=r.left+r.width/2;py=r.top-4;drag=true;moved=false;sx=e.clientX;sy=e.clientY;last=a;lt=performance.now();sw.setPointerCapture(e.pointerId);e.preventDefault()});
+sw.addEventListener("pointermove",e=>{if(!drag)return;if(Math.hypot(e.clientX-sx,e.clientY-sy)>5)moved=true;if(!moved)return;const n=ang(e),t=performance.now();v=(n-last)/Math.max(1,(t-lt)/16);last=a=n;lt=t});
+const end=()=>{if(!drag)return;drag=false;v=Math.max(-12,Math.min(12,v));if(!moved)ci.classList.toggle("flip")};
+sw.addEventListener("pointerup",end);sw.addEventListener("pointercancel",end);
 })();
 </script>
 </body>
