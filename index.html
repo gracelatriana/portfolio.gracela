@@ -109,16 +109,17 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .bfoot{display:flex;justify-content:space-between;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:.66rem;letter-spacing:.16em;color:#B3A39C;font-weight:600}
 .bfoot b{color:var(--text);font-weight:600}
 .face.back{background:#4A1F24;color:#F9F6F1}
-.bk{flex:1;display:flex;flex-direction:column;padding:22px 26px 20px}
-.bkslot{width:58px;height:9px;border-radius:9px;background:#F9F6F1;margin:0 auto 26px}
+.bk{flex:1;display:flex;flex-direction:column;padding:18px 24px 16px;min-height:0}
+.bkslot{width:58px;height:9px;border-radius:9px;background:#F9F6F1;margin:0 auto 18px}
 .bklab{font-size:.68rem;letter-spacing:.2em;color:#D9BFB6;font-weight:500}
-.bkname{font-family:"Instrument Serif",Georgia,serif;font-size:2.1rem;line-height:1.1;margin:6px 0 16px;color:#F9F6F1}
-.bkbox{border:1px solid rgba(249,246,241,.28);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;font-size:.95rem;font-weight:500;line-height:1.4;color:#F9F6F1}
+.bkname{font-family:"Instrument Serif",Georgia,serif;font-size:1.9rem;line-height:1.1;margin:4px 0 12px;color:#F9F6F1}
+.bkbox{border:1px solid rgba(249,246,241,.28);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;font-size:.88rem;font-weight:500;line-height:1.35;color:#F9F6F1}
 .bkbox small{display:block;font-size:.66rem;letter-spacing:.16em;color:#D9BFB6;font-weight:500;margin-bottom:2px}
-.bkbar{height:34px;margin-top:auto;background:repeating-linear-gradient(90deg,rgba(249,246,241,.7) 0 3px,transparent 3px 7px,rgba(249,246,241,.4) 7px 9px,transparent 9px 14px);opacity:.8}
-.bkfoot{display:flex;justify-content:space-between;margin-top:10px;font-size:.64rem;letter-spacing:.14em;font-weight:600;opacity:.85}
+.bkbar{height:26px;margin-top:auto;background:repeating-linear-gradient(90deg,rgba(249,246,241,.7) 0 3px,transparent 3px 7px,rgba(249,246,241,.4) 7px 9px,transparent 9px 14px);opacity:.8}
+.bkfoot{display:flex;justify-content:space-between;margin-top:auto;padding-top:10px;font-size:.64rem;letter-spacing:.14em;font-weight:600;opacity:.85}
 .bkfoot b{font-weight:700}
-@media(max-height:820px){.bkbar{display:none}}
+@media(max-height:900px){.bkbar{display:none}}
+.bkbar+.bkfoot{margin-top:8px}
 .bback{flex:1;padding:22px 26px;display:flex;flex-direction:column;gap:14px;font-size:.9rem}
 .bback div{border-bottom:1px solid var(--line);padding-bottom:10px}
 .bback small{display:block;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--acc2);font-weight:600}
@@ -163,6 +164,15 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .pcbtn{border:1.5px solid var(--text);border-radius:999px;padding:8px 18px;font-weight:600;font-size:.9rem;white-space:nowrap}
 .pcbtn.solid,.pcbtn:hover{background:var(--text);color:var(--bg)}
 @media(max-width:560px){.pcimg{height:220px;margin:18px 18px 0}.pcbody{padding:18px}}
+
+/* tools v2: maroon category panel */
+#keahlian .skills{display:flex;flex-direction:column;gap:18px}
+#keahlian .skrow{grid-template-columns:minmax(260px,30%) 1fr;gap:0;padding:0;overflow:hidden;align-items:stretch;border-radius:22px;margin:0}
+#keahlian .skrow>div:first-child{background:var(--text);color:var(--bg);padding:26px 30px;display:flex;flex-direction:column;justify-content:center}
+#keahlian .skrow .cat{color:#D9BFB6;font-weight:600}
+#keahlian .skrow h3{color:var(--bg)}
+#keahlian .chips{justify-content:flex-start;padding:22px 26px;align-content:center}
+@media(max-width:900px){#keahlian .skrow{grid-template-columns:1fr}}
 /* professional expertise */
 .exs{padding-top:70px}
 .exs .wrap{max-width:1500px}
@@ -542,7 +552,7 @@ footer .big{width:100%;font-family:"Instrument Serif",Georgia,serif;font-weight:
                 <div class="bkbox">
                   <div><small>EDUCATION</small>Information Systems · BINUS<br>Business Intelligence · GPA 3.67</div>
                   <div><small>FOCUS</small>Data Analysis, Business Analysis &amp; Project Management</div>
-                  <div><small>HIGHLIGHTS</small>12-month intern at Kalbe Farma · ICIC 2026 paper · GIBCC Top 10 · AgriNexa Top 30 BINUS Business Idea</div>
+                  <div><small>HIGHLIGHTS</small>12-month intern at Kalbe Farma · ICIC 2026 paper · GIBCC Top 10 · AgriNexa Top 30</div>
                   <div><small>BASED IN</small>Jakarta, Indonesia</div>
                 </div>
                 <div class="bkbar" aria-hidden="true"></div>
@@ -616,7 +626,7 @@ footer .big{width:100%;font-family:"Instrument Serif",Georgia,serif;font-weight:
 
 <section id="keahlian">
   <div class="wrap">
-    <div class="rv"><div class="label" data-t="sk_label"></div><h2 class="sk-h" data-t="sk_h"></h2><p class="sk-sub" data-t="sk_sub"></p></div>
+    <div class="exhead rv"><h2 data-t="sk_h"></h2><p data-t="sk_sub"></p></div>
     <div class="skills rv" id="skills"></div>
     <a href="#proyek" class="sk-more" data-home data-t="sk_more"></a>
   </div>
@@ -717,8 +727,8 @@ const T={
  i_loc:{id:"Lokasi",en:"Location"},i_loc_v:{id:"Jakarta",en:"Jakarta"},
  i_lang:{id:"Bahasa",en:"Languages"},i_lang_v:{id:"Indonesia (native), Inggris (intermediate)",en:"Indonesian (native), English (intermediate)"},
  i_avail:{id:"Ketersediaan",en:"Availability"},i_avail_v:{id:"Magang di Kalbe Farma sampai Januari 2027",en:"Interning at Kalbe Farma until January 2027"},
- sk_label:{id:"Keahlian",en:"Skills"},sk_h:{id:"Tools & Metode",en:"Tools & Methods"},
- sk_sub:{id:"Tools dan metode yang saya gunakan untuk analisis data, business intelligence, analisis bisnis, dan manajemen proyek.",en:"Tools and methods I use across data analysis, business intelligence, business analysis, and project management."},
+ sk_label:{id:"Keahlian",en:"Skills"},sk_h:{id:"Tools & Teknologi",en:"Tools & Technologies"},
+ sk_sub:{id:"Tools yang saya gunakan untuk analisis data, business intelligence, analisis bisnis, dan manajemen proyek.",en:"Tools and methods I use across data analysis, business intelligence, business analysis, and project management."},
  cat:{id:"Kategori",en:"Category"},tools_n:"tools",sk_more:{id:"Lihat proyek pilihan ↓",en:"Explore selected projects ↓"},
  adv:{id:"Mahir",en:"Advanced"},mid:{id:"Menengah",en:"Intermediate"},
  proj_h:{id:"Studi kasus pilihan",en:"Selected case studies"},all:{id:"Semua",en:"All"},
@@ -1034,6 +1044,8 @@ sw.addEventListener("pointerdown",e=>{const r=sw.getBoundingClientRect();px=r.le
 sw.addEventListener("pointermove",e=>{if(!drag)return;if(Math.hypot(e.clientX-sx,e.clientY-sy)>5)moved=true;if(!moved)return;const n=ang(e),t=performance.now();v=(n-last)/Math.max(1,(t-lt)/16);last=a=n;lt=t});
 const end=()=>{if(!drag)return;drag=false;v=Math.max(-12,Math.min(12,v));if(!moved)ci.classList.toggle("flip")};
 sw.addEventListener("pointerup",end);sw.addEventListener("pointercancel",end);
+let nudgeT=0;sw.addEventListener("pointerenter",e=>{if(drag)return;const r=sw.getBoundingClientRect();v+=(e.clientX<r.left+r.width/2?-1:1)*2.2});
+sw.addEventListener("pointermove",e=>{if(drag||e.pointerType!=="mouse")return;const t=performance.now();if(t-nudgeT<60)return;nudgeT=t;v+=Math.max(-1.2,Math.min(1.2,-e.movementX*0.08))});
 })();
 </script>
 </body>
