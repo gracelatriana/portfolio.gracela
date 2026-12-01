@@ -12,12 +12,12 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.7;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.1;letter-spacing:-.02em}
 h1{font-size:clamp(3rem,9vw,7rem);letter-spacing:-.045em}
-h2{font-size:clamp(2rem,5vw,3.4rem);letter-spacing:-.035em}
+h2{font-size:clamp(2.6rem,4.6vw,4rem);letter-spacing:-.035em}
 h3{font-size:1.25rem}
 a{color:var(--acc);text-decoration:none}
 .num{font-family:"Instrument Serif",Georgia,serif;font-variant-numeric:tabular-nums;font-weight:700}
 .wrap{max-width:1500px;margin:0 auto;padding:0 clamp(20px,2.2vw,36px)}
-section{padding:120px 0}
+section{padding:90px 0}
 @media(max-width:760px){section{padding:80px 0}}
 .label{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--acc2);font-weight:500}
 
@@ -190,14 +190,14 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 @media(max-width:900px){.about{grid-template-columns:1fr;gap:40px}.about .info{grid-template-columns:1fr 1fr}.acard{padding:28px}}
 
 /* skills (tools rows) */
-.sk-h{font-size:clamp(3.2rem,8vw,6.5rem);line-height:1;margin:14px 0 18px}
+.sk-h{font-size:clamp(3rem,5.4vw,4.6rem);line-height:1;margin:14px 0 18px}
 .sk-sub{color:var(--muted);font-size:1.1rem;margin-bottom:48px}
 .skills{display:flex;flex-direction:column;gap:28px}
-.skrow{display:grid;grid-template-columns:minmax(220px,1fr) 2.4fr;gap:32px;align-items:center;background:#F3ECE3;border:1px solid var(--line);border-radius:22px;padding:36px 32px}
+.skrow{display:grid;grid-template-columns:minmax(220px,1fr) 2.4fr;gap:32px;align-items:center;background:#F3ECE3;border:1px solid var(--line);border-radius:22px;padding:24px 28px}
 .skrow .cat{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:500}
-.skrow h3{font-size:clamp(1.7rem,2.4vw,2.1rem);line-height:1.15;margin-top:6px}
-.chips{display:flex;flex-wrap:wrap;gap:14px;justify-content:flex-end}
-.chip{display:inline-flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 20px;font-size:1.02rem;font-weight:500;color:var(--text);box-shadow:0 1px 2px rgba(74,31,36,.05);transition:transform .25s,box-shadow .25s}
+.skrow h3{font-size:clamp(1.4rem,1.8vw,1.7rem);line-height:1.15;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+.chip{display:inline-flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:9px 16px;font-size:.95rem;font-weight:500;color:var(--text);box-shadow:0 1px 2px rgba(74,31,36,.05);transition:transform .25s,box-shadow .25s}
 .chip:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(74,31,36,.12)}
 .chip img{width:26px;height:26px;object-fit:contain}
 .chip .ini{width:28px;height:28px;border-radius:8px;background:var(--text);color:var(--bg);display:inline-flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:600;letter-spacing:.02em}
@@ -372,19 +372,19 @@ body.case-open #case{display:block}
 .pn small{display:block;color:var(--muted);font-size:.78rem}
 
 /* experience cards */
-.xp-h{font-size:clamp(3.2rem,8vw,6.5rem);line-height:1;margin:14px 0 18px}
-.xp-sub{color:var(--muted);font-size:1.1rem;margin-bottom:48px}
-.xp{display:grid;grid-template-columns:1fr 1fr;gap:40px}
-.xp article{background:#F3ECE3;border:1px solid var(--line);border-radius:22px;padding:44px 44px 40px;transition:transform .3s,box-shadow .3s}
+.xp-h{font-size:clamp(3rem,5.4vw,4.6rem);line-height:1;margin:14px 0 18px}
+.xp-sub{color:var(--muted);font-size:1rem;margin-bottom:48px}
+.xp{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.xp article{background:#F3ECE3;border:1px solid var(--line);border-radius:22px;padding:26px 28px 24px;transition:transform .3s,box-shadow .3s}
 .xp article:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(74,31,36,.1)}
 .xp .top-row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.xp time{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text);font-weight:500}
-.xp .type{font-size:.85rem;border:1px solid var(--text);border-radius:999px;padding:2px 14px;color:var(--text)}
-.xp h3{font-size:clamp(2rem,3vw,2.6rem);margin-top:18px;line-height:1.1}
-.xp .org{color:var(--acc2);font-size:1.3rem;margin:4px 0 22px}
+.xp time{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text);font-weight:500}
+.xp .type{font-size:.76rem;border:1px solid var(--text);border-radius:999px;padding:2px 14px;color:var(--text)}
+.xp h3{font-size:clamp(1.45rem,1.9vw,1.75rem);margin-top:12px;line-height:1.1}
+.xp .org{color:var(--acc2);font-size:1rem;margin:2px 0 12px}
 .xp ul{list-style:none}
-.xp li{position:relative;padding:6px 0 6px 26px;color:var(--text);font-size:1.05rem}
-.xp li::before{content:"";position:absolute;left:4px;top:16px;width:6px;height:6px;border-radius:50%;background:#C9B8A6}
+.xp li{position:relative;padding:3px 0 3px 22px;color:var(--text);font-size:.92rem;line-height:1.6}
+.xp li::before{content:"";position:absolute;left:4px;top:12px;width:6px;height:6px;border-radius:50%;background:#C9B8A6}
 .xp-more{display:block;text-align:right;margin-top:44px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 .certs{margin-top:96px}
 .certs h3{font-size:1.8rem;margin-bottom:20px}
@@ -429,7 +429,7 @@ input:focus,textarea:focus{outline:none;border-color:var(--acc)}
 .ct::before{content:"";position:absolute;width:1100px;height:1100px;border-radius:50%;background:#5A3830;right:-420px;top:60px;pointer-events:none}
 .ct .wrap{position:relative}
 .ct-label{font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;color:#C9B2A4}
-.ct-h{font-size:clamp(3rem,8vw,6.4rem);line-height:1;color:#F9F6F1;margin:28px 0 72px}
+.ct-h{font-size:clamp(3rem,5.4vw,4.6rem);line-height:1;color:#F9F6F1;margin:28px 0 72px}
 .ct-p{max-width:860px;font-size:1.2rem;line-height:1.7;color:#F1E6DC}
 .ct-links{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:1000px;margin:72px 0 88px}
 .ct-links a{display:flex;justify-content:space-between;align-items:center;gap:16px;border:1.5px solid #F1E6DC;border-radius:999px;padding:20px 36px;color:#F9F6F1;font-size:1.15rem;font-weight:500;transition:background .25s,color .25s}
@@ -465,6 +465,7 @@ footer .big{width:100%;font-family:"Instrument Serif",Georgia,serif;font-weight:
     <nav class="menu" id="menu">
       <a href="#tentang" class="nfirst" data-home data-t="nav_about"></a>
       <a href="#pengalaman" data-home data-t="nav_exp"></a>
+      <a href="#keahlian" data-home data-t="nav_tools"></a>
       <a href="#proyek" data-home data-t="nav_proj"></a>
       <a href="#cv" data-home>CV</a>
       <a href="#kontak" data-home data-t="nav_contact"></a>
@@ -549,23 +550,23 @@ footer .big{width:100%;font-family:"Instrument Serif",Georgia,serif;font-weight:
   <span>SQL</span><span>Metabase</span><span>Excel</span><span>Looker Studio</span><span>Python</span><span>Power BI</span><span>Claude</span><span>Jira</span>
 </div></div>
 
-<section id="keahlian">
-  <div class="wrap">
-    <div class="rv"><div class="label" data-t="sk_label"></div><h2 class="sk-h" data-t="sk_h"></h2><p class="sk-sub" data-t="sk_sub"></p></div>
-    <div class="skills rv" id="skills"></div>
-    <a href="#pengalaman" class="sk-more" data-home data-t="sk_more"></a>
-  </div>
-</section>
-
 <section id="pengalaman">
   <div class="wrap">
     <div class="rv"><div class="label" data-t="nav_exp"></div><h2 class="xp-h" data-t="exp_title"></h2><p class="xp-sub" data-t="exp_sub"></p></div>
     <div class="xp rv" id="xp"></div>
-    <a href="#proyek" class="xp-more" data-home data-t="xp_more"></a>
     <div class="certs rv" id="sertifikat">
       <h3 data-t="certs_h"></h3>
       <table><thead><tr><th data-t="th_cert"></th><th class="hide" data-t="th_iss"></th><th data-t="th_year"></th><th></th></tr></thead><tbody id="certs"></tbody></table>
     </div>
+    <a href="#keahlian" class="xp-more" data-home data-t="xp_more"></a>
+  </div>
+</section>
+
+<section id="keahlian">
+  <div class="wrap">
+    <div class="rv"><div class="label" data-t="sk_label"></div><h2 class="sk-h" data-t="sk_h"></h2><p class="sk-sub" data-t="sk_sub"></p></div>
+    <div class="skills rv" id="skills"></div>
+    <a href="#proyek" class="sk-more" data-home data-t="sk_more"></a>
   </div>
 </section>
 
@@ -634,7 +635,7 @@ document.querySelectorAll(".rv").forEach(el=>io.observe(el));})();
 const ROLES=["Data Analyst","Business Analyst","Project Manager","Supply Chain Analyst"];
 
 const T={
- nav_about:{id:"Tentang",en:"About"},nav_proj:{id:"Proyek",en:"Projects"},nav_exp:{id:"Pengalaman",en:"Experience"},nav_touch:{id:"Hubungi Saya",en:"Get in Touch"},nav_contact:{id:"Kontak",en:"Contact"},
+ nav_about:{id:"Tentang",en:"About"},nav_proj:{id:"Proyek",en:"Projects"},nav_exp:{id:"Pengalaman",en:"Experience"},nav_tools:{id:"Tools",en:"Tools"},nav_touch:{id:"Hubungi Saya",en:"Get in Touch"},nav_contact:{id:"Kontak",en:"Contact"},
  dl_cv:"Download CV",see_proj:{id:"Lihat Proyek",en:"View Projects"},certs_btn:{id:"Sertifikat",en:"Certificates"},
  hero_label:{id:"Jakarta, Indonesia · Terbuka untuk peluang baru",en:"Jakarta, Indonesia · Open to new opportunities"},
  iam:{id:"Saya seorang",en:"I am a"},
@@ -666,7 +667,7 @@ const T={
  i_avail:{id:"Ketersediaan",en:"Availability"},i_avail_v:{id:"Magang di Kalbe Farma sampai Januari 2027",en:"Interning at Kalbe Farma until January 2027"},
  sk_label:{id:"Keahlian",en:"Skills"},sk_h:{id:"Tools & Metode",en:"Tools & Methods"},
  sk_sub:{id:"Tools dan metode yang saya gunakan untuk analisis data, business intelligence, analisis bisnis, dan manajemen proyek.",en:"Tools and methods I use across data analysis, business intelligence, business analysis, and project management."},
- cat:{id:"Kategori",en:"Category"},tools_n:"tools",sk_more:{id:"Lihat pengalaman kerja ↓",en:"Explore professional experience ↓"},
+ cat:{id:"Kategori",en:"Category"},tools_n:"tools",sk_more:{id:"Lihat proyek pilihan ↓",en:"Explore selected projects ↓"},
  adv:{id:"Mahir",en:"Advanced"},mid:{id:"Menengah",en:"Intermediate"},
  proj_h:{id:"Studi kasus pilihan",en:"Selected case studies"},all:{id:"Semua",en:"All"},
  see_case:{id:"Lihat studi kasus →",en:"View case study →"},details:{id:"Lihat Detail Proyek",en:"View Project Details"},
@@ -677,7 +678,7 @@ const T={
  report:{id:"Laporan PDF",en:"PDF Report"},prev:{id:"← Sebelumnya",en:"← Previous"},next:{id:"Berikutnya →",en:"Next →"},
  exp_h:{id:"Riwayat kerja dan pendidikan",en:"Work history and education"},
  exp_title:{id:"Pengalaman Profesional",en:"Professional Experience"},exp_sub:{id:"Magang 12 bulan di Kalbe Farma dan pengalaman kerja paruh waktu.",en:"A 12-month internship at Kalbe Farma and part-time work."},
- xp_more:{id:"Lihat proyek pilihan ↓",en:"Explore selected projects ↓"},t_full:"Full-time",t_part:{id:"Paruh waktu",en:"Part-time"},t_intern:{id:"Magang",en:"Internship"},t_edu:{id:"Pendidikan",en:"Education"},
+ xp_more:{id:"Lihat tools & metode ↓",en:"Explore tools & methods ↓"},t_full:"Full-time",t_part:{id:"Paruh waktu",en:"Part-time"},t_intern:{id:"Magang",en:"Internship"},t_edu:{id:"Pendidikan",en:"Education"},
  certs_h:{id:"Sertifikasi",en:"Certifications"},th_cert:{id:"Sertifikat",en:"Certificate"},th_iss:{id:"Penerbit",en:"Issuer"},th_year:{id:"Tahun",en:"Year"},
  view_cert:{id:"Lihat Sertifikat",en:"View Certificate"},close:{id:"Tutup",en:"Close"},open_drive:{id:"Buka di Google Drive",en:"Open in Google Drive"},
  no_link:{id:"Link Google Drive untuk sertifikat ini belum diisi.",en:"The Google Drive link for this certificate has not been added yet."},
