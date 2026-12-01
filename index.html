@@ -108,6 +108,17 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .binfo p{font-size:.85rem;color:var(--muted);font-weight:500;margin-top:2px}
 .bfoot{display:flex;justify-content:space-between;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:.66rem;letter-spacing:.16em;color:#B3A39C;font-weight:600}
 .bfoot b{color:var(--text);font-weight:600}
+.face.back{background:#4A1F24;color:#F9F6F1}
+.bk{flex:1;display:flex;flex-direction:column;padding:22px 26px 20px}
+.bkslot{width:58px;height:9px;border-radius:9px;background:#F9F6F1;margin:0 auto 26px}
+.bklab{font-size:.68rem;letter-spacing:.2em;opacity:.7;font-weight:600}
+.bkname{font-family:"Instrument Serif",Georgia,serif;font-size:2.1rem;line-height:1.1;margin:6px 0 16px;color:#F9F6F1}
+.bkbox{border:1px solid rgba(249,246,241,.3);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;font-size:.92rem;font-weight:600;line-height:1.4}
+.bkbox small{display:block;font-size:.66rem;letter-spacing:.16em;opacity:.65;font-weight:600;margin-bottom:2px}
+.bkbar{height:34px;margin-top:auto;background:repeating-linear-gradient(90deg,rgba(249,246,241,.7) 0 3px,transparent 3px 7px,rgba(249,246,241,.4) 7px 9px,transparent 9px 14px);opacity:.8}
+.bkfoot{display:flex;justify-content:space-between;margin-top:10px;font-size:.64rem;letter-spacing:.14em;font-weight:600;opacity:.85}
+.bkfoot b{font-weight:700}
+@media(max-height:820px){.bkbar{display:none}}
 .bback{flex:1;padding:22px 26px;display:flex;flex-direction:column;gap:14px;font-size:.9rem}
 .bback div{border-bottom:1px solid var(--line);padding-bottom:10px}
 .bback small{display:block;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--acc2);font-weight:600}
@@ -453,12 +464,17 @@ footer .big{width:100%;font-family:"Instrument Serif",Georgia,serif;font-weight:
                 <div class="bfoot"><span>DRAG TO SWING</span><b>CLICK TO FLIP &#8635;</b></div></div>
             </div>
             <div class="face back">
-              <div class="bhead"><span>PORTFOLIO PASS</span><span>2026</span></div>
-              <div class="bback">
-                <div><small>Study</small>Information Systems, BINUS<br>Business Intelligence</div>
-                <div><small>Experience</small>Data Analyst Intern<br>Kalbe Farma, 12 months</div>
-                <div><small>Based in</small>Jakarta, Indonesia</div>
-                <div><small>Contact</small>gracelatriana04049@gmail.com</div>
+              <div class="bk">
+                <div class="bkslot"></div>
+                <small class="bklab">CREDENTIAL CARD</small>
+                <h3 class="bkname">Gracela Triana</h3>
+                <div class="bkbox">
+                  <div><small>EDUCATION</small>Information Systems · BINUS<br>Business Intelligence · GPA 3.67</div>
+                  <div><small>FOCUS</small>Data Analysis, Business Analysis &amp; Project Management</div>
+                  <div><small>HIGHLIGHTS</small>12-month intern at Kalbe Farma · ICIC 2026 paper · GIBCC Top 10</div>
+                </div>
+                <div class="bkbar" aria-hidden="true"></div>
+                <div class="bkfoot"><span>GRACELA-PORTFOLIO</span><b>CLICK TO FLIP &#8635;</b></div>
               </div>
             </div>
           </div></div>
