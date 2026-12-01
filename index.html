@@ -28,10 +28,10 @@ section{padding:120px 0}
 
 /* header */
 header{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(249,246,241,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;border-bottom:1px solid var(--text)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;border-bottom:1px solid var(--text);max-width:1360px;padding:0 28px}
 .brand{font-family:"Instrument Serif",Georgia,serif;color:var(--text);font-size:1.7rem;letter-spacing:-.01em}
 .menu{display:flex;align-items:center;gap:4px}
-.menu a{color:var(--muted);font-size:.92rem;padding:6px 12px}
+.menu a{color:var(--text);font-size:.95rem;padding:6px 14px}
 .menu a:hover{color:var(--text)}
 .toggle{display:none;background:none;border:1px solid var(--text);border-radius:999px;padding:6px 16px;cursor:pointer;color:var(--text);font:inherit}
 @media(max-width:960px){.menu{display:none;position:absolute;top:66px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;padding:16px 24px}.menu.open{display:flex}.toggle{display:block}}
@@ -42,6 +42,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .btn-line:hover{background:var(--text);color:var(--bg)}
 .btn-sm{padding:8px 18px;font-size:.88rem}
 .menu .btn-sm{margin-left:12px;color:var(--text)}
+@media(min-width:961px){.menu{flex:1}.menu .nfirst{margin-left:auto}.menu .lang{margin-left:auto}}
 .menu .btn-sm:hover{background:var(--text);color:var(--bg)}
 
 /* hero */
@@ -417,13 +418,13 @@ footer .big{width:100%;font-family:"Instrument Serif",Georgia,serif;font-weight:
   <div class="wrap">
     <a href="#top" class="brand" data-home>Gracela Triana</a>
     <nav class="menu" id="menu">
-      <a href="#tentang" data-home data-t="nav_about"></a>
+      <a href="#tentang" class="nfirst" data-home data-t="nav_about"></a>
       <a href="#pengalaman" data-home data-t="nav_exp"></a>
       <a href="#proyek" data-home data-t="nav_proj"></a>
       <a href="#cv" data-home>CV</a>
       <a href="#kontak" data-home data-t="nav_contact"></a>
       <div class="lang" role="group" aria-label="Language"><button data-lang="id">ID</button><button data-lang="en">EN</button></div>
-      <a href="#kontak" class="btn btn-sm" data-home><span data-t="nav_contact"></span> &#8599;</a>
+      <a href="#kontak" class="btn btn-sm" data-home><span data-t="nav_touch"></span> &#8599;</a>
     </nav>
     <button class="toggle" id="toggle" aria-label="Menu">Menu</button>
   </div>
@@ -581,7 +582,7 @@ document.querySelectorAll(".rv").forEach(el=>io.observe(el));})();
 const ROLES=["Data Analyst","Business Analyst","Project Manager","Supply Chain Analyst"];
 
 const T={
- nav_about:{id:"Tentang",en:"About"},nav_proj:{id:"Proyek",en:"Projects"},nav_exp:{id:"Pengalaman",en:"Experience"},nav_contact:{id:"Kontak",en:"Contact"},
+ nav_about:{id:"Tentang",en:"About"},nav_proj:{id:"Proyek",en:"Projects"},nav_exp:{id:"Pengalaman",en:"Experience"},nav_touch:{id:"Hubungi Saya",en:"Get in Touch"},nav_contact:{id:"Kontak",en:"Contact"},
  dl_cv:"Download CV",see_proj:{id:"Lihat Proyek",en:"View Projects"},certs_btn:{id:"Sertifikat",en:"Certificates"},
  hero_label:{id:"Jakarta, Indonesia · Terbuka untuk peluang baru",en:"Jakarta, Indonesia · Open to new opportunities"},
  iam:{id:"Saya seorang",en:"I am a"},
