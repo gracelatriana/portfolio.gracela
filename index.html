@@ -143,6 +143,44 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .info dd{font-size:.95rem}
 @media(max-width:860px){.split{grid-template-columns:1fr;gap:24px}.info{grid-template-columns:1fr}}
 
+
+
+/* project cards v3 */
+.pc2{background:#F3ECE3;border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .3s,transform .3s}
+.pc2:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(74,31,36,.12)}
+.pcstrip{background:var(--text);color:var(--bg);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 26px}
+.pcstrip span{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.pcstrip em{font-style:normal;font-size:.85rem;white-space:nowrap;opacity:.9}
+.pcimg{position:relative;display:block;margin:24px 26px 0;height:280px;border-radius:16px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.pcimg svg{width:100%;height:100%;display:block;filter:sepia(.25)}
+.pcimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:14px;background:var(--card)}
+.pcbody{padding:20px 26px 24px;display:flex;flex-direction:column;flex:1}
+.pcbody h3{font-size:clamp(1.5rem,2vw,1.9rem);line-height:1.15;margin-bottom:10px}
+.pcbody p{font-size:.95rem;line-height:1.65;text-align:justify;color:var(--text);opacity:.85}
+.pcfoot{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:auto;padding-top:18px;flex-wrap:wrap}
+.pctags{display:flex;flex-wrap:wrap;gap:6px}
+.pctags span{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 12px;font-size:.78rem}
+.pcbtn{border:1.5px solid var(--text);border-radius:999px;padding:8px 18px;font-weight:600;font-size:.9rem;white-space:nowrap}
+.pcbtn.solid,.pcbtn:hover{background:var(--text);color:var(--bg)}
+@media(max-width:560px){.pcimg{height:220px;margin:18px 18px 0}.pcbody{padding:18px}}
+/* professional expertise */
+.exs{padding-top:70px}
+.exs .wrap{max-width:1500px}
+.exhead{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:30px}
+.exhead h2{font-size:clamp(3rem,5.4vw,4.6rem);line-height:1}
+.exhead p{color:#5E4A44;font-size:1.02rem;text-align:right;max-width:560px}
+.exrow{display:grid;grid-template-columns:1fr 2fr;border:1px solid var(--line);border-radius:26px;overflow:hidden;background:#F3ECE3;margin-bottom:22px}
+.exl{background:var(--text);color:var(--bg);padding:34px 36px}
+.exno{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:rgba(249,246,241,.1);font-family:"Instrument Serif",Georgia,serif;font-size:1.4rem}
+.exl h3{font-size:clamp(1.6rem,2.1vw,2.1rem);color:var(--bg);margin:18px 0 14px;line-height:1.15}
+.exl p{font-size:.98rem;line-height:1.65;text-align:justify;color:#EADFD6}
+.exg{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:26px}
+.exi{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 20px;transition:transform .25s,box-shadow .25s}
+.exi:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(74,31,36,.1)}
+.exi h4{font-size:.98rem;font-weight:600;margin-bottom:6px;color:var(--text)}
+.exi p{font-size:.86rem;color:var(--muted);line-height:1.55;text-align:justify}
+@media(max-width:1000px){.exrow{grid-template-columns:1fr}.exg{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.exg{grid-template-columns:1fr}.exhead{flex-direction:column;align-items:flex-start}.exhead p{text-align:left}}
 /* about v2 */
 .ab2{margin-top:110px;width:min(1500px,96vw);position:relative;left:50%;transform:translateX(-50%)}
 .abhead{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:26px}
@@ -195,12 +233,12 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .skills{display:flex;flex-direction:column;gap:28px}
 .skrow{display:grid;grid-template-columns:minmax(220px,1fr) 2.4fr;gap:32px;align-items:center;background:#F3ECE3;border:1px solid var(--line);border-radius:22px;padding:24px 28px}
 .skrow .cat{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:500}
-.skrow h3{font-size:clamp(1.4rem,1.8vw,1.7rem);line-height:1.15;margin-top:6px}
-.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
-.chip{display:inline-flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:9px 16px;font-size:.95rem;font-weight:500;color:var(--text);box-shadow:0 1px 2px rgba(74,31,36,.05);transition:transform .25s,box-shadow .25s}
+.skrow h3{font-size:clamp(1.3rem,1.6vw,1.55rem);line-height:1.15;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.chip{display:inline-flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:7px 13px;font-size:.88rem;font-weight:500;color:var(--text);box-shadow:0 1px 2px rgba(74,31,36,.05);transition:transform .25s,box-shadow .25s}
 .chip:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(74,31,36,.12)}
-.chip img{width:26px;height:26px;object-fit:contain}
-.chip .ini{width:28px;height:28px;border-radius:8px;background:var(--text);color:var(--bg);display:inline-flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:600;letter-spacing:.02em}
+.chip img{width:22px;height:22px;object-fit:contain}
+.chip .ini{width:24px;height:24px;border-radius:8px;background:var(--text);color:var(--bg);display:inline-flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:600;letter-spacing:.02em}
 .chip.mid{border:1.5px dashed var(--text);background:transparent}
 .chip .tag{font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;background:#E8DDCF;border-radius:6px;padding:3px 8px;color:var(--text)}
 .sk-more{display:block;text-align:right;margin-top:36px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
@@ -464,6 +502,7 @@ footer .big{width:100%;font-family:"Instrument Serif",Georgia,serif;font-weight:
     <a href="#top" class="brand" data-home>Gracela Triana</a>
     <nav class="menu" id="menu">
       <a href="#tentang" class="nfirst" data-home data-t="nav_about"></a>
+      <a href="#expertise" data-home data-t="nav_expert"></a>
       <a href="#pengalaman" data-home data-t="nav_exp"></a>
       <a href="#keahlian" data-home data-t="nav_tools"></a>
       <a href="#proyek" data-home data-t="nav_proj"></a>
@@ -544,6 +583,24 @@ footer .big{width:100%;font-family:"Instrument Serif",Georgia,serif;font-weight:
     </div>
   </div>
 </div>
+
+<section id="expertise" class="exs">
+  <div class="wrap">
+    <div class="exhead rv"><h2 data-t="ex_title"></h2><p data-t="ex_sub"></p></div>
+      <div class="exrow rv">
+        <div class="exl"><span class="exno">01</span><h3>Data Analysis</h3><p class="exd" data-i="Mengubah data operasional mentah menjadi dashboard dan laporan yang benar-benar dipakai tim. Saya mengambil, membersihkan, dan memvalidasi data, lalu menyajikan tren dengan jelas." data-e="Turning raw operational data into dashboards and reports that teams actually use. I query, clean, and validate data, then present trends clearly.">Turning raw operational data into dashboards and reports that teams actually use. I query, clean, and validate data, then present trends clearly.</p></div>
+        <div class="exg"><div class="exi"><h4>SQL Querying &amp; Data Cleaning</h4><p>Querying SQL Server, BigQuery, and PostgreSQL with JOINs, CTEs, and CASE WHEN, and cleaning data in Excel.</p></div><div class="exi"><h4>Dashboard Development</h4><p>Building Metabase and Looker Studio dashboards with filters and scorecards for daily monitoring.</p></div><div class="exi"><h4>SLA &amp; Ticket Analysis</h4><p>Analyzing service request and incident tickets for trends, waiting reasons, and SLA achievement.</p></div><div class="exi"><h4>Monthly Reporting</h4><p>Preparing monthly reports used by the IT Service Management team in operational reviews.</p></div><div class="exi"><h4>Data Validation</h4><p>Cross-checking figures before reports go out so SLA numbers stay accurate and consistent.</p></div><div class="exi"><h4>Insight &amp; Recommendation</h4><p>Turning analysis results into clear insights and calls to action for marketing and operations.</p></div></div>
+      </div>
+      <div class="exrow rv">
+        <div class="exl"><span class="exno">02</span><h3>Business Analysis</h3><p class="exd" data-i="Merumuskan masalah yang tepat sebelum mengusulkan solusi. Saya mengumpulkan kebutuhan, menyusun akar masalah, dan mengukur peluang dengan bukti." data-e="Framing the right problem before proposing a solution. I gather requirements, structure root causes, and size the opportunity with evidence.">Framing the right problem before proposing a solution. I gather requirements, structure root causes, and size the opportunity with evidence.</p></div>
+        <div class="exg"><div class="exi"><h4>Requirements Gathering</h4><p>Interviewing users and stakeholders, then turning findings into use cases and feature lists.</p></div><div class="exi"><h4>SCQA &amp; Issue Tree</h4><p>Structuring business problems from situation to root cause with MECE issue trees.</p></div><div class="exi"><h4>Market Sizing (TAM–SAM–SOM)</h4><p>Estimating market size and target share to justify a business idea.</p></div><div class="exi"><h4>Survey &amp; Thematic Analysis</h4><p>Designing questionnaires and coding interview answers into themes and personas.</p></div><div class="exi"><h4>Competitor Analysis</h4><p>Comparing features and positioning against competitors to find a clear differentiator.</p></div><div class="exi"><h4>KPI &amp; Impact Framework</h4><p>Defining measurable KPIs, targets, and risks for proposed initiatives.</p></div></div>
+      </div>
+      <div class="exrow rv">
+        <div class="exl"><span class="exno">03</span><h3>Project Management</h3><p class="exd" data-i="Menjaga tim tetap selaras dari ide sampai selesai. Saya menyusun jadwal, membagi pekerjaan, memantau progres, dan memastikan kualitas dicek sebelum rilis." data-e="Keeping teams aligned from idea to delivery. I plan the schedule, split work, track progress, and make sure quality is checked before release.">Keeping teams aligned from idea to delivery. I plan the schedule, split work, track progress, and make sure quality is checked before release.</p></div>
+        <div class="exg"><div class="exi"><h4>Sprint &amp; S-Curve Planning</h4><p>Building sprint plans, Gantt timelines, and S-curves with weighted progress.</p></div><div class="exi"><h4>Task Delegation</h4><p>Splitting work by strength across analysis, UI/UX, and documentation, tracked in Notion.</p></div><div class="exi"><h4>Budget &amp; Cost Planning</h4><p>Preparing proposal budgets within category limits and development cost plans with risk reserves.</p></div><div class="exi"><h4>Bug Tracking &amp; UAT</h4><p>Logging bugs with QA, retesting every fix, and running user acceptance checks until approval.</p></div><div class="exi"><h4>Change Request Management</h4><p>Assessing feature requests against SOPs and implementing only approved changes.</p></div><div class="exi"><h4>Data Migration &amp; User Training</h4><p>Migrating ticket data to a new system and training end users for go-live.</p></div></div>
+      </div>
+  </div>
+</section>
 
 <div class="marq" aria-hidden="true"><div>
   <span>SQL</span><span>Metabase</span><span>Excel</span><span>Looker Studio</span><span>Python</span><span>Power BI</span><span>Claude</span><span>Jira</span>
@@ -635,7 +692,7 @@ document.querySelectorAll(".rv").forEach(el=>io.observe(el));})();
 const ROLES=["Data Analyst","Business Analyst","Project Manager","Supply Chain Analyst"];
 
 const T={
- nav_about:{id:"Tentang",en:"About"},nav_proj:{id:"Proyek",en:"Projects"},nav_exp:{id:"Pengalaman",en:"Experience"},nav_tools:{id:"Tools",en:"Tools"},nav_touch:{id:"Hubungi Saya",en:"Get in Touch"},nav_contact:{id:"Kontak",en:"Contact"},
+ nav_about:{id:"Tentang",en:"About"},nav_proj:{id:"Proyek",en:"Projects"},nav_exp:{id:"Pengalaman",en:"Experience"},nav_expert:{id:"Keahlian",en:"Expertise"},ex_title:{id:"Keahlian Profesional",en:"Professional Expertise"},ex_sub:{id:"Praktik inti di analisis data, analisis bisnis, dan manajemen proyek.",en:"Core practices across data analysis, business analysis, and project management."},nav_tools:{id:"Tools",en:"Tools"},nav_touch:{id:"Hubungi Saya",en:"Get in Touch"},nav_contact:{id:"Kontak",en:"Contact"},
  dl_cv:"Download CV",see_proj:{id:"Lihat Proyek",en:"View Projects"},certs_btn:{id:"Sertifikat",en:"Certificates"},
  hero_label:{id:"Jakarta, Indonesia · Terbuka untuk peluang baru",en:"Jakarta, Indonesia · Open to new opportunities"},
  iam:{id:"Saya seorang",en:"I am a"},
@@ -876,7 +933,7 @@ let cat="all";
 function renderTabs(){$("#tabs").innerHTML=[["all",tr("all")],...CATS.map(c=>[c,c])].map(([k,v])=>`<button data-c="${k}" class="${k==cat?"on":""}">${v}</button>`).join("")}
 $("#tabs").onclick=e=>{const c=e.target.dataset.c;if(!c)return;cat=c;renderTabs();grid()};
 function conf(p){const t=L(p.t).split(":")[0].replace(/ di Kalbe Farma| at Kalbe Farma/,"");return `<div class="pconf"><img src="${MI(p.ic)}" alt=""><b>${t}</b><small><img src="${MI("lock")}" alt="">Kalbe Farma · ${tr("conf_tag")}</small></div>`}
-function grid(){$("#pgrid").innerHTML=P.filter(p=>cat=="all"||p.cat==cat).map(p=>`<a class="pcard" href="#${p.id}"><div class="pimg">${p.conf?conf(p):thumb(p.ch)+`<img src="proyek/${p.id}.jpg?v=${IMGV}" alt="" onload="if(this.naturalWidth>this.naturalHeight)this.classList.add('wide')" onerror="this.remove()">`}</div><div class="pbody"><div class="role">${p.role}</div><h3>${L(p.t)}</h3><p>${L(p.s)}</p><span class="pbtn">${tr("details")} &rarr;</span></div></a>`).join("")}
+function grid(){$("#pgrid").innerHTML=P.filter(p=>cat=="all"||p.cat==cat).map((p,k)=>`<article class="pc2"><div class="pcstrip"><span>${p.role}</span><em>${L(p.dur)}</em></div><a class="pcimg" href="#${p.id}">${p.conf?conf(p):thumb(p.ch)+`<img src="proyek/${p.id}.jpg?v=${IMGV}" alt="" onload="if(this.naturalWidth>this.naturalHeight)this.classList.add('wide')" onerror="this.remove()">`}</a><div class="pcbody"><h3>${L(p.t)}</h3><p>${L(p.s)}</p><div class="pcfoot"><div class="pctags">${p.tools.slice(0,3).map(t=>`<span>${t}</span>`).join("")}</div><a class="pcbtn${k%2?"":" solid"}" href="#${p.id}">${tr("details")} &rarr;</a></div></div></article>`).join("")}
 
 /* Pratinjau di halaman detail: gambar di proyek/prev/<id>-1..3.jpg dan keterangannya */
 const IMGV="20261201";
@@ -918,7 +975,7 @@ function route(scroll){const h=location.hash.slice(1),i=P.findIndex(p=>p.id===h)
 window.addEventListener("hashchange",()=>route());
 
 function renderStatic(){
- $("#skills").innerHTML=SKILLS.map(([h,l])=>`<div class="skrow"><div><div class="cat">${tr("cat")} · ${l.length} ${tr("tools_n")}</div><h3>${L(h)}</h3></div><div class="chips">${l.map(([a,b])=>{const n=L(a),k=ICON[n]||ICON[a.id||a];const ini=`<span class="ini">${n.replace(/[^A-Za-z ]/g,"").split(" ").filter(Boolean).map(w=>w[0]).join("").slice(0,2).toUpperCase()}</span>`;return `<span class="chip ${b}">${k?`<img src="https://cdn.simpleicons.org/${k}" alt="" onerror="this.outerHTML='${ini.replace(/"/g,"&quot;")}'">`:ini}${n}${b==="mid"?`<span class="tag">${tr("mid")}</span>`:""}</span>`}).join("")}</div></div>`).join("");
+ $("#skills").innerHTML=SKILLS.map(([h,l])=>`<div class="skrow"><div><div class="cat">${tr("cat")} · ${l.length} ${tr("tools_n")}</div><h3>${L(h)}</h3></div><div class="chips">${l.map(([a,b])=>{const n=L(a),k=ICON[n]||ICON[a.id||a];const ini=`<span class="ini">${n.replace(/[^A-Za-z ]/g,"").split(" ").filter(Boolean).map(w=>w[0]).join("").slice(0,2).toUpperCase()}</span>`;return `<span class="chip ${b}">${k?`<img src="${String(k).startsWith("http")?k:"https://cdn.simpleicons.org/"+k}" alt="" onerror="this.outerHTML='${ini.replace(/"/g,"&quot;")}'">`:ini}${n}${b==="mid"?`<span class="tag">${tr("mid")}</span>`:""}</span>`}).join("")}</div></div>`).join("");
  $("#xp").innerHTML=XP.map(([w,t,o,l],i)=>{const ty=/intern/i.test(L(t))?"t_intern":/part-time/i.test(L(t))?"t_part":"t_full";return `<article><div class="top-row"><time>${L(w)}</time><span class="type">${tr(ty)}</span></div><h3>${L(t)}</h3><div class="org">${L(o)}</div><ul>${L(l).map(x=>`<li>${x}</li>`).join("")}</ul></article>`}).join("");
  $("#certs").innerHTML=CERTS.map(([n,o,y],i)=>`<tr><td>${n}</td><td class="hide muted">${o}</td><td class="num" style="font-weight:500">${y}</td><td style="text-align:right;white-space:nowrap"><a href="#sertifikat" data-cert="${i}">${tr("view_cert")}</a></td></tr>`).join("");
 }
@@ -937,6 +994,7 @@ ${R("Part-Time Marketing Promotion Team, BINUS University","2025 to 2026",["Pres
  LANG=keep}
 
 function setLang(l,save){
+ document.querySelectorAll(".exd").forEach(e=>e.textContent=l==="id"?e.dataset.i:e.dataset.e);
  LANG=l;cvLang=l;document.documentElement.lang=l;
  if(save){try{localStorage.setItem("lang",l)}catch(e){}}
  $$("[data-t]").forEach(el=>{el.textContent=tr(el.dataset.t)});
