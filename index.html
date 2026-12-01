@@ -82,10 +82,10 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 /* badge hero */
 .hero2{width:min(1560px,94vw);position:relative;left:50%;transform:translateX(-50%);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:clamp(40px,4vw,80px);min-height:calc(100vh - 66px);padding:0 0 40px}
 .hl{text-align:right}.hr{text-align:left}
-.hl .label{display:block;margin-bottom:10px;font-size:.8rem;letter-spacing:.18em}
+.hl .label{display:block;margin-bottom:10px;font-size:.82rem;letter-spacing:.2em;color:#5A3A33;font-weight:500}
 .hname{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(3.6rem,7.6vw,8.6rem);line-height:.95;letter-spacing:-.04em;color:var(--text)}
-.hr .hname{font-style:italic}
-.hsub{color:var(--muted);font-size:clamp(1.05rem,1.2vw,1.3rem);margin-top:22px;line-height:1.6}
+.hr .hname{font-style:italic;color:#6B4537;letter-spacing:-.03em}
+.hsub{color:#5E4A44;font-size:clamp(1rem,1.05vw,1.15rem);margin-top:22px;line-height:1.6}
 .hr .explore{margin:30px 0 0;display:inline-block}
 .badge-wrap{position:relative;width:clamp(330px,24vw,420px);margin-top:-66px;touch-action:none;user-select:none}
 .swing{width:100%;transform-origin:50% 0;cursor:grab}
@@ -111,10 +111,10 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .face.back{background:#4A1F24;color:#F9F6F1}
 .bk{flex:1;display:flex;flex-direction:column;padding:22px 26px 20px}
 .bkslot{width:58px;height:9px;border-radius:9px;background:#F9F6F1;margin:0 auto 26px}
-.bklab{font-size:.68rem;letter-spacing:.2em;opacity:.7;font-weight:600}
+.bklab{font-size:.68rem;letter-spacing:.2em;color:#D9BFB6;font-weight:500}
 .bkname{font-family:"Instrument Serif",Georgia,serif;font-size:2.1rem;line-height:1.1;margin:6px 0 16px;color:#F9F6F1}
-.bkbox{border:1px solid rgba(249,246,241,.3);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;font-size:.92rem;font-weight:600;line-height:1.4}
-.bkbox small{display:block;font-size:.66rem;letter-spacing:.16em;opacity:.65;font-weight:600;margin-bottom:2px}
+.bkbox{border:1px solid rgba(249,246,241,.28);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;font-size:.95rem;font-weight:500;line-height:1.4;color:#F9F6F1}
+.bkbox small{display:block;font-size:.66rem;letter-spacing:.16em;color:#D9BFB6;font-weight:500;margin-bottom:2px}
 .bkbar{height:34px;margin-top:auto;background:repeating-linear-gradient(90deg,rgba(249,246,241,.7) 0 3px,transparent 3px 7px,rgba(249,246,241,.4) 7px 9px,transparent 9px 14px);opacity:.8}
 .bkfoot{display:flex;justify-content:space-between;margin-top:10px;font-size:.64rem;letter-spacing:.14em;font-weight:600;opacity:.85}
 .bkfoot b{font-weight:700}
@@ -142,6 +142,37 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .info dt{font-family:Inter,sans-serif;font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:6px}
 .info dd{font-size:.95rem}
 @media(max-width:860px){.split{grid-template-columns:1fr;gap:24px}.info{grid-template-columns:1fr}}
+
+/* about v2 */
+.ab2{margin-top:110px;width:min(1500px,96vw);position:relative;left:50%;transform:translateX(-50%)}
+.abhead{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:26px}
+.abhead h2{font-size:clamp(3rem,5.4vw,4.6rem);line-height:1}
+.abhead p{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:clamp(1.1rem,1.45vw,1.4rem);color:#6B4537;text-align:right}
+.abgrid{display:grid;grid-template-columns:1.32fr 1fr;gap:24px;align-items:stretch}
+.abmain{background:#F3ECE3;border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.abstrip{background:var(--text);color:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:16px 28px;font-size:.74rem;letter-spacing:.14em;font-weight:600}
+.abstrip i{font-family:"Instrument Serif",Georgia,serif;font-size:1rem;letter-spacing:0;font-weight:400;opacity:.9}
+.abbody{padding:26px 28px 24px;flex:1;display:flex;flex-direction:column}
+.abbody p{font-size:.98rem;line-height:1.7;margin-bottom:14px;text-align:justify}
+.abmini{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:auto;padding-top:22px}
+.abmini div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px 14px}
+.abmini h4{font-family:"Instrument Serif",Georgia,serif;font-size:1.25rem;font-weight:400;margin-bottom:4px}
+.abmini small{font-size:.78rem;color:var(--muted);line-height:1.45;display:block}
+.abmini .on{background:var(--text);color:var(--bg)}.abmini .on small{color:#E8DDCF}
+.abside{display:flex;flex-direction:column;gap:16px;justify-content:space-between}
+.abc{background:#F3ECE3;border:1px solid var(--line);border-radius:18px;padding:20px 22px;transition:background .3s,color .3s}
+.abc h3{font-size:1.45rem;margin-bottom:8px;display:flex;gap:10px;align-items:baseline}
+.abc h3 span{color:var(--muted);font-size:1.3rem}
+.abc p{font-size:.9rem;color:var(--muted);line-height:1.6;text-align:justify}
+.abtags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.abtags span{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:3px 10px;font-size:.72rem;white-space:nowrap}
+.abc.on,.abc:hover{background:var(--text);color:var(--bg);box-shadow:0 14px 32px rgba(74,31,36,.18)}
+.abc.on p,.abc:hover p,.abc.on h3 span,.abc:hover h3 span{color:#E8DDCF}
+.abc.on .abtags span,.abc:hover .abtags span{background:transparent;border-color:transparent;color:var(--bg);font-weight:600}
+.abside:hover .abc.on:not(:hover){background:#F3ECE3;color:var(--text);box-shadow:none}
+.abside:hover .abc.on:not(:hover) p,.abside:hover .abc.on:not(:hover) h3 span{color:var(--muted)}
+.abside:hover .abc.on:not(:hover) .abtags span{background:var(--card);border-color:var(--line);color:var(--text);font-weight:400}
+@media(max-width:900px){.ab2{width:auto;left:0;transform:none}.abgrid{grid-template-columns:1fr}.abhead{flex-direction:column;align-items:flex-start}.abhead p{text-align:left}.abmini{grid-template-columns:1fr}}
 .about{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
 .about-h{font-size:clamp(3.4rem,7vw,6rem);line-height:1;margin-bottom:48px}
 .about p{color:var(--text);font-size:1.12rem;line-height:1.8;margin-bottom:14px}
@@ -472,6 +503,7 @@ footer .big{width:100%;font-family:"Instrument Serif",Georgia,serif;font-weight:
                   <div><small>EDUCATION</small>Information Systems · BINUS<br>Business Intelligence · GPA 3.67</div>
                   <div><small>FOCUS</small>Data Analysis, Business Analysis &amp; Project Management</div>
                   <div><small>HIGHLIGHTS</small>12-month intern at Kalbe Farma · ICIC 2026 paper · GIBCC Top 10</div>
+                  <div><small>BASED IN</small>Jakarta, Indonesia</div>
                 </div>
                 <div class="bkbar" aria-hidden="true"></div>
                 <div class="bkfoot"><span>GRACELA-PORTFOLIO</span><b>CLICK TO FLIP &#8635;</b></div>
@@ -487,25 +519,26 @@ footer .big{width:100%;font-family:"Instrument Serif",Georgia,serif;font-weight:
       </div>
     </div>
 
-    <div class="about" id="tentang" style="margin-top:96px">
-      <div class="rv">
-        <div class="pill"><i></i><span data-t="hero_label"></span></div>
-        <h2 class="about-h" style="margin:18px 0 6px" data-t="about_title"></h2>
-        <div class="typed"><span data-t="iam"></span> <b id="typed"></b><span class="caret"></span></div>
-        <p data-t="about_p1"></p>
-        <p data-t="about_p2"></p>
-        <p class="tagline" data-t="about_tag"></p>
-        <div class="cta" style="margin-top:28px">
-          <a href="#proyek" class="btn btn-solid" data-home data-t="see_proj"></a>
-          <a href="#cv" class="btn btn-line" data-home data-t="dl_cv"></a>
-          <a href="#sertifikat" class="btn btn-line" data-home data-t="certs_btn"></a>
+    <div class="ab2" id="tentang">
+      <div class="abhead rv"><h2 data-t="about_title"></h2><p data-t="ab_tag"></p></div>
+      <div class="abgrid">
+        <div class="abmain rv">
+          <div class="abstrip"><span data-t="ab_strip"></span><i>DA · BA · PM</i></div>
+          <div class="abbody">
+            <p data-t="ab_p1"></p>
+            <p data-t="ab_p2"></p>
+            <div class="abmini">
+              <div><h4 data-t="ab_m1h"></h4><small data-t="ab_m1"></small></div>
+              <div class="on"><h4 data-t="ab_m2h"></h4><small data-t="ab_m2"></small></div>
+              <div><h4 data-t="ab_m3h"></h4><small data-t="ab_m3"></small></div>
+            </div>
+          </div>
         </div>
-      </div>
-      <div class="acards rv">
-        <div class="acard"><span class="no">01</span><h3>Data Analysis</h3><p data-t="a1"></p></div>
-        <div class="acard on"><span class="no">02</span><h3>Business Analysis</h3><p data-t="a2"></p></div>
-        <div class="acard"><span class="no">03</span><h3>Project Management</h3><p data-t="a4"></p></div>
-        <div class="acard"><span class="no">04</span><h3>Supply Chain</h3><p data-t="a3"></p></div>
+        <div class="abside rv">
+          <div class="abc"><h3><span>01</span>Data Analysis</h3><p data-t="ab_c1"></p><div class="abtags"><span>SQL Server &amp; BigQuery</span><span>Metabase &amp; Looker</span><span>Excel &amp; Python</span></div></div>
+          <div class="abc on"><h3><span>02</span>Business Analysis</h3><p data-t="ab_c2"></p><div class="abtags"><span>Requirements</span><span>SCQA &amp; Issue Tree</span><span>TAM–SAM–SOM</span></div></div>
+          <div class="abc"><h3><span>03</span>Project Management</h3><p data-t="ab_c3"></p><div class="abtags"><span>Sprint &amp; S-Curve</span><span>Notion &amp; Jira</span><span>Bug Tracking &amp; UAT</span></div></div>
+        </div>
       </div>
     </div>
   </div>
@@ -609,6 +642,16 @@ const T={
  f_years:{id:"tahun pengalaman",en:"years of experience"},f_proj:{id:"proyek",en:"projects"},f_cert:{id:"sertifikasi",en:"certifications"},f_hybrid:{id:"Siap hybrid",en:"Open to hybrid"},
  photo:{id:"Foto profesional",en:"Professional photo"},
  about_h:{id:"Latar belakang",en:"Background"},
+ ab_tag:{id:"Analisis data, kebutuhan bisnis, dan proyek sampai selesai.",en:"Analyzing data, shaping requirements, and delivering projects."},
+ ab_strip:{id:"SISTEM INFORMASI · BINUS UNIVERSITY",en:"INFORMATION SYSTEMS · BINUS UNIVERSITY"},
+ ab_p1:{id:"Saya mahasiswi Sistem Informasi (Business Intelligence) di BINUS University dengan IPK 3,67, yang bekerja di tiga sisi: analisis data, analisis bisnis, dan manajemen proyek. Saat menjalani magang 12 bulan di Kalbe Farma, saya menganalisis tiket layanan IT dengan SQL dan Excel, lalu membangun dashboard Metabase dan laporan bulanan untuk memantau performa SLA.",en:"I am an Information Systems (Business Intelligence) student at BINUS University with a 3.67 GPA, working across three sides: data analysis, business analysis, and project management. During a 12-month internship at Kalbe Farma, I analyzed IT service tickets with SQL and Excel, then built Metabase dashboards and monthly reports to monitor SLA performance."},
+ ab_p2:{id:"Di sisi proyek, saya ikut membangun EPPM, aplikasi IT service management internal pengganti Ivanti, dengan AI-assisted development: mengelola bug tracking bersama QA, menilai permintaan fitur terhadap SOP, memigrasikan data, dan melatih pengguna. Di kompetisi dan kuliah, saya merumuskan masalah dengan SCQA dan issue tree, menghitung TAM–SAM–SOM, serta memimpin tim dari ide sampai presentasi.",en:"On the project side, I helped build EPPM, an in-house IT service management app replacing Ivanti, through AI-assisted development: managing bug tracking with QA, assessing feature requests against SOPs, migrating data, and training users. In competitions and coursework, I frame problems with SCQA and issue trees, size markets with TAM–SAM–SOM, and lead teams from idea to presentation."},
+ ab_m1h:{id:"Analisis",en:"Analysis"},ab_m1:{id:"SQL, dashboard Metabase & laporan SLA",en:"SQL, Metabase dashboards & SLA reports"},
+ ab_m2h:{id:"Kebutuhan",en:"Requirements"},ab_m2:{id:"SCQA, issue tree, survei & market sizing",en:"SCQA, issue trees, surveys & market sizing"},
+ ab_m3h:{id:"Delivery",en:"Delivery"},ab_m3:{id:"Sprint, bug tracking, UAT & pelatihan user",en:"Sprints, bug tracking, UAT & user training"},
+ ab_c1:{id:"Mengolah data tiket dengan SQL Server dan Excel, membangun dashboard Metabase dan Looker Studio, serta menjaga laporan SLA tetap akurat.",en:"Querying ticket data with SQL Server and Excel, building Metabase and Looker Studio dashboards, and keeping SLA reports accurate."},
+ ab_c2:{id:"Merumuskan masalah bisnis dengan SCQA dan issue tree, merancang survei, menghitung TAM–SAM–SOM, dan menyusun rekomendasi.",en:"Framing business problems with SCQA and issue trees, designing surveys, sizing markets with TAM–SAM–SOM, and writing recommendations."},
+ ab_c3:{id:"Menyusun jadwal sprint dan S-curve, membagi tugas tim, mengelola bug tracking dan UAT, sampai melatih pengguna saat go-live.",en:"Planning sprints and S-curves, splitting team tasks, managing bug tracking and UAT, and training users at go-live."},
  about_title:{id:"Tentang Saya",en:"About Me"},
  about_tag:{id:"Menggunakan data dan pemecahan masalah untuk membantu bisnis mengambil keputusan yang lebih baik.",en:"Using data and problem-solving to help businesses make better decisions."},
  a1:{id:"SQL, Excel, dan dashboard Metabase untuk memantau tren tiket dan performa SLA.",en:"SQL, Excel, and Metabase dashboards to track ticket trends and SLA performance."},
@@ -804,7 +847,7 @@ function detectLang(){
 }
 
 /* typing */
-(function(){const el=$("#typed");if(matchMedia("(prefers-reduced-motion: reduce)").matches){el.textContent=ROLES[0];return}
+(function(){const el=$("#typed");if(!el)return;if(matchMedia("(prefers-reduced-motion: reduce)").matches){el.textContent=ROLES[0];return}
 let r=0,i=0,d=false;(function t(){const w=ROLES[r];el.textContent=w.slice(0,i);
 if(!d&&i<w.length){i++;return setTimeout(t,90)}
 if(!d){d=true;return setTimeout(t,2000)}
