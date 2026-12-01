@@ -288,6 +288,12 @@ body.case-open #case{display:block}
 .gthumbs img{width:100%;height:100%;object-fit:cover;object-position:top}
 .play.sm{width:32px!important;height:32px!important;font-size:.75rem!important}
 .cbtns a.solid{background:var(--text);color:var(--bg)}
+.csteps.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.csteps.row div{flex-direction:column;align-items:flex-start;gap:8px;padding:18px}
+.cfull{margin-top:20px}
+.cbtns{gap:8px!important}
+.cbtns a{padding:8px 16px!important;font-size:.9rem}
+.gmain img{min-height:240px}
 @media(max-width:900px){.cbox{padding:22px 20px}}
 @media(max-width:900px){.chead .wrap{flex-direction:column;align-items:flex-start}.cgrid{grid-template-columns:1fr;gap:20px}.cres,.cprev{grid-template-columns:1fr 1fr}}
 .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:40px}
@@ -802,13 +808,12 @@ const items=pv?pv.map((c,k)=>{const [cap,u,vid]=Array.isArray(c)?c:[c];const im=
 const g0=items[0];
 const gal=p.conf?`<div class="cconf"><img src="${MI("lock")}" alt=""><p>${tr("conf_note")}</p></div>`:
 `<div class="gmain"><a id="gLink" href="${g0.u}" target="_blank" rel="noopener"><img id="gImg" src="${g0.im}" alt="">${g0.vid?'<i class="play">&#9654;</i>':""}</a><span class="gcap" id="gCap">${g0.cap}</span></div>
-${items.length>1?`<div class="gthumbs">${items.map((t,k)=>`<button class="${k?"":"on"}" data-g="${k}" aria-label="${t.cap}"><img src="${t.im}" alt="" loading="lazy">${t.vid?'<i class="play sm">&#9654;</i>':""}</button>`).join("")}</div>`:""}`;
+${items.length>1?`<div class="gthumbs">${items.map((t,k)=>`<button class="${k?"":"on"}" data-g="${k}" aria-label="${t.cap}"><img src="${t.im}" alt="">${t.vid?'<i class="play sm">&#9654;</i>':""}</button>`).join("")}</div>`:""}`;
 caseHTML._g=items;
 return `<article class="cs2"><div class="chead"><div class="wrap"><div><h1>${L(p.t)}</h1><div class="cpills"><span>${p.role}</span><span>${p.cat}</span><span>${L(p.dur)}</span></div></div><a href="#proyek" class="cback">&larr; ${tr("back_p")}</a></div></div>
 <div class="wrap cgrid"><div class="ccol">
 <section class="cbox">${H(1,"ctx")}<p class="lead">${L(p.ctx)}</p></section>
 <section class="cbox">${H(2,"contrib")}<ul class="clist">${L(p.ex).map(x=>`<li>${x}</li>`).join("")}</ul></section>
-<section class="cbox">${H(3,"appr")}<div class="csteps">${L(p.steps).map((x,k)=>`<div><span class="num">${String(k+1).padStart(2,"0")}</span><p>${x}</p></div>`).join("")}</div></section>
 <section class="cbox">${H(0,"deliv")}<div class="ctags2">${p.tools.map(t=>`<span>${t}</span>`).join("")}</div>
 ${p.docs?`<div class="cbtns">${p.docs.map(([u,n],k)=>`<a class="${k?"":"solid"}" href="${u}" target="_blank" rel="noopener">${L(n)} &#8599;</a>`).join("")}</div>`:""}</section>
 </div><div class="ccol">
@@ -816,6 +821,7 @@ ${p.docs?`<div class="cbtns">${p.docs.map(([u,n],k)=>`<a class="${k?"":"solid"}"
 <section class="cbox">${H(0,"res")}<div class="cres">${p.res.map(([a,b])=>`<div><span class="num">${L(a)}</span><small>${L(b)}</small></div>`).join("")}</div>
 ${H(0,"data")}<p>${L(p.data)}</p>${H(0,"rec")}<p>${L(p.rec)}</p></section>
 </div></div>
+<div class="wrap"><section class="cbox cfull">${H(3,"appr")}<div class="csteps row">${L(p.steps).map((x,k)=>`<div><span class="num">${String(k+1).padStart(2,"0")}</span><p>${x}</p></div>`).join("")}</div></section></div>
 </article>`}
 document.addEventListener("click",e=>{const b=e.target.closest(".gthumbs button");if(!b)return;const t=caseHTML._g[+b.dataset.g];
  $("#gImg").src=t.im;$("#gLink").href=t.u;$("#gCap").textContent=t.cap;
