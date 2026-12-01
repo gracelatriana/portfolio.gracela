@@ -154,6 +154,8 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .pcstrip em{font-style:normal;font-size:.85rem;white-space:nowrap;opacity:.9}
 .pcimg{position:relative;display:block;margin:24px 26px 0;height:280px;border-radius:16px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
 .pcimg svg{width:100%;height:100%;display:block;filter:sepia(.25)}
+.pcimg .pconf img{position:static;width:54px;height:54px;padding:0;background:none;inset:auto}
+.pcimg .pconf small img{width:13px;height:13px}
 .pcimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:14px;background:var(--card)}
 .pcbody{padding:20px 26px 24px;display:flex;flex-direction:column;flex:1}
 .pcbody h3{font-size:clamp(1.5rem,2vw,1.9rem);line-height:1.15;margin-bottom:10px}
@@ -786,7 +788,7 @@ const P=[
    steps:{id:["Usulan & approval BOD: diskusi dengan mentor dan atasan, lalu beberapa kali pitching","Build (Mei – Agustus): pembagian tugas dan review di meeting mingguan","Testing & fix bug (Agustus – September): log bug di Excel, tes berulang di dev dan UAT","Pilot (September): dipakai satu divisi selama satu bulan, kami jadi IT support","Approval & QA (Oktober): BOD menyetujui, tim QA menguji, bug terus diperbaiki","Rollout (November): pitching ke divisi lain, Ivanti mulai ditinggalkan"],en:["Proposal & BOD approval: discussions with my mentor and managers, then several pitches","Build (May – August): task split and progress review in weekly meetings","Testing & bug fixing (August – September): Excel bug log, repeated tests in dev and UAT","Pilot (September): used by one division for a month, with us as IT support","Approval & QA (October): BOD approved, the QA team tested, bugs kept being fixed","Rollout (November): pitches to other divisions, Ivanti phased out"]},
    res:[[{id:"6 bulan",en:"6 months"},{id:"Dari build sampai rollout",en:"From build to rollout"}],[{id:"Disetujui",en:"Approved"},{id:"Oleh BOD setelah pilot",en:"By the BOD after the pilot"}],[{id:"Lintas divisi",en:"Multi-division"},{id:"Menggantikan Ivanti",en:"Replacing Ivanti"}]],
    rec:{id:"Meeting mingguan dengan tim internal tetap berjalan untuk terus mengembangkan EPPM dan mencari cara agar user lebih mudah memahaminya.",en:"Weekly meetings with the internal team continue, to keep improving EPPM and find ways to help users understand it."}},
- {id:"itsm-dashboard-kalbe",conf:1,ic:"layout-dashboard",cat:"Data Analysis",ch:"bar",n:"SLA",tools:["SQL Server (SSMS)","Excel","Metabase"],role:"Data Analyst Intern (Data Analysis)",
+ {id:"itsm-dashboard-kalbe",conf:1,ic:"layout-dashboard",cat:"Data Analysis",ch:"bar",n:"SLA",tools:["SQL Server (SSMS)","Excel","Jupyter","Metabase"],role:"Data Analyst Intern (Data Analysis)",
   t:{id:"Dashboard Monitoring Layanan IT di Kalbe Farma",en:"IT Service Monitoring Dashboards at Kalbe Farma"},
   s:{id:"Menganalisis tiket service request dan insiden untuk memantau tren dan performa SLA.",en:"Analyzing service request and incident tickets to monitor trends and SLA performance."},
   nl:{id:"Performa layanan dipantau",en:"Service performance tracked"},dur:{id:"Februari – Juli 2026",en:"February – July 2026"},
