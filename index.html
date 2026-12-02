@@ -611,6 +611,8 @@ background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,255,25
 .cproc.row li{flex-direction:column;gap:6px;align-items:flex-start}
 .crec{margin-top:20px;border-top:1px solid #E6DACB;padding-top:4px}
 .crec p{font-size:14px;line-height:1.7;color:#292321;margin:0}
+.arr{display:inline-block;animation:none!important}
+a:hover .arr,a:focus .arr,a:active .arr,[data-t]:hover .arr{animation:bob .7s ease-in-out infinite!important}
 /* about: exact reference grid (7/5) */
 .ab2{padding-left:0!important;padding-right:0!important;max-width:none!important}
 .ab2{margin-top:0!important;padding-top:clamp(48px,6vw,80px)!important;padding-bottom:clamp(48px,6vw,80px)}
@@ -878,7 +880,7 @@ const T={
  cv_demo:{id:"Pratinjau: setelah di-hosting, tombol ini mengunduh file PDF dari folder /cv/.",en:"Preview: once hosted, this button downloads the PDF from the /cv/ folder."},
  reply:{id:"Biasanya saya balas dalam satu hari kerja.",en:"I usually reply within one business day."},
  ct_label:{id:"Terima kasih sudah melihat portofolio saya",en:"Thank you for exploring my portfolio"},ct_h:{id:"Mari Wujudkan Ide Menjadi Hasil Nyata.",en:"Let's Turn Ideas into Real Results."},
- ct_p:{id:"Saya terbuka untuk posisi Data Analyst, Business Analyst, atau Project Manager, terutama di tim yang percaya data yang rapi dan analisis yang tajam bisa membuat bisnis bergerak lebih cepat.",en:"Open to opportunities as a Data Analyst, Business Analyst, or Project Manager, where clean data and sharp analysis help a business move faster."},rights:{id:"Hak cipta dilindungi.",en:"All rights reserved."},
+ ct_p:{id:"Saya sedang mencari peluang sebagai Data Analyst, Business Analyst, atau Project Manager. Kalau ada yang ingin didiskusikan, jangan ragu untuk menghubungi saya.",en:"I'm looking for opportunities as a Data Analyst, Business Analyst, or Project Manager. If you'd like to talk, feel free to reach out."},rights:{id:"Hak cipta dilindungi.",en:"All rights reserved."},
  copy:{id:"Salin",en:"Copy"},copied:{id:"Tersalin",en:"Copied"},
  f_name:{id:"Nama",en:"Name"},f_msg:{id:"Pesan",en:"Message"},f_send:{id:"Kirim Pesan",en:"Send Message"},
  f_sent:{id:"Ini versi pratinjau, pesan belum terkirim. Setelah website di-hosting, form ini disambungkan ke Formspree.",en:"This is a preview, the message was not sent. Once the site is hosted, this form will be connected to Formspree."},
@@ -1138,6 +1140,7 @@ function setLang(l,save){
  LANG=l;cvLang=l;document.documentElement.lang=l;
  if(save){try{localStorage.setItem("lang",l)}catch(e){}}
  $$("[data-t]").forEach(el=>{el.textContent=tr(el.dataset.t)});
+ $$("[data-t]").forEach(el=>{const t=el.textContent;if(/↓\s*$/.test(t)){el.textContent=t.replace(/\s*↓\s*$/,"")+" ";const sp=document.createElement("span");sp.className="arr";sp.textContent="↓";el.append(sp)}});
  $$(".lang button").forEach(b=>b.classList.toggle("on",b.dataset.lang===l));
  document.title=l==="id"?"Gracela Triana | Data & Business Analyst":"Gracela Triana | Data & Business Analyst Portfolio";
  renderTabs();grid();renderStatic();cv();
