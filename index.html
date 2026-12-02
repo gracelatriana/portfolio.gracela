@@ -506,6 +506,61 @@ footer .big{width:100%;font-family:"Instrument Serif",Georgia,serif;font-weight:
 .lang button{background:none;border:none;padding:4px 10px;border-radius:999px;font:600 .75rem Inter,sans-serif;color:var(--muted);cursor:pointer}
 .lang button.on{background:var(--text);color:var(--bg)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
+
+/* ===== typography & sizing matched to reference (gurveen-portofolio) ===== */
+:root{--text:#4A2525;--muted:#654635;--acc:#4A2525;--acc2:#654635;--bg:#FAF7F2;--card:#FFFDF9;--line:#E6DACB}
+body{color:#292321;font-size:14.5px}
+.wrap{max-width:1320px;padding:0 clamp(24px,4.2vw,80px)}
+section{padding:clamp(48px,6vw,80px) 0}
+header .wrap{max-width:none;padding:0 clamp(24px,4.2vw,80px)}
+.brand{font-size:24px}
+.menu a{font-size:13px;color:#654635;font-weight:500;padding:6px 12px;border-radius:999px}
+.menu a:hover{color:#4A2525;background:rgba(230,218,203,.45)}
+.menu .btn-sm{font-size:12px;padding:6px 16px;border-width:1.5px}
+/* section headings */
+.abhead h2,.exhead h2,.xp-h,.sk-h,.ct-h,#proyek h2,.head h2{font-size:clamp(30px,3.8vw,50px)!important;line-height:1.25;letter-spacing:-.02em;color:#4A2525;font-weight:400}
+.exhead p,.xp-sub,.sk-sub{font-size:13.5px!important;color:#654635}
+.abhead p{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:20px!important;color:#654635}
+.label,.hl .label{font-size:11px!important;letter-spacing:1.6px!important;font-weight:600!important;color:#654635}
+/* hero */
+.hname{font-size:clamp(38px,6.3vw,108px)!important;line-height:.95}
+.hsub{font-size:14.5px!important;color:#654635}
+/* about */
+.ab2,.exs .wrap,.hero2{width:auto!important;left:0!important;transform:none!important;max-width:1320px;margin-left:auto;margin-right:auto;padding:0 clamp(24px,4.2vw,80px)}
+.hero2{max-width:1500px}
+.abmain,.abc,.exrow,.skrow,.xp article,.pc2,.cbox{background:#F5EFE6;border-color:#E6DACB;border-radius:18px}
+.abstrip{padding:12px 28px;font-size:11px;letter-spacing:1.4px;font-weight:500}
+.abstrip i{font-size:16px}
+.abbody p{font-size:14.5px;line-height:1.75;color:#292321}
+.abmini h4{font-size:18px}.abmini small{font-size:12px}
+.abc h3{font-size:24px}.abc h3 span{font-size:20px}
+.abc p{font-size:13.5px;line-height:1.65}
+.abtags span{font-size:10.5px;padding:2px 10px}
+/* expertise */
+.exl h3{font-size:28px}
+.exl p{font-size:14.5px}
+.exno{width:40px;height:40px;font-size:20px}
+.exi h4{font-size:14.5px}
+.exi p{font-size:13px}
+/* tools */
+.skrow .cat{font-size:10.5px!important;letter-spacing:1.6px}
+.skrow h3{font-size:clamp(20px,1.9vw,26px)!important}
+.chip{font-size:13px!important;padding:6px 12px!important}
+.chip img,.chip .ini{width:20px!important;height:20px!important}
+.chip .tag{font-size:9.5px}
+/* experience */
+.xp time{font-size:11px}.xp .type{font-size:10.5px}
+.xp h3{font-size:24px!important}.xp .org{font-size:14.5px}
+.xp li{font-size:13.5px}
+.certs h3{font-size:clamp(24px,2.6vw,34px)}
+.certs td{font-size:13.5px}
+/* projects */
+.pcstrip span{font-size:11px;letter-spacing:1.4px;font-weight:500}
+.pcstrip em{font-size:12px}
+.pcbody h3{font-size:24px!important}
+.pcbody p{font-size:13.5px}
+.pctags span{font-size:10.5px;padding:2px 10px}
+.pcbtn{font-size:12px;padding:5px 14px;font-weight:500}
 </style>
 </head>
 <body>
@@ -766,12 +821,12 @@ const SKILLS=[
  ["Business Intelligence",[["Metabase","adv"],["Looker Studio","adv"],["Power BI","mid"],["Tableau","mid"]]],
  ["Business Analysis",[["Requirements Gathering","adv"],["SCQA & Issue Tree","adv"],["TAM–SAM–SOM","adv"],[{id:"Analisis Kompetitor",en:"Competitor Analysis"},"adv"],["Survey Design","adv"],["KPI Setting","adv"]]],
  [{id:"Manajemen Proyek",en:"Project Management"},[["Jira","mid"],["Notion","adv"],["Stakeholder Management","adv"],["Change Request","adv"],["Bug Tracking","adv"],["UAT","adv"],["Data Migration","adv"],["User Training","adv"],["Agile / Scrum","mid"]]],
- [{id:"AI & Pengembangan",en:"AI & Development"},[["Claude","adv"],["VS Code","adv"],["GitHub","adv"],["Redis","mid"],["Figma","adv"]]]
+ [{id:"AI & Pengembangan",en:"AI & Development"},[["Claude","adv"],["VS Code","adv"],["GitHub","adv"],["Red Hat","mid"],["Figma","adv"]]]
 ];
 
 /* Ikon dari api.iconify.design (logo berwarna untuk tools, ikon garis untuk metode). */
 const IC=s=>"https://api.iconify.design/"+s+".svg",MI=s=>IC("lucide/"+s)+"?color=%234A1F24";
-const ICON={"SQL Server":IC("devicon/microsoftsqlserver"),"BigQuery":"https://cdn.simpleicons.org/googlebigquery","Microsoft Excel":IC("vscode-icons/file-type-excel"),"PostgreSQL":IC("logos/postgresql"),"Python":IC("logos/python"),"Jupyter":IC("logos/jupyter"),"Redis":IC("logos/redis"),
+const ICON={"SQL Server":IC("devicon/microsoftsqlserver"),"BigQuery":"https://cdn.simpleicons.org/googlebigquery","Microsoft Excel":IC("vscode-icons/file-type-excel"),"PostgreSQL":IC("logos/postgresql"),"Python":IC("logos/python"),"Jupyter":IC("logos/jupyter"),"Red Hat":IC("logos/redhat-icon"),
  "Metabase":IC("logos/metabase"),"Looker Studio":IC("logos/looker-icon"),"Power BI":IC("logos/microsoft-power-bi"),"Tableau":IC("logos/tableau-icon"),
  "Jira":IC("logos/jira"),"Notion":IC("logos/notion-icon"),"Claude":IC("logos/claude-icon"),"VS Code":IC("logos/visual-studio-code"),"GitHub":IC("logos/github-icon"),"Figma":IC("logos/figma"),
  "Requirements Gathering":MI("clipboard-list"),"SCQA & Issue Tree":MI("git-branch"),"TAM–SAM–SOM":MI("target"),"Competitor Analysis":MI("search"),"Survey Design":MI("file-question"),"KPI Setting":MI("bar-chart-3"),
@@ -779,7 +834,7 @@ const ICON={"SQL Server":IC("devicon/microsoftsqlserver"),"BigQuery":"https://cd
 const CATS=["Data Analysis","Business Analysis","Project Management"];
 
 const P=[
-  {id:"eppm-kalbe",conf:1,ic:"app-window",cat:"Project Management",ch:"flow",n:"EPPM",tools:["Claude","VS Code","GitHub","Redis","Excel"],role:"Data Analyst Intern (Project Management)",
+  {id:"eppm-kalbe",conf:1,ic:"app-window",cat:"Project Management",ch:"flow",n:"EPPM",tools:["Claude","VS Code","GitHub","Red Hat","Excel"],role:"Data Analyst Intern (Project Management)",
    t:{id:"EPPM: Aplikasi ITSM Pengganti Ivanti di Kalbe Farma",en:"EPPM: In-house ITSM App Replacing Ivanti at Kalbe Farma"},
    s:{id:"Dari usulan sampai rollout: membangun aplikasi IT service management internal pengganti Ivanti dalam enam bulan.",en:"From proposal to rollout: building an in-house IT service management app to replace Ivanti in six months."},
    nl:{id:"Dari ide sampai dipakai lintas divisi",en:"From idea to cross-division rollout"},dur:{id:"Mei 2026 – sekarang",en:"May 2026 – present"},
