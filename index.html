@@ -606,6 +606,11 @@ background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,255,25
 .ct-links i{font-size:13px!important}
 .ct-foot{border-top:0!important;padding-top:0!important;font-size:12px!important}
 .gthumbs{grid-template-columns:repeat(auto-fit,minmax(0,1fr))!important}
+.cs3 .cfull{margin-top:24px}
+.cproc.row{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.cproc.row li{flex-direction:column;gap:6px;align-items:flex-start}
+.crec{margin-top:20px;border-top:1px solid #E6DACB;padding-top:4px}
+.crec p{font-size:14px;line-height:1.7;color:#292321;margin:0}
 /* about: exact reference grid (7/5) */
 .ab2{padding-left:0!important;padding-right:0!important;max-width:none!important}
 .ab2{margin-top:0!important;padding-top:clamp(48px,6vw,80px)!important;padding-bottom:clamp(48px,6vw,80px)}
@@ -1088,16 +1093,17 @@ return `<article class="cs2 cs3"><div class="chead"><div class="wrap"><div><h1>$
 <div class="wrap cgrid"><div class="ccol">
 <section class="cbox"><h4 class="ch">${tr("ov")}</h4><p class="lead">${L(p.ctx)}</p><p class="csub">${L(p.data)}</p></section>
 <section class="cbox"><h4 class="ch">${tr("contrib")}</h4><ul class="clist">${L(p.ex).map(x=>`<li>${x}</li>`).join("")}</ul></section>
-<section class="cbox"><h4 class="ch">${tr("res")}</h4><div class="cres">${p.res.map(([a,b])=>`<div><span class="num">${L(a)}</span><small>${L(b)}</small></div>`).join("")}</div></section>
-${docs.length?`<section class="cbox"><h4 class="ch">${tr("kdeliv")}</h4>`+`<div class="cbtns">${docs.map(([u,n],k)=>`<a class="${k?"":"pri"}" href="${u}" target="_blank" rel="noopener">${L(n)} &#8599;</a>`).join("")}</div>` +"</section>":""}
+${docs.length?`<section class="cbox"><h4 class="ch">${tr("kdeliv")}</h4><div class="cbtns">${docs.map(([u,n],k)=>`<a class="${k?"":"pri"}" href="${u}" target="_blank" rel="noopener">${L(n)} &#8599;</a>`).join("")}</div></section>`:""}
 </div><div class="ccol">
 <section class="cbox"><div class="ghead"><h4 class="ch">${tr("preview")}</h4>${p.conf||items.length<2?"":`<small>${tr("g_hint")}</small>`}</div>${gal}</section>
-<section class="cbox"><h4 class="ch">${tr("proc")}</h4><ol class="cproc">${L(p.steps).map((x,k)=>`<li><span>${String(k+1).padStart(2,"0")}</span>${x}</li>`).join("")}</ol>
+<section class="cbox">
 ${sw.length?`<h4 class="ch">Tools</h4><div class="ctags2 ctool">${sw.map(t=>`<span>${icn(t)}${t}</span>`).join("")}</div>`:""}
 ${me.length?`<h4 class="ch">${tr("meth")}</h4><div class="ctags2">${me.map(t=>`<span>${t}</span>`).join("")}</div>`:""}
-<h4 class="ch">${tr("rec")}</h4><p class="csub" style="margin:0">${L(p.rec)}</p>
+<h4 class="ch">${tr("res")}</h4><div class="cres">${p.res.map(([a,b])=>`<div><span class="num">${L(a)}</span><small>${L(b)}</small></div>`).join("")}</div>
 </section>
 </div></div>
+<div class="wrap"><section class="cbox cfull"><h4 class="ch">${tr("proc")}</h4><ol class="cproc row">${L(p.steps).map((x,k)=>`<li><span>${String(k+1).padStart(2,"0")}</span>${x}</li>`).join("")}</ol>
+<div class="crec"><h4 class="ch">${tr("rec")}</h4><p>${L(p.rec)}</p></div></section></div>
 </article>`}
 document.addEventListener("click",e=>{const b=e.target.closest(".gthumbs button");if(!b)return;const t=caseHTML._g[+b.dataset.g];
  $("#gImg").src=t.im;$("#gLink").href=t.u;$("#gCap").textContent=t.cap;
