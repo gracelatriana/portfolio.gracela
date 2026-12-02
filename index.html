@@ -571,6 +571,40 @@ header .wrap{max-width:none;padding:0 clamp(24px,4.2vw,80px)}
 .face::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:var(--go,0);transition:opacity .3s;
 background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.55),rgba(255,236,214,.18) 28%,transparent 55%),linear-gradient(115deg,transparent 30%,rgba(255,255,255,.22) calc(var(--gx,50%) - 5%),transparent calc(var(--gx,50%) + 15%));mix-blend-mode:soft-light}
 .face.back::after{mix-blend-mode:screen;opacity:calc(var(--go,0)*.5)}
+
+/* case page v3 (reference layout) */
+.cs3 .cgrid{grid-template-columns:1fr 1.25fr;gap:24px;padding-top:32px;align-items:start}
+.cs3 .cbox{background:#F5EFE6;border:1px solid #E6DACB;border-radius:18px;padding:24px 28px}
+.cs3 .ch{font-size:11px!important;letter-spacing:1.6px!important;font-weight:600;color:#654635;margin:22px 0 12px}
+.cs3 .cbox>.ch:first-child,.cs3 .ghead .ch{margin-top:0}
+.cs3 .lead{font-size:14.5px!important;line-height:1.75;color:#292321;text-align:justify;opacity:1}
+.cs3 .csub{font-size:13.5px;line-height:1.7;color:#654635;margin-top:10px;opacity:1}
+.cs3 .clist li{font-size:14.5px;line-height:1.75;padding:3px 0 3px 18px;text-align:justify}
+.cs3 .ctags2{gap:8px}
+.cs3 .ctags2 span{font-size:13px;padding:5px 12px;background:#FAF7F2;border-color:#E6DACB;display:inline-flex;align-items:center;gap:8px}
+.cs3 .ctool img{width:16px;height:16px;object-fit:contain}
+.cs3 .cbtns{margin-top:18px}
+.cs3 .cbtns a{font-size:13px!important;padding:8px 18px!important}
+.cs3 .cbtns a.pri{background:#4A2525;color:#FAF7F2;border-color:#4A2525}
+.cs3 .cbtns a.pri:hover{background:#654635}
+.cs3 .cres div{background:#FAF7F2;border-color:#E6DACB;border-radius:12px;padding:14px}
+.cs3 .cres .num{font-family:"Instrument Serif",Georgia,serif;font-size:26px;color:#4A2525}
+.cs3 .cres small{font-size:11.5px}
+.cproc{list-style:none;display:grid;gap:8px;padding:0;margin:0}
+.cproc li{display:flex;gap:12px;align-items:baseline;background:#FAF7F2;border:1px solid #E6DACB;border-radius:12px;padding:10px 14px;font-size:13.5px;line-height:1.55;color:#292321}
+.cproc span{font-family:"Instrument Serif",Georgia,serif;font-size:18px;color:#654635;flex:none;width:24px}
+@media(max-width:900px){.cs3 .cgrid{grid-template-columns:1fr}}
+.cs3 .cbtns{margin-top:0}
+/* contact: reference sizes */
+.ct{padding:clamp(56px,7vw,88px) 0 32px!important}
+.ct::before{width:560px;height:560px;right:-160px;top:70px}
+.ct-label{font-size:11px!important;letter-spacing:1.6px!important}
+.ct-h{font-size:clamp(30px,3.8vw,50px)!important;line-height:1.15!important;color:#FAF7F2!important;margin:12px 0 22px!important}
+.ct-p{font-size:14.5px!important;max-width:660px!important;color:#F1E6DC}
+.ct-links{gap:12px!important;max-width:820px!important;margin:28px 0 56px!important}
+.ct-links a{padding:10px 22px!important;font-size:13px!important;border-width:1.5px}
+.ct-links i{font-size:13px!important}
+.ct-foot{border-top:0!important;padding-top:0!important;font-size:12px!important}
 /* about: exact reference grid (7/5) */
 .ab2{padding-left:0!important;padding-right:0!important;max-width:none!important}
 .ab2{margin-top:0!important;padding-top:clamp(48px,6vw,80px)!important;padding-bottom:clamp(48px,6vw,80px)}
@@ -606,7 +640,7 @@ background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,255,25
       <a href="#cv" data-home>CV</a>
       <a href="#kontak" data-home data-t="nav_contact"></a>
       <div class="lang" role="group" aria-label="Language"><button data-lang="id">ID</button><button data-lang="en">EN</button></div>
-      <a href="#kontak" class="btn btn-sm" data-home><span data-t="nav_touch"></span> &#8599;</a>
+      <a href="mailto:gracelatriana04049@gmail.com?subject=Hello%20Gracela" class="btn btn-sm"><span data-t="nav_touch"></span> &#8599;</a>
     </nav>
     <button class="toggle" id="toggle" aria-label="Menu">Menu</button>
   </div>
@@ -751,6 +785,7 @@ background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,255,25
       <a href="mailto:gracelatriana04049@gmail.com"><span>Email &middot; gracelatriana04049@gmail.com</span><i>&#8599;</i></a>
       <a href="https://www.linkedin.com/in/gracela-triana" target="_blank" rel="noopener"><span>LinkedIn &middot; linkedin.com/in/gracela-triana</span><i>&#8599;</i></a>
       <a href="#cv" data-home><span>CV &middot; <span data-t="dl_cv"></span></span><i>&#8599;</i></a>
+      <a href="https://gracela-portfolio.vercel.app" target="_blank" rel="noopener"><span>Portfolio &middot; gracela-portfolio.vercel.app</span><i>&#8599;</i></a>
     </div>
     <div class="ct-foot">&copy; 2026 Gracela Triana. <span data-t="rights"></span></div>
   </div>
@@ -820,7 +855,7 @@ const T={
  adv:{id:"Mahir",en:"Advanced"},mid:{id:"Menengah",en:"Intermediate"},
  proj_h:{id:"Studi kasus pilihan",en:"Selected case studies"},all:{id:"Semua",en:"All"},
  see_case:{id:"Lihat studi kasus →",en:"View case study →"},details:{id:"Lihat Detail Proyek",en:"View Project Details"},
- back:{id:"← Kembali ke proyek",en:"← Back to projects"},back_p:{id:"Kembali ke Proyek",en:"Back to Projects"},contrib:{id:"Kontribusi Saya",en:"My Contributions"},deliv:{id:"Tools & Metode",en:"Tools & Methods"},preview:{id:"Pratinjau Proyek",en:"Project Preview"},g_hint:{id:"Klik gambar untuk memperbesar",en:"Click image to enlarge"},conf_note:{id:"Proyek internal perusahaan. Dashboard, aplikasi, dan data tidak dapat ditampilkan karena bersifat rahasia.",en:"Internal company project. Dashboards, the application, and data are confidential and cannot be shown."},conf_tag:{id:"Proyek internal",en:"Internal project"},role:{id:"Peran",en:"Role"},dur:{id:"Durasi",en:"Duration"},
+ back:{id:"← Kembali ke proyek",en:"← Back to projects"},back_p:{id:"Kembali ke Proyek",en:"Back to Projects"},ov:{id:"Ringkasan",en:"Overview"},kdeliv:{id:"Hasil Kerja Utama",en:"Key Deliverables"},proc:{id:"Proses",en:"Process"},meth:{id:"Metode",en:"Methods"},contrib:{id:"Kontribusi Saya",en:"My Contributions"},deliv:{id:"Tools & Metode",en:"Tools & Methods"},preview:{id:"Pratinjau Proyek",en:"Project Preview"},g_hint:{id:"Klik gambar untuk memperbesar",en:"Click image to enlarge"},conf_note:{id:"Proyek internal perusahaan. Dashboard, aplikasi, dan data tidak dapat ditampilkan karena bersifat rahasia.",en:"Internal company project. Dashboards, the application, and data are confidential and cannot be shown."},conf_tag:{id:"Proyek internal",en:"Internal project"},role:{id:"Peran",en:"Role"},dur:{id:"Durasi",en:"Duration"},
  exec:{id:"Ringkasan Eksekutif",en:"Executive Summary"},ctx:{id:"Gambaran Umum",en:"Overview"},data:"Data",
  appr:{id:"Pendekatan",en:"Approach"},res:{id:"Hasil",en:"Results"},rec:{id:"Rekomendasi",en:"Recommendation"},
  fig:{id:"Pratinjau segera hadir",en:"Preview coming soon"},
@@ -1044,18 +1079,24 @@ const gal=p.conf?`<div class="cconf"><img src="${MI("lock")}" alt=""><p>${tr("co
 `<div class="gmain"><a id="gLink" href="${g0.u}" target="_blank" rel="noopener"><img id="gImg" src="${g0.im}" alt="">${g0.vid?'<i class="play">&#9654;</i>':""}</a><span class="gcap" id="gCap">${g0.cap}</span></div>
 ${items.length>1?`<div class="gthumbs">${items.map((t,k)=>`<button class="${k?"":"on"}" data-g="${k}" aria-label="${t.cap}"><img src="${t.im}" alt="">${t.vid?'<i class="play sm">&#9654;</i>':""}</button>`).join("")}</div>`:""}`;
 caseHTML._g=items;
-return `<article class="cs2"><div class="chead"><div class="wrap"><div><h1>${L(p.t)}</h1><div class="cpills"><span>${p.role}</span><span>${p.cat}</span><span>${L(p.dur)}</span></div></div><a href="#proyek" class="cback">&larr; ${tr("back_p")}</a></div></div>
+const AL={"Excel":"Microsoft Excel","SQL Server (SSMS)":"SQL Server","BigQuery (SQL)":"BigQuery"},IK=t=>ICON[t]||ICON[AL[t]];
+const icn=t=>{const k=IK(t);return k?`<img src="${String(k).startsWith("http")?k:"https://cdn.simpleicons.org/"+k}" alt="" onerror="this.remove()">`:""};
+const sw=p.tools.filter(t=>IK(t)||t==="PowerPoint"),me=p.tools.filter(t=>!(IK(t)||t==="PowerPoint"));
+const docs=p.docs||[];
+return `<article class="cs2 cs3"><div class="chead"><div class="wrap"><div><h1>${L(p.t)}</h1><div class="cpills"><span>${p.role}</span><span>${p.cat}</span><span>${L(p.dur)}</span></div></div><a href="#proyek" class="cback">&larr; ${tr("back_p")}</a></div></div>
 <div class="wrap cgrid"><div class="ccol">
-<section class="cbox">${H(1,"ctx")}<p class="lead">${L(p.ctx)}</p></section>
-<section class="cbox">${H(2,"contrib")}<ul class="clist">${L(p.ex).map(x=>`<li>${x}</li>`).join("")}</ul></section>
-<section class="cbox">${H(0,"deliv")}<div class="ctags2">${p.tools.map(t=>`<span>${t}</span>`).join("")}</div>
-${p.docs?`<div class="cbtns">${p.docs.map(([u,n],k)=>`<a href="${u}" target="_blank" rel="noopener">${L(n)} &#8599;</a>`).join("")}</div>`:""}</section>
+<section class="cbox"><h4 class="ch">${tr("ov")}</h4><p class="lead">${L(p.ctx)}</p><p class="csub">${L(p.data)}</p></section>
+<section class="cbox"><h4 class="ch">${tr("contrib")}</h4><ul class="clist">${L(p.ex).map(x=>`<li>${x}</li>`).join("")}</ul></section>
+<section class="cbox"><h4 class="ch">${tr("res")}</h4><div class="cres">${p.res.map(([a,b])=>`<div><span class="num">${L(a)}</span><small>${L(b)}</small></div>`).join("")}</div></section>
+${docs.length?`<section class="cbox"><h4 class="ch">${tr("kdeliv")}</h4>`+`<div class="cbtns">${docs.map(([u,n],k)=>`<a class="${k?"":"pri"}" href="${u}" target="_blank" rel="noopener">${L(n)} &#8599;</a>`).join("")}</div>` +"</section>":""}
 </div><div class="ccol">
-<section class="cbox"><div class="ghead">${H(0,"preview")}${p.conf||items.length<2?"":`<small>${tr("g_hint")}</small>`}</div>${gal}</section>
-<section class="cbox">${H(0,"res")}<div class="cres">${p.res.map(([a,b])=>`<div><span class="num">${L(a)}</span><small>${L(b)}</small></div>`).join("")}</div>
-${H(0,"data")}<p>${L(p.data)}</p>${H(0,"rec")}<p>${L(p.rec)}</p></section>
+<section class="cbox"><div class="ghead"><h4 class="ch">${tr("preview")}</h4>${p.conf||items.length<2?"":`<small>${tr("g_hint")}</small>`}</div>${gal}</section>
+<section class="cbox"><h4 class="ch">${tr("proc")}</h4><ol class="cproc">${L(p.steps).map((x,k)=>`<li><span>${String(k+1).padStart(2,"0")}</span>${x}</li>`).join("")}</ol>
+${sw.length?`<h4 class="ch">Tools</h4><div class="ctags2 ctool">${sw.map(t=>`<span>${icn(t)}${t}</span>`).join("")}</div>`:""}
+${me.length?`<h4 class="ch">${tr("meth")}</h4><div class="ctags2">${me.map(t=>`<span>${t}</span>`).join("")}</div>`:""}
+<h4 class="ch">${tr("rec")}</h4><p class="csub" style="margin:0">${L(p.rec)}</p>
+</section>
 </div></div>
-<div class="wrap"><section class="cbox cfull">${H(3,"appr")}<div class="csteps row">${L(p.steps).map((x,k)=>`<div><span class="num">${String(k+1).padStart(2,"0")}</span><p>${x}</p></div>`).join("")}</div></section></div>
 </article>`}
 document.addEventListener("click",e=>{const b=e.target.closest(".gthumbs button");if(!b)return;const t=caseHTML._g[+b.dataset.g];
  $("#gImg").src=t.im;$("#gLink").href=t.u;$("#gCap").textContent=t.cap;
