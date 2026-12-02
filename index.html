@@ -762,16 +762,16 @@ const T={
 };
 
 const SKILLS=[
- [{id:"Analisis Data",en:"Data Analysis"},[["SQL Server","adv"],["BigQuery","adv"],["Microsoft Excel","adv"],["PostgreSQL","mid"],["Python","mid"]]],
+ [{id:"Analisis Data",en:"Data Analysis"},[["SQL Server","adv"],["BigQuery","adv"],["Microsoft Excel","adv"],["PostgreSQL","mid"],["Python","mid"],["Jupyter","mid"]]],
  ["Business Intelligence",[["Metabase","adv"],["Looker Studio","adv"],["Power BI","mid"],["Tableau","mid"]]],
  ["Business Analysis",[["Requirements Gathering","adv"],["SCQA & Issue Tree","adv"],["TAM–SAM–SOM","adv"],[{id:"Analisis Kompetitor",en:"Competitor Analysis"},"adv"],["Survey Design","adv"],["KPI Setting","adv"]]],
  [{id:"Manajemen Proyek",en:"Project Management"},[["Jira","mid"],["Notion","adv"],["Stakeholder Management","adv"],["Change Request","adv"],["Bug Tracking","adv"],["UAT","adv"],["Data Migration","adv"],["User Training","adv"],["Agile / Scrum","mid"]]],
- [{id:"AI & Pengembangan",en:"AI & Development"},[["Claude","adv"],["VS Code","adv"],["GitHub","adv"],["Figma","adv"]]]
+ [{id:"AI & Pengembangan",en:"AI & Development"},[["Claude","adv"],["VS Code","adv"],["GitHub","adv"],["Redis","mid"],["Figma","adv"]]]
 ];
 
 /* Ikon dari api.iconify.design (logo berwarna untuk tools, ikon garis untuk metode). */
 const IC=s=>"https://api.iconify.design/"+s+".svg",MI=s=>IC("lucide/"+s)+"?color=%234A1F24";
-const ICON={"SQL Server":IC("devicon/microsoftsqlserver"),"BigQuery":"https://cdn.simpleicons.org/googlebigquery","Microsoft Excel":IC("vscode-icons/file-type-excel"),"PostgreSQL":IC("logos/postgresql"),"Python":IC("logos/python"),
+const ICON={"SQL Server":IC("devicon/microsoftsqlserver"),"BigQuery":"https://cdn.simpleicons.org/googlebigquery","Microsoft Excel":IC("vscode-icons/file-type-excel"),"PostgreSQL":IC("logos/postgresql"),"Python":IC("logos/python"),"Jupyter":IC("logos/jupyter"),"Redis":IC("logos/redis"),
  "Metabase":IC("logos/metabase"),"Looker Studio":IC("logos/looker-icon"),"Power BI":IC("logos/microsoft-power-bi"),"Tableau":IC("logos/tableau-icon"),
  "Jira":IC("logos/jira"),"Notion":IC("logos/notion-icon"),"Claude":IC("logos/claude-icon"),"VS Code":IC("logos/visual-studio-code"),"GitHub":IC("logos/github-icon"),"Figma":IC("logos/figma"),
  "Requirements Gathering":MI("clipboard-list"),"SCQA & Issue Tree":MI("git-branch"),"TAM–SAM–SOM":MI("target"),"Competitor Analysis":MI("search"),"Survey Design":MI("file-question"),"KPI Setting":MI("bar-chart-3"),
@@ -983,7 +983,7 @@ function route(scroll){const h=location.hash.slice(1),i=P.findIndex(p=>p.id===h)
 window.addEventListener("hashchange",()=>route());
 
 function renderStatic(){
- $("#skills").innerHTML=SKILLS.map(([h,l])=>`<div class="skrow"><div><div class="cat">${tr("cat")} · ${l.length} ${tr("tools_n")}</div><h3>${L(h)}</h3></div><div class="chips">${l.map(([a,b])=>{const n=L(a),k=ICON[n]||ICON[a.id||a];const ini=`<span class="ini">${n.replace(/[^A-Za-z ]/g,"").split(" ").filter(Boolean).map(w=>w[0]).join("").slice(0,2).toUpperCase()}</span>`;return `<span class="chip ${b}">${k?`<img src="${String(k).startsWith("http")?k:"https://cdn.simpleicons.org/"+k}" alt="" onerror="this.outerHTML='${ini.replace(/"/g,"&quot;")}'">`:ini}${n}${b==="mid"?`<span class="tag">${tr("mid")}</span>`:""}</span>`}).join("")}</div></div>`).join("");
+ $("#skills").innerHTML=SKILLS.map(([h,l])=>`<div class="skrow"><div><div class="cat">${tr("cat")} · ${l.length} ${tr("tools_n")}</div><h3>${L(h)}</h3></div><div class="chips">${l.map(([a,b])=>{const n=L(a),k=ICON[n]||ICON[a.en||a.id||a];const ini=`<span class="ini">${n.replace(/[^A-Za-z ]/g,"").split(" ").filter(Boolean).map(w=>w[0]).join("").slice(0,2).toUpperCase()}</span>`;return `<span class="chip ${b}">${k?`<img src="${String(k).startsWith("http")?k:"https://cdn.simpleicons.org/"+k}" alt="" onerror="this.outerHTML='${ini.replace(/"/g,"&quot;")}'">`:ini}${n}${b==="mid"?`<span class="tag">${tr("mid")}</span>`:""}</span>`}).join("")}</div></div>`).join("");
  $("#xp").innerHTML=XP.map(([w,t,o,l],i)=>{const ty=/intern/i.test(L(t))?"t_intern":/part-time/i.test(L(t))?"t_part":"t_full";return `<article><div class="top-row"><time>${L(w)}</time><span class="type">${tr(ty)}</span></div><h3>${L(t)}</h3><div class="org">${L(o)}</div><ul>${L(l).map(x=>`<li>${x}</li>`).join("")}</ul></article>`}).join("");
  $("#certs").innerHTML=CERTS.map(([n,o,y],i)=>`<tr><td>${n}</td><td class="hide muted">${o}</td><td class="num" style="font-weight:500">${y}</td><td style="text-align:right;white-space:nowrap"><a href="#sertifikat" data-cert="${i}">${tr("view_cert")}</a></td></tr>`).join("");
 }
@@ -1040,15 +1040,15 @@ route();
 (()=>{const sw=document.getElementById("swing"),ci=document.getElementById("cardin");if(!sw)return;
 let a=0,v=0,drag=false,moved=false,px=0,py=0,last=0,lt=0,sx=0,sy=0;
 const R=Math.PI/180;
-const loop=()=>{if(!drag){v+=-Math.sin(a*R)*0.9;v*=0.985;a+=v}sw.style.transform=`rotate(${a}deg)`;requestAnimationFrame(loop)};loop();
-setTimeout(()=>{v=1.6},500);
-const ang=e=>{const d=Math.atan2(e.clientX-px,e.clientY-py)/R;return -Math.max(-70,Math.min(70,d))};
+const loop=()=>{if(!drag){v+=-Math.sin(a*R)*0.5;v*=0.955;a+=v}sw.style.transform=`rotate(${a}deg)`;requestAnimationFrame(loop)};loop();
+setTimeout(()=>{v=0.8},500);
+const ang=e=>{const d=Math.atan2(e.clientX-px,e.clientY-py)/R;return -Math.max(-40,Math.min(40,d))};
 sw.addEventListener("pointerdown",e=>{const r=sw.getBoundingClientRect();px=r.left+r.width/2;py=r.top-4;drag=true;moved=false;sx=e.clientX;sy=e.clientY;last=a;lt=performance.now();sw.setPointerCapture(e.pointerId);e.preventDefault()});
 sw.addEventListener("pointermove",e=>{if(!drag)return;if(Math.hypot(e.clientX-sx,e.clientY-sy)>5)moved=true;if(!moved)return;const n=ang(e),t=performance.now();v=(n-last)/Math.max(1,(t-lt)/16);last=a=n;lt=t});
-const end=()=>{if(!drag)return;drag=false;v=Math.max(-12,Math.min(12,v));if(!moved)ci.classList.toggle("flip")};
+const end=()=>{if(!drag)return;drag=false;v=Math.max(-5,Math.min(5,v));if(!moved)ci.classList.toggle("flip")};
 sw.addEventListener("pointerup",end);sw.addEventListener("pointercancel",end);
-let nudgeT=0;sw.addEventListener("pointerenter",e=>{if(drag)return;const r=sw.getBoundingClientRect();v+=(e.clientX<r.left+r.width/2?-1:1)*2.2});
-sw.addEventListener("pointermove",e=>{if(drag||e.pointerType!=="mouse")return;const t=performance.now();if(t-nudgeT<60)return;nudgeT=t;v+=Math.max(-1.2,Math.min(1.2,-e.movementX*0.08))});
+let nudgeT=0;sw.addEventListener("pointerenter",e=>{if(drag)return;const r=sw.getBoundingClientRect();v+=(e.clientX<r.left+r.width/2?-1:1)*0.7});
+sw.addEventListener("pointermove",e=>{if(drag||e.pointerType!=="mouse")return;const t=performance.now();if(t-nudgeT<60)return;nudgeT=t;v+=Math.max(-0.35,Math.min(0.35,-e.movementX*0.03))});
 })();
 </script>
 </body>
