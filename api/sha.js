@@ -10,7 +10,7 @@ module.exports = async (req, res) => {
     const sha = (await r.text()).trim();
     if (!r.ok || !/^[0-9a-f]{40}$/.test(sha)) throw new Error("GitHub " + r.status);
     // Disimpan di cache Vercel 3 detik: semua pengunjung berbagi satu hasil cek
-    res.setHeader("Cache-Control", "public, max-age=0, s-maxage=3, stale-while-revalidate=30");
+    res.setHeader("Cache-Control", "public, max-age=0, s-maxage=2");
     res.status(200).json({ sha });
   } catch (e) {
     res.setHeader("Cache-Control", "no-store");
