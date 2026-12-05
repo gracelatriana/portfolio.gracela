@@ -5,6 +5,8 @@
    ===================================================================== */
 /* ---------- Membaca isi dari konten/*.json ---------- */
 const K=window.KONTEN;
+/* Mode preview: file yang di-upload diambil dari GitHub */
+const A=u=>u&&window.ASSET&&!/^(https?:|#|mailto:|data:)/.test(u)?window.ASSET+u:u;
 const IMGV="20261205";  /* ganti angka ini kalau gambar dengan nama file sama tidak berubah di browser */
 /* Teks dua bahasa: kalau versi EN kosong, otomatis pakai versi ID. */
 const BI=o=>{if(o==null)return "";if(typeof o!=="object")return o;const id=o.id??"",en=(o.en==null||o.en==="")?id:o.en;return id===en?id:{id,en}};
@@ -20,16 +22,16 @@ const SKILLS=(K.keahlian.grup||[]).map(g=>[BI(g.nama),(g.tools||[]).map(t=>[BI(t
 const SLUG=s=>String(s||"").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
 const _ids={};
 const P=(K.proyek.proyek||[]).map((p,i)=>{let id=SLUG(p.id)||SLUG(typeof p.judul==="object"?p.judul&&p.judul.id:p.judul)||("proyek-"+(i+1));while(_ids[id])id+="-2";_ids[id]=1;return {id,conf:p.rahasia?1:0,ic:p.ikon||"folder",cat:p.kategori,ch:p.grafik||"",n:p.nama_singkat||"",
- tools:p.tools||[],role:p.role||"",cover:p.cover||"",galeri:(p.galeri||[]).filter(g=>g.gambar||g.link),
+ tools:p.tools||[],role:p.role||"",cover:A(p.cover||""),galeri:(p.galeri||[]).filter(g=>g.gambar||g.link).map(g=>({...g,gambar:A(g.gambar),link:A(g.link)})),
  t:BI(p.judul),s:BI(p.ringkasan),nl:BI(p.sorotan),dur:BI(p.durasi),ex:BL(p.kontribusi),ctx:BI(p.konteks),data:BI(p.data),
- steps:BL(p.proses),res:(p.hasil||[]).map(h=>[BI(h.angka),BI(h.label)]),rec:BI(p.rekomendasi),docs:(p.dokumen||[]).filter(d=>d.link).map(d=>[d.link,BI(d.label)])}});
+ steps:BL(p.proses),res:(p.hasil||[]).map(h=>[BI(h.angka),BI(h.label)]),rec:BI(p.rekomendasi),docs:(p.dokumen||[]).filter(d=>d.link).map(d=>[A(d.link),BI(d.label)])}});
 /* Tab kategori: urutan dari Tools & Ikon, plus kategori baru dari proyek otomatis ditambahkan */
 const CATS=[...new Set([...(K.keahlian.kategori_proyek||[]),...P.map(p=>p.cat)].filter(Boolean))].filter(c=>P.some(p=>p.cat===c));
 const XP=(K.pengalaman.pengalaman||[]).map(x=>[BI(x.waktu),BI(x.posisi),BI(x.tempat),BL(x.poin)]);
-const CERTS=(K.sertifikat.sertifikat||[]).map(c=>[c.nama,c.penerbit,c.tahun,c.file]);
+const CERTS=(K.sertifikat.sertifikat||[]).map(c=>[c.nama,c.penerbit,c.tahun,A(c.file)]);
 
 /* Foto profil dari konten/tampilan.json */
-(()=>{const f=K.tampilan&&K.tampilan.foto,im=document.querySelector(".bphoto img");if(f&&im)im.src=f})();
+(()=>{const f=K.tampilan&&K.tampilan.foto,im=document.querySelector(".bphoto img");if(f&&im)im.src=A(f)})();
 /* Warna dari konten/tampilan.json */
 (()=>{const m={warna_latar:"--bg",warna_latar_2:"--bg2",warna_kartu:"--card",warna_teks:"--text",warna_teks_pudar:"--muted",warna_aksen:"--acc",warna_aksen_2:"--acc2",warna_garis:"--line"};
  const th=K.tampilan||{};for(const k in m)if(th[k])document.documentElement.style.setProperty(m[k],th[k]);
@@ -176,7 +178,7 @@ $("#certModal").onclick=e=>{if(e.target.id==="certModal")closeCert()};
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeCert()});
 
 /* CV: file di folder cv/ */
-$("#dl").onclick=async()=>{const url=(K.cv&&K.cv.file_cv)||"cv/CV_Gracela_Triana_ATS.pdf";
+$("#dl").onclick=async()=>{const url=A(K.cv&&K.cv.file_cv)||"cv/CV_Gracela_Triana_ATS.pdf";
  try{const r=await fetch(url,{method:"HEAD"});if(!r.ok){$("#cvnote").textContent=(LANG==="id"?"File belum ada. Simpan CV kamu di ":"File not found. Save your CV at ")+url;return}}catch(e){}
  window.open(url,"_blank")};
 $$(".copy[data-c]").forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.c);b.textContent=tr("copied")}catch(e){}setTimeout(()=>b.textContent=tr("copy"),1800)});
