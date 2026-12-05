@@ -182,15 +182,6 @@ content:
           - name: rahasia
             label: Proyek rahasia (tanpa gambar, tampil ikon gembok)
             type: boolean
-          - name: sorotan
-            label: Sorotan singkat (opsional)
-            type: object
-            fields:
-              - { name: id, label: Indonesia, type: string }
-              - { name: en, label: English, type: string }
-          - name: nama_singkat
-            label: Nama singkat (opsional)
-            type: string
           - name: ikon
             label: Ikon proyek rahasia (opsional)
             type: string
