@@ -52,9 +52,7 @@ content:
           - name: id
             label: ID proyek
             type: string
-            required: true
-            pattern: '^[a-z0-9-]+$'
-            description: "Huruf kecil dan tanda - saja, tanpa spasi. Contoh: analisis-penjualan. Dipakai sebagai link (#analisis-penjualan)."
+            description: "Nama pendek proyek, bebas. Contoh: analisis-penjualan. Kalau dikosongkan, otomatis dibuat dari judul."
           - name: judul
             label: Judul
             type: object
@@ -69,9 +67,8 @@ content:
               - { name: en, label: English, type: text }
           - name: kategori
             label: Kategori (untuk filter tab)
-            type: select
-            options:
-              values: [Data Analysis, Business Analysis, Project Management]
+            type: string
+            description: "Bebas. Contoh: Data Analysis / Business Analysis / Project Management. Kategori baru otomatis jadi tab baru."
           - name: role
             label: Peran kamu
             type: string
@@ -118,8 +115,7 @@ content:
           - name: hasil
             label: Hasil (angka besar, idealnya 3)
             type: object
-            list:
-              max: 4
+            list: true
             fields:
               - name: angka
                 label: Angka / teks besar
@@ -156,10 +152,9 @@ content:
                 type: string
                 description: "Link Figma/Notion/Drive, ATAU path file yang di-upload di media 'Dokumen Proyek', contoh: proyek/docs/nama-file.pdf"
           - name: galeri
-            label: Pratinjau proyek (gambar di halaman detail, maks 4)
+            label: Pratinjau proyek (gambar di halaman detail)
             type: object
-            list:
-              max: 4
+            list: true
             description: "Gambar pertama tampil besar. Untuk proyek desain, taruh desainnya paling atas."
             fields:
               - name: label
@@ -188,10 +183,8 @@ content:
             description: "Nama ikon dari lucide.dev, contoh: app-window, bar-chart-3. Hanya dipakai kalau proyek rahasia."
           - name: grafik
             label: Ilustrasi latar kartu (opsional)
-            type: select
-            options:
-              values: [flow, bar, line, scatter, doc]
-            description: "Hiasan di belakang gambar cover. Boleh dibiarkan."
+            type: string
+            description: "Hiasan di belakang gambar cover: flow, bar, line, scatter, atau doc. Boleh dikosongkan."
 
   # -------------------------------------------------------------- PENGALAMAN
   - name: pengalaman
@@ -344,10 +337,10 @@ content:
           - { name: nama, label: Nama tool (harus sama persis dengan nama di Tools), type: string }
           - { name: url, label: Link gambar ikon, type: string }
       - name: kategori_proyek
-        label: Tab kategori di bagian Proyek
+        label: Urutan tab kategori di bagian Proyek
         type: string
         list: true
-        description: "Kalau menambah kategori di sini, tambahkan juga pilihannya di .pages.yml (field kategori proyek)."
+        description: "Opsional. Kategori proyek yang tidak ada di sini tetap otomatis muncul sebagai tab."
 
   # ---------------------------------------------------- KEAHLIAN PROFESIONAL
   - name: keahlian-profesional
@@ -414,7 +407,7 @@ content:
             summary: "{kunci}: {id}"
         description: "Cari teks yang mau diubah (lihat ringkasan tiap baris), lalu ubah kolom Indonesia/English. JANGAN ubah 'kunci'."
         fields:
-          - { name: kunci, label: Kunci (jangan diubah), type: string, readonly: true }
+          - { name: kunci, label: Kunci (jangan diubah), type: string }
           - { name: id, label: Indonesia, type: text }
           - { name: en, label: English, type: text }
 
@@ -437,11 +430,11 @@ content:
         label: Font teks
         type: string
         description: "Nama font dari fonts.google.com. Asli: Inter"
-      - { name: warna_latar, label: Warna latar, type: string, pattern: '^#[0-9A-Fa-f]{6}$', description: "Kode warna hex, contoh #FAF7F2. Cari warna di htmlcolorcodes.com" }
-      - { name: warna_latar_2, label: Warna latar kedua, type: string, pattern: '^#[0-9A-Fa-f]{6}$' }
-      - { name: warna_kartu, label: Warna kartu, type: string, pattern: '^#[0-9A-Fa-f]{6}$' }
-      - { name: warna_teks, label: Warna teks utama, type: string, pattern: '^#[0-9A-Fa-f]{6}$' }
-      - { name: warna_teks_pudar, label: Warna teks pudar, type: string, pattern: '^#[0-9A-Fa-f]{6}$' }
-      - { name: warna_aksen, label: Warna aksen (tombol, header gelap), type: string, pattern: '^#[0-9A-Fa-f]{6}$' }
-      - { name: warna_aksen_2, label: Warna aksen kedua, type: string, pattern: '^#[0-9A-Fa-f]{6}$' }
-      - { name: warna_garis, label: Warna garis, type: string, pattern: '^#[0-9A-Fa-f]{6}$' }
+      - { name: warna_latar, label: Warna latar, type: string, description: "Kode warna hex, contoh #FAF7F2. Cari warna di htmlcolorcodes.com" }
+      - { name: warna_latar_2, label: Warna latar kedua, type: string }
+      - { name: warna_kartu, label: Warna kartu, type: string }
+      - { name: warna_teks, label: Warna teks utama, type: string }
+      - { name: warna_teks_pudar, label: Warna teks pudar, type: string }
+      - { name: warna_aksen, label: Warna aksen (tombol, header gelap), type: string }
+      - { name: warna_aksen_2, label: Warna aksen kedua, type: string }
+      - { name: warna_garis, label: Warna garis, type: string }

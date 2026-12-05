@@ -15,11 +15,16 @@ const T={};(K.teks.teks||[]).forEach(x=>{T[x.kunci]=BI(x)});
 const IC=s=>"https://api.iconify.design/"+s+".svg",MI=s=>IC("lucide/"+s)+"?color=%234A1F24";
 const ICON={};(K.keahlian.ikon||[]).forEach(x=>{if(x.nama&&x.url)ICON[x.nama]=x.url});
 const SKILLS=(K.keahlian.grup||[]).map(g=>[BI(g.nama),(g.tools||[]).map(t=>[BI(t.nama),t.level||"adv"])]);
-const CATS=K.keahlian.kategori_proyek||[];
-const P=(K.proyek.proyek||[]).map(p=>({id:p.id,conf:p.rahasia?1:0,ic:p.ikon||"folder",cat:p.kategori,ch:p.grafik||"",n:p.nama_singkat||"",
+
+/* ID proyek dipakai sebagai link; kalau kosong/ada spasi, dibuat otomatis dari judul */
+const SLUG=s=>String(s||"").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
+const _ids={};
+const P=(K.proyek.proyek||[]).map((p,i)=>{let id=SLUG(p.id)||SLUG(typeof p.judul==="object"?p.judul&&p.judul.id:p.judul)||("proyek-"+(i+1));while(_ids[id])id+="-2";_ids[id]=1;return {id,conf:p.rahasia?1:0,ic:p.ikon||"folder",cat:p.kategori,ch:p.grafik||"",n:p.nama_singkat||"",
  tools:p.tools||[],role:p.role||"",cover:p.cover||"",galeri:(p.galeri||[]).filter(g=>g.gambar||g.link),
  t:BI(p.judul),s:BI(p.ringkasan),nl:BI(p.sorotan),dur:BI(p.durasi),ex:BL(p.kontribusi),ctx:BI(p.konteks),data:BI(p.data),
- steps:BL(p.proses),res:(p.hasil||[]).map(h=>[BI(h.angka),BI(h.label)]),rec:BI(p.rekomendasi),docs:(p.dokumen||[]).filter(d=>d.link).map(d=>[d.link,BI(d.label)])}));
+ steps:BL(p.proses),res:(p.hasil||[]).map(h=>[BI(h.angka),BI(h.label)]),rec:BI(p.rekomendasi),docs:(p.dokumen||[]).filter(d=>d.link).map(d=>[d.link,BI(d.label)])}});
+/* Tab kategori: urutan dari Tools & Ikon, plus kategori baru dari proyek otomatis ditambahkan */
+const CATS=[...new Set([...(K.keahlian.kategori_proyek||[]),...P.map(p=>p.cat)].filter(Boolean))].filter(c=>P.some(p=>p.cat===c));
 const XP=(K.pengalaman.pengalaman||[]).map(x=>[BI(x.waktu),BI(x.posisi),BI(x.tempat),BL(x.poin)]);
 const CERTS=(K.sertifikat.sertifikat||[]).map(c=>[c.nama,c.penerbit,c.tahun,c.file]);
 

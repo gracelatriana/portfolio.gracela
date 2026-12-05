@@ -25,7 +25,7 @@ Alurnya: kamu edit di Pages CMS → klik **Save** → perubahan otomatis tersimp
 | **Tampilan** | Warna, font, foto profil |
 | **Media** | Tempat upload gambar/PDF |
 
-> Hampir semua tulisan punya kolom **Indonesia** dan **English**. Kalau English dikosongkan, website otomatis pakai versi Indonesia.
+> Semua kolom bebas diisi apa aja dan boleh dikosongin, nggak ada yang wajib. Hampir semua tulisan punya kolom **Indonesia** dan **English**. Kalau English dikosongin, website otomatis pakai versi Indonesia.
 
 ---
 
@@ -41,12 +41,12 @@ Alurnya: kamu edit di Pages CMS → klik **Save** → perubahan otomatis tersimp
 
 1. **Siapkan gambar dulu** (opsional tapi bagus):
    - 1 gambar **cover** (untuk kartu proyek), lebar sekitar 1200px, format .jpg/.png.
-   - Sampai 4 gambar **pratinjau** (untuk halaman detail). Untuk proyek desain, desainnya taruh di urutan pertama.
+   - Gambar **pratinjau** untuk halaman detail, bebas berapa aja (paling enak dilihat 3–4). Untuk proyek desain, desainnya taruh di urutan pertama.
    - PDF (proposal, laporan, PPT yang sudah di-export PDF) kalau ada.
 2. Buka menu **Proyek** → klik **Add an entry** / tombol **+** di *Daftar Proyek*.
 3. Isi:
-   - **ID proyek**: huruf kecil pakai tanda `-`, contoh `analisis-churn`.
-   - **Judul, Ringkasan, Kategori, Peran, Waktu**.
+   - **ID proyek**: bebas, boleh juga dikosongin (nanti otomatis dibuat dari judul).
+   - **Judul, Ringkasan, Kategori, Peran, Waktu**. Kategori bebas. Kalau kamu nulis kategori baru (misal `Lomba`), otomatis muncul jadi tab baru.
    - **Gambar cover**: klik, lalu upload gambarnya (otomatis masuk folder `proyek/`).
    - **Tools**: satu tool per baris. Kalau namanya sama dengan yang ada di menu *Tools & Ikon* (misal `Python`, `Figma`, `Notion`), logonya otomatis muncul.
    - **Ringkasan/latar belakang, Data, Kontribusi saya, Proses, Hasil, Rekomendasi**.
