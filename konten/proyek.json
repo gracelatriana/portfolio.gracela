@@ -1269,52 +1269,6 @@
       ],
       "rahasia": false,
       "grafik": "flow"
-    },
-    {
-      "id": "d",
-      "judul": {
-        "id": "ddd",
-        "en": "dd"
-      },
-      "ringkasan": {
-        "en": "d"
-      },
-      "durasi": {},
-      "cover": "proyek/QR-AgriNexa-Link-Asli.png",
-      "tools": [
-        "dd",
-        "d"
-      ],
-      "konteks": {
-        "id": "d"
-      },
-      "data": {},
-      "kontribusi": {
-        "id": [],
-        "en": []
-      },
-      "proses": {
-        "id": [],
-        "en": []
-      },
-      "hasil": [
-        {
-          "angka": {
-            "id": ","
-          },
-          "label": {}
-        },
-        {
-          "angka": {
-            "id": ","
-          },
-          "label": {}
-        }
-      ],
-      "rekomendasi": {},
-      "dokumen": [],
-      "galeri": [],
-      "rahasia": false
     }
   ]
 }
