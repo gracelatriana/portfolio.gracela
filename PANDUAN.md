@@ -2,7 +2,10 @@
 
 Semua isi website (tulisan, proyek, pengalaman, sertifikat, CV, tools, warna, font, foto) bisa kamu edit sendiri lewat **Pages CMS**, yaitu form di browser. Nggak perlu ngoding.
 
-Alurnya: kamu edit di Pages CMS → klik **Save** → perubahan otomatis tersimpan di GitHub → Vercel update website (±1 menit) → cek di https://gracela-portfolio.vercel.app (tekan `Ctrl + Shift + R` biar halamannya ke-refresh penuh).
+Alurnya: kamu edit di Pages CMS → klik **Save** → **langsung tampil di website dalam beberapa detik** (refresh halamannya aja). Isinya diambil langsung dari GitHub, jadi nggak perlu nunggu Vercel.
+
+> Gambar/PDF yang baru di-upload juga langsung muncul, tapi bisa sedikit lebih lambat dibuka selama ±1 menit pertama (sampai Vercel selesai update).
+> Mau lihat versi paling baru yang 100% pasti? Buka https://gracela-portfolio.vercel.app/?preview (ada label "Mode preview" di pojok kanan bawah).
 
 ---
 
@@ -53,7 +56,7 @@ Alurnya: kamu edit di Pages CMS → klik **Save** → perubahan otomatis tersimp
    - **Hasil kerja utama**: tombol link. Isi link Figma/Notion/Drive, **atau** upload PDF di menu **Media → Dokumen Proyek**, lalu tulis path-nya, contoh `proyek/docs/analisis-churn.pdf`.
    - **Pratinjau proyek**: upload gambar + keterangan. Kolom *Link* boleh dikosongkan (gambarnya bisa diperbesar).
 4. **Urutan proyek**: drag item di daftar. Paling atas = paling awal di website.
-5. Klik **Save**. Tunggu ±1 menit, lalu cek websitenya.
+5. Klik **Save**, lalu refresh websitenya.
 
 **Hapus proyek**: buka menu Proyek, klik ikon tempat sampah di item-nya, lalu **Save**.
 
