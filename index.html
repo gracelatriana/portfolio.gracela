@@ -807,19 +807,22 @@ a:hover .arr,a:focus .arr,a:active .arr,[data-t]:hover .arr{animation:bob .7s ea
 <script>
 /* Gambar yang baru di-upload dan belum ada di Vercel: ambil dari GitHub */
  document.addEventListener("error",function(e){var el=e.target;if(el.tagName!=="IMG"||!window.RAW||el.dataset.raw)return;var u=el.getAttribute("src")||"";if(/^(https?:|data:)/.test(u))return;el.dataset.raw=1;e.stopPropagation();el.src=window.RAW+u},true);
-/* Memuat isi website dari folder konten/ (diedit lewat Pages CMS), lalu menjalankan js/app.js */
+/* Memuat isi website, lalu menjalankan js/app.js.
+   Realtime: /api/konten (server Vercel) mengambil isi terbaru langsung dari GitHub, jadi perubahan dari
+   Pages CMS tampil beberapa detik setelah Save. Kalau gagal, otomatis pakai file konten/ dari Vercel. */
 (function(){
  var F={teks:"teks",keahlian:"keahlian",proyek:"proyek",pengalaman:"pengalaman",sertifikat:"sertifikat",keahlianProf:"keahlian-profesional",tampilan:"tampilan",cv:"cv"};
- var keys=Object.keys(F),K={};
- setTimeout(function(){document.documentElement.classList.remove("ld")},4000);
- /* Realtime: isi website diambil langsung dari GitHub (versi terbaru), jadi perubahan dari Pages CMS
-    langsung tampil beberapa detik setelah Save. Kalau GitHub gagal, otomatis pakai file dari Vercel. */
- var REPO="gracelatriana/portfolio.gracela",base="",PREVIEW=/[?&]preview/.test(location.search);
+ var keys=Object.keys(F),K={},PREVIEW=/[?&]preview/.test(location.search);
  var LOKAL=/^(localhost|127\.0\.0\.1|)$/.test(location.hostname)&&!PREVIEW;
- var start=LOKAL?Promise.resolve():fetch("/api/sha?t="+Math.floor(Date.now()/2000),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){return j.sha}).catch(function(){return fetch("https://api.github.com/repos/"+REPO+"/commits/main?t="+Date.now(),{cache:"no-store",headers:{Accept:"application/vnd.github.sha"}}).then(function(r){if(!r.ok)throw new Error("GitHub "+r.status);return r.text()})}).then(function(sha){sha=(sha||"").trim();var c={sha:sha};if(/^[0-9a-f]{40}$/.test(sha)){console.log("Konten realtime dari GitHub:",sha.slice(0,7));base="https://raw.githubusercontent.com/"+REPO+"/"+c.sha+"/";window.RAW=base;if(!PREVIEW)return;window.ASSET=base;
-  var t=document.createElement("div");t.textContent="Mode preview · versi terbaru dari GitHub ("+c.sha.slice(0,7)+")";t.style.cssText="position:fixed;bottom:12px;right:12px;z-index:9999;background:#4A2525;color:#fff;font:12px sans-serif;padding:7px 12px;border-radius:99px;opacity:.9";document.addEventListener("DOMContentLoaded",function(){document.body.appendChild(t)});if(document.body)document.body.appendChild(t)}}).catch(function(e){console.warn("Realtime GitHub tidak tersedia, pakai versi Vercel:",e.message)});
- start.then(function(){return Promise.all(keys.map(function(k){var get=function(u){return fetch(u,{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error(F[k]+".json "+r.status);return r.json()})};return (base?get(base+"konten/"+F[k]+".json").catch(function(){return get("konten/"+F[k]+".json")}):get("konten/"+F[k]+".json")).then(function(j){K[k]=j})}))})
- .then(function(){window.KONTEN=K;var s=document.createElement("script");s.src="js/app.js?v="+Date.now();document.body.appendChild(s)})
+ setTimeout(function(){document.documentElement.classList.remove("ld")},4000);
+ function badge(txt){if(!PREVIEW)return;var t=document.createElement("div");t.textContent=txt;t.style.cssText="position:fixed;bottom:12px;right:12px;z-index:9999;background:#4A2525;color:#fff;font:12px sans-serif;padding:7px 12px;border-radius:99px;opacity:.9";document.body.appendChild(t)}
+ function lokal(){return Promise.all(keys.map(function(k){return fetch("konten/"+F[k]+".json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error(F[k]+".json "+r.status);return r.json()}).then(function(j){K[k]=j})}))}
+ var load=LOKAL?lokal():fetch("/api/konten?t="+Math.floor(Date.now()/2000),{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("api "+r.status);return r.json()}).then(function(j){
+   keys.forEach(function(k){if(!j.data||!j.data[F[k]])throw new Error("data "+F[k]);K[k]=j.data[F[k]]});
+   window.RAW=j.base;if(PREVIEW)window.ASSET=j.base;
+   console.log("Konten realtime dari GitHub:",j.sha.slice(0,7));badge("Mode preview · realtime ("+j.sha.slice(0,7)+")");
+  }).catch(function(e){console.warn("Realtime tidak tersedia, pakai versi Vercel:",e.message);badge("Mode preview · versi Vercel (realtime gagal: "+e.message+")");return lokal()});
+ load.then(function(){window.KONTEN=K;var s=document.createElement("script");s.src="js/app.js?v="+Date.now();document.body.appendChild(s)})
  .catch(function(e){document.documentElement.classList.remove("ld");console.error("Gagal memuat konten:",e);
   var d=document.createElement("div");d.style.cssText="position:fixed;bottom:16px;left:16px;right:16px;padding:14px;background:#fee;color:#900;border:1px solid #c66;border-radius:10px;z-index:9999;font:14px sans-serif";
   d.textContent="Gagal memuat konten ("+e.message+"). Kemungkinan ada salah ketik di file konten. Cek riwayat edit di Pages CMS / GitHub.";document.body.appendChild(d)});
