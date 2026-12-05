@@ -1269,30 +1269,6 @@
       ],
       "rahasia": false,
       "grafik": "flow"
-    },
-    {
-      "judul": {
-        "id": "s",
-        "en": "s"
-      },
-      "ringkasan": {},
-      "durasi": {},
-      "tools": [],
-      "konteks": {},
-      "data": {},
-      "kontribusi": {
-        "id": [],
-        "en": []
-      },
-      "proses": {
-        "id": [],
-        "en": []
-      },
-      "hasil": [],
-      "rekomendasi": {},
-      "dokumen": [],
-      "galeri": [],
-      "rahasia": false
     }
   ]
 }
