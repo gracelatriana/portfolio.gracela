@@ -16,9 +16,6 @@
         "id": "Juli 2026 – sekarang",
         "en": "July 2026 – present"
       },
-      "rahasia": true,
-      "ikon": "app-window",
-      "grafik": "flow",
       "tools": [
         "Claude",
         "VS Code",
@@ -105,7 +102,10 @@
         "en": "EPPM is live and keeps gaining new features, with the PMO team still the go-to point for user questions."
       },
       "dokumen": [],
-      "galeri": []
+      "galeri": [],
+      "rahasia": true,
+      "ikon": "app-window",
+      "grafik": "flow"
     },
     {
       "id": "itsm-dashboard-kalbe",
@@ -123,9 +123,6 @@
         "id": "Februari – Juni 2026",
         "en": "February – June 2026"
       },
-      "rahasia": true,
-      "ikon": "layout-dashboard",
-      "grafik": "bar",
       "tools": [
         "SQL Server (SSMS)",
         "Excel",
@@ -217,7 +214,10 @@
         "en": "Reports are refreshed each period so the team can compare performance over time, with data validated before every report goes out."
       },
       "dokumen": [],
-      "galeri": []
+      "galeri": [],
+      "rahasia": true,
+      "ikon": "layout-dashboard",
+      "grafik": "bar"
     },
     {
       "id": "tokopedia-analytics",
@@ -235,8 +235,6 @@
         "id": "Maret – Mei 2025",
         "en": "March – May 2025"
       },
-      "rahasia": false,
-      "grafik": "line",
       "cover": "proyek/tokopedia-analytics.jpg",
       "tools": [
         "BigQuery (SQL)",
@@ -338,21 +336,24 @@
             "id": "Query SQL",
             "en": "SQL Query"
           },
-          "gambar": "proyek/prev/tokopedia-analytics-1.jpg"
+          "gambar": "proyek/prev/tokopedia-analytics-1.jpg",
+          "video": false
         },
         {
           "label": {
             "id": "Dashboard Looker Studio",
             "en": "Looker Studio Dashboard"
           },
-          "gambar": "proyek/prev/tokopedia-analytics-2.jpg"
+          "gambar": "proyek/prev/tokopedia-analytics-2.jpg",
+          "video": false
         },
         {
           "label": {
             "id": "Hasil Analisis",
             "en": "Analysis Result"
           },
-          "gambar": "proyek/prev/tokopedia-analytics-3.jpg"
+          "gambar": "proyek/prev/tokopedia-analytics-3.jpg",
+          "video": false
         },
         {
           "label": {
@@ -360,9 +361,12 @@
             "en": "Presentation (PPT)"
           },
           "gambar": "proyek/prev/tokopedia-analytics-4.jpg",
-          "link": "proyek/docs/tokopedia-sql.pdf"
+          "link": "proyek/docs/tokopedia-sql.pdf",
+          "video": false
         }
-      ]
+      ],
+      "rahasia": false,
+      "grafik": "line"
     },
     {
       "id": "sate-ratu-gibcc",
@@ -380,8 +384,6 @@
         "id": "November 2026",
         "en": "November 2026"
       },
-      "rahasia": false,
-      "grafik": "bar",
       "cover": "proyek/sate-ratu-gibcc.jpg",
       "tools": [
         "Excel",
@@ -491,23 +493,28 @@
             "id": "Issue Tree",
             "en": "Issue Tree"
           },
-          "gambar": "proyek/prev/sate-ratu-gibcc-1.jpg"
+          "gambar": "proyek/prev/sate-ratu-gibcc-1.jpg",
+          "video": false
         },
         {
           "label": {
             "id": "Customer Funnel",
             "en": "Customer Funnel"
           },
-          "gambar": "proyek/prev/sate-ratu-gibcc-2.jpg"
+          "gambar": "proyek/prev/sate-ratu-gibcc-2.jpg",
+          "video": false
         },
         {
           "label": {
             "id": "Payoff Matrix",
             "en": "Payoff Matrix"
           },
-          "gambar": "proyek/prev/sate-ratu-gibcc-3.jpg"
+          "gambar": "proyek/prev/sate-ratu-gibcc-3.jpg",
+          "video": false
         }
-      ]
+      ],
+      "rahasia": false,
+      "grafik": "bar"
     },
     {
       "id": "agrinexa",
@@ -525,8 +532,6 @@
         "id": "November 2026",
         "en": "November 2026"
       },
-      "rahasia": false,
-      "grafik": "flow",
       "cover": "proyek/agrinexa.jpg",
       "tools": [
         "Figma",
@@ -634,14 +639,16 @@
             "id": "Tampilan Aplikasi",
             "en": "App Overview"
           },
-          "gambar": "proyek/prev/agrinexa-1.jpg"
+          "gambar": "proyek/prev/agrinexa-1.jpg",
+          "video": false
         },
         {
           "label": {
             "id": "Framework G.R.O.W.",
             "en": "G.R.O.W. Framework"
           },
-          "gambar": "proyek/prev/agrinexa-2.jpg"
+          "gambar": "proyek/prev/agrinexa-2.jpg",
+          "video": false
         },
         {
           "label": {
@@ -649,7 +656,8 @@
             "en": "Poster"
           },
           "gambar": "proyek/prev/agrinexa-3.jpg",
-          "link": "proyek/docs/agrinexa.pdf"
+          "link": "proyek/docs/agrinexa.pdf",
+          "video": false
         },
         {
           "label": {
@@ -660,7 +668,9 @@
           "link": "https://drive.google.com/file/d/1WSgR3Ri5qtO-R0wuAErnmM5kmRWyhMYx/view?usp=drivesdk",
           "video": true
         }
-      ]
+      ],
+      "rahasia": false,
+      "grafik": "flow"
     },
     {
       "id": "telkomsel-be-connext",
@@ -678,8 +688,6 @@
         "id": "Oktober 2026",
         "en": "October 2026"
       },
-      "rahasia": false,
-      "grafik": "doc",
       "cover": "proyek/telkomsel-be-connext.jpg",
       "tools": [
         "Google Slides",
@@ -774,30 +782,36 @@
             "id": "Desain Website BE Connext",
             "en": "BE Connext Website Design"
           },
-          "gambar": "proyek/prev/telkomsel-be-connext-1.jpg"
+          "gambar": "proyek/prev/telkomsel-be-connext-1.jpg",
+          "video": false
         },
         {
           "label": {
             "id": "SCQA",
             "en": "SCQA"
           },
-          "gambar": "proyek/prev/telkomsel-be-connext-2.jpg"
+          "gambar": "proyek/prev/telkomsel-be-connext-2.jpg",
+          "video": false
         },
         {
           "label": {
             "id": "MECE Issue Tree",
             "en": "MECE Issue Tree"
           },
-          "gambar": "proyek/prev/telkomsel-be-connext-3.jpg"
+          "gambar": "proyek/prev/telkomsel-be-connext-3.jpg",
+          "video": false
         },
         {
           "label": {
             "id": "North Star BE Connext",
             "en": "BE Connext North Star"
           },
-          "gambar": "proyek/prev/telkomsel-be-connext-4.jpg"
+          "gambar": "proyek/prev/telkomsel-be-connext-4.jpg",
+          "video": false
         }
-      ]
+      ],
+      "rahasia": false,
+      "grafik": "doc"
     },
     {
       "id": "pawcation",
@@ -815,8 +829,6 @@
         "id": "Oktober – Desember 2025",
         "en": "October – December 2025"
       },
-      "rahasia": false,
-      "grafik": "scatter",
       "cover": "proyek/pawcation.jpg",
       "tools": [
         "Figma",
@@ -920,30 +932,36 @@
             "id": "Desain Booking",
             "en": "Booking Design"
           },
-          "gambar": "proyek/prev/pawcation-1.jpg"
+          "gambar": "proyek/prev/pawcation-1.jpg",
+          "video": false
         },
         {
           "label": {
             "id": "Positioning Map Kompetitor",
             "en": "Competitor Positioning Map"
           },
-          "gambar": "proyek/prev/pawcation-2.jpg"
+          "gambar": "proyek/prev/pawcation-2.jpg",
+          "video": false
         },
         {
           "label": {
             "id": "TAM–SAM–SOM",
             "en": "TAM–SAM–SOM"
           },
-          "gambar": "proyek/prev/pawcation-3.jpg"
+          "gambar": "proyek/prev/pawcation-3.jpg",
+          "video": false
         },
         {
           "label": {
             "id": "Fitur CCTV",
             "en": "CCTV Feature"
           },
-          "gambar": "proyek/prev/pawcation-4.jpg"
+          "gambar": "proyek/prev/pawcation-4.jpg",
+          "video": false
         }
-      ]
+      ],
+      "rahasia": false,
+      "grafik": "scatter"
     },
     {
       "id": "dorm-laundry",
@@ -961,8 +979,6 @@
         "id": "September 2025 – Januari 2026",
         "en": "September 2025 – January 2026"
       },
-      "rahasia": false,
-      "grafik": "flow",
       "cover": "proyek/dorm-laundry.jpg",
       "tools": [
         "Notion",
@@ -1091,7 +1107,8 @@
             "id": "Desain Aplikasi",
             "en": "App Design"
           },
-          "gambar": "proyek/prev/dorm-laundry-1.jpg"
+          "gambar": "proyek/prev/dorm-laundry-1.jpg",
+          "video": false
         },
         {
           "label": {
@@ -1099,7 +1116,8 @@
             "en": "Notion Board"
           },
           "gambar": "proyek/prev/dorm-laundry-2.jpg",
-          "link": "https://app.notion.com/p/Dorm-Laundry-Semester-Ganjil-2025-2026-4292a8c4b88d812992c4d88d37fc775b"
+          "link": "https://app.notion.com/p/Dorm-Laundry-Semester-Ganjil-2025-2026-4292a8c4b88d812992c4d88d37fc775b",
+          "video": false
         },
         {
           "label": {
@@ -1107,7 +1125,8 @@
             "en": "Sprint Timeline"
           },
           "gambar": "proyek/prev/dorm-laundry-3.jpg",
-          "link": "https://docs.google.com/spreadsheets/d/1ZbfQj1k8y0Q_45pYGP9lC4wuRfvtD7UM9ov-JN-fNzI"
+          "link": "https://docs.google.com/spreadsheets/d/1ZbfQj1k8y0Q_45pYGP9lC4wuRfvtD7UM9ov-JN-fNzI",
+          "video": false
         },
         {
           "label": {
@@ -1115,12 +1134,15 @@
             "en": "Presentation (PPT)"
           },
           "gambar": "proyek/prev/dorm-laundry-4.jpg",
-          "link": "proyek/docs/dorm-laundry-presentasi.pdf"
+          "link": "proyek/docs/dorm-laundry-presentasi.pdf",
+          "video": false
         }
-      ]
+      ],
+      "rahasia": false,
+      "grafik": "flow"
     },
     {
-      "id": "mygame-isad",
+      "id": "mygame-isad.",
       "judul": {
         "id": "MyGame: Analisis & Desain Sistem Informasi",
         "en": "MyGame: Information System Analysis & Design"
@@ -1135,8 +1157,6 @@
         "id": "Semester Ganjil 2024/2025",
         "en": "Odd semester 2024/2025"
       },
-      "rahasia": false,
-      "grafik": "flow",
       "cover": "proyek/mygame-isad.jpg",
       "tools": [
         "UML",
@@ -1227,23 +1247,28 @@
             "id": "Use Case Diagram",
             "en": "Use Case Diagram"
           },
-          "gambar": "proyek/prev/mygame-isad-1.jpg"
+          "gambar": "proyek/prev/mygame-isad-1.jpg",
+          "video": false
         },
         {
           "label": {
             "id": "Class Diagram",
             "en": "Class Diagram"
           },
-          "gambar": "proyek/prev/mygame-isad-2.jpg"
+          "gambar": "proyek/prev/mygame-isad-2.jpg",
+          "video": false
         },
         {
           "label": {
             "id": "Matriks CRUD",
             "en": "CRUD Matrix"
           },
-          "gambar": "proyek/prev/mygame-isad-3.jpg"
+          "gambar": "proyek/prev/mygame-isad-3.jpg",
+          "video": false
         }
-      ]
+      ],
+      "rahasia": false,
+      "grafik": "flow"
     }
   ]
 }
