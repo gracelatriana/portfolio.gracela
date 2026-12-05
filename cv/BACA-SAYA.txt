@@ -1,3 +1,0 @@
-Simpan CV di sini:
-  CV-ID.pdf  (bahasa Indonesia)
-  CV-EN.pdf  (bahasa Inggris)

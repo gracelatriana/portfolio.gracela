@@ -1,0 +1,34 @@
+{
+  "sertifikat": [
+    {
+      "nama": "ICIC 2026 Paper: Comparative Performance Analysis of YOLOv8n, MobileNetV3-Small, and ResNet-18 for Pill Recognition",
+      "penerbit": "ICIC-APTIKOM & IEEE Indonesia Section",
+      "tahun": "2026",
+      "file": "sertifikat/icic-2026.png"
+    },
+    {
+      "nama": "Data Analysis: Fullstack Intensive Bootcamp (Batch 21)",
+      "penerbit": "MySkill",
+      "tahun": "2025",
+      "file": "sertifikat/myskill-bootcamp.pdf"
+    },
+    {
+      "nama": "Final Project Mentoring, Data Analysis Batch 21 (Merit)",
+      "penerbit": "MySkill",
+      "tahun": "2025",
+      "file": "sertifikat/myskill-final-project.pdf"
+    },
+    {
+      "nama": "ASEAN Data Science Explorers 2025: SAP Analytics Cloud Enablement Session",
+      "penerbit": "SAP & ASEAN Foundation",
+      "tahun": "2025",
+      "file": "sertifikat/asean-data-science.pdf"
+    },
+    {
+      "nama": "Delegate, AIESEC Future Leaders Summer Peak 2025",
+      "penerbit": "AIESEC in BINUS",
+      "tahun": "2025",
+      "file": "sertifikat/aiesec-afl.pdf"
+    }
+  ]
+}

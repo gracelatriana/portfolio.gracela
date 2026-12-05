@@ -1,0 +1,47 @@
+{
+  "file_cv": "cv/CV_Gracela_Triana_ATS.pdf",
+  "nama": "Gracela Triana",
+  "headline": "Data Analysis · Business Analysis · Project Management",
+  "kontak": "Jakarta · gracelatriana04049@gmail.com · linkedin.com/in/gracela-triana",
+  "profil": "Information Systems student at BINUS University (GPA 3.67/4.00) with hands-on experience in data analysis, business analysis, and project management, including a 12-month internship at Kalbe Farma.",
+  "pendidikan": [
+    {
+      "judul": "Bachelor of Information Systems, Business Intelligence, BINUS University, GPA 3.67",
+      "waktu": "2023 to present",
+      "poin": []
+    }
+  ],
+  "pengalaman": [
+    {
+      "judul": "Project Management Officer Intern, Kalbe Farma",
+      "waktu": "July 2026 to present",
+      "poin": [
+        "Developed EPPM, an in-house ITSM app replacing Ivanti, with AI-assisted development",
+        "Managed bug tracking with QA and retested every fix until approved",
+        "Migrated ticket data from Ivanti and trained end users on EPPM"
+      ]
+    },
+    {
+      "judul": "Data Analyst Intern, Kalbe Farma",
+      "waktu": "Feb to Jun 2026",
+      "poin": [
+        "Analyzed service tickets with SQL Server and Excel for trends and SLA performance",
+        "Built Metabase dashboards and monthly reports for the ITSM team"
+      ]
+    },
+    {
+      "judul": "Part-Time Marketing Promotion Team, BINUS University",
+      "waktu": "2025 to 2026",
+      "poin": [
+        "Presented BINUS programs through school presentations and campus tours"
+      ]
+    }
+  ],
+  "prestasi": [
+    "Top 10 Semifinalist, Grand Impact Business Case Competition (Sate Ratu), 2026",
+    "Top 30 Finalist, BINUS Business Idea Competition (AgriNexa), 2026",
+    "Sole author, ICIC 2026 paper on pill recognition models (APTIKOM & IEEE)",
+    "Finalist, IFEST Data Analysis Competition, Universitas Padjadjaran, 2025"
+  ],
+  "skills": "SQL (SSMS, BigQuery, PostgreSQL), Python, Excel, Metabase, Looker Studio, Power BI, Tableau, Requirements Gathering, SCQA, STP & Positioning, Stakeholder Management, Bug Tracking, UAT, Data Migration, Agile/Scrum, Jira, Claude (AI-assisted development), VS Code, GitHub, Figma"
+}

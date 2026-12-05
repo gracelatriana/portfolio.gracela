@@ -1,0 +1,629 @@
+{
+  "peran_hero": [
+    "Data Analyst",
+    "Business Analyst",
+    "Project Manager"
+  ],
+  "teks": [
+    {
+      "kunci": "nav_about",
+      "id": "Tentang",
+      "en": "About"
+    },
+    {
+      "kunci": "nav_proj",
+      "id": "Proyek",
+      "en": "Projects"
+    },
+    {
+      "kunci": "nav_exp",
+      "id": "Pengalaman",
+      "en": "Experience"
+    },
+    {
+      "kunci": "nav_expert",
+      "id": "Keahlian",
+      "en": "Expertise"
+    },
+    {
+      "kunci": "ex_title",
+      "id": "Keahlian Profesional",
+      "en": "Professional Expertise"
+    },
+    {
+      "kunci": "ex_sub",
+      "id": "Tiga bidang yang saya tekuni: analisis data, analisis bisnis, dan manajemen proyek.",
+      "en": "Core practices across data analysis, business analysis, and project management."
+    },
+    {
+      "kunci": "nav_tools",
+      "id": "Tools",
+      "en": "Tools"
+    },
+    {
+      "kunci": "nav_touch",
+      "id": "Hubungi Saya",
+      "en": "Get in Touch"
+    },
+    {
+      "kunci": "nav_contact",
+      "id": "Kontak",
+      "en": "Contact"
+    },
+    {
+      "kunci": "dl_cv",
+      "id": "Download CV",
+      "en": "Download CV"
+    },
+    {
+      "kunci": "see_proj",
+      "id": "Lihat Proyek",
+      "en": "View Projects"
+    },
+    {
+      "kunci": "certs_btn",
+      "id": "Sertifikat",
+      "en": "Certificates"
+    },
+    {
+      "kunci": "hero_tag",
+      "id": "Mengubah data menjadi insight, masalah menjadi kebutuhan yang jelas, dan rencana menjadi proyek yang benar-benar berjalan.",
+      "en": "Turning data into insight, problems into requirements, and plans into delivered projects."
+    },
+    {
+      "kunci": "hero_label",
+      "id": "Jakarta, Indonesia · Terbuka untuk peluang baru",
+      "en": "Jakarta, Indonesia · Open to new opportunities"
+    },
+    {
+      "kunci": "iam",
+      "id": "Saya seorang",
+      "en": "I am a"
+    },
+    {
+      "kunci": "hero_lead",
+      "id": "Mahasiswi Sistem Informasi BINUS yang sudah terjun langsung di analisis data, analisis bisnis, dan manajemen proyek lewat magang 12 bulan di Kalbe Farma.",
+      "en": "Information Systems student at BINUS with hands-on experience in data analysis, business analysis, and project management through a 12-month internship at Kalbe Farma."
+    },
+    {
+      "kunci": "f_years",
+      "id": "tahun pengalaman",
+      "en": "years of experience"
+    },
+    {
+      "kunci": "f_proj",
+      "id": "proyek",
+      "en": "projects"
+    },
+    {
+      "kunci": "f_cert",
+      "id": "sertifikasi",
+      "en": "certifications"
+    },
+    {
+      "kunci": "f_hybrid",
+      "id": "Siap hybrid",
+      "en": "Open to hybrid"
+    },
+    {
+      "kunci": "photo",
+      "id": "Foto profesional",
+      "en": "Professional photo"
+    },
+    {
+      "kunci": "about_h",
+      "id": "Latar belakang",
+      "en": "Background"
+    },
+    {
+      "kunci": "ab_tag",
+      "id": "Mengolah data, menggali kebutuhan bisnis, dan mengawal proyek sampai selesai.",
+      "en": "Analyzing data, shaping requirements, and delivering projects."
+    },
+    {
+      "kunci": "ab_strip",
+      "id": "SISTEM INFORMASI · BINUS UNIVERSITY",
+      "en": "INFORMATION SYSTEMS · BINUS UNIVERSITY"
+    },
+    {
+      "kunci": "ab_p1",
+      "id": "Mahasiswi Sistem Informasi (Business Intelligence) di BINUS University dengan IPK 3,67. Saya senang bekerja di tiga area: analisis data, analisis bisnis, dan manajemen proyek. Selama magang 12 bulan di Kalbe Farma, saya mengolah data tiket layanan IT dengan SQL dan Excel, lalu membuat dashboard Metabase dan laporan bulanan untuk memantau SLA.",
+      "en": "I am an Information Systems (Business Intelligence) student at BINUS University with a 3.67 GPA, working across three sides: data analysis, business analysis, and project management. During a 12-month internship at Kalbe Farma, I analyzed IT service tickets with SQL and Excel, then built Metabase dashboards and monthly reports to monitor SLA performance."
+    },
+    {
+      "kunci": "ab_p2",
+      "id": "Setelah itu saya pindah ke sisi proyek dan ikut membangun EPPM, aplikasi internal pengganti Ivanti, dengan bantuan AI. Saya mencatat dan mengecek bug bersama QA, menilai permintaan fitur berdasarkan SOP, melakukan migrasi data, hingga melatih user. Di lomba dan tugas kuliah, saya terbiasa membedah masalah dengan SCQA dan issue tree, menentukan target pasar dengan STP, dan memimpin tim dari ide sampai presentasi.",
+      "en": "On the project side, I helped build EPPM, an in-house IT service management app replacing Ivanti, through AI-assisted development: managing bug tracking with QA, assessing feature requests against SOPs, migrating data, and training users. In competitions and coursework, I frame problems with SCQA and issue trees, define target markets with STP, and lead teams from idea to presentation."
+    },
+    {
+      "kunci": "ab_m1h",
+      "id": "Analisis",
+      "en": "Analysis"
+    },
+    {
+      "kunci": "ab_m1",
+      "id": "SQL, dashboard Metabase & laporan SLA",
+      "en": "SQL, Metabase dashboards & SLA reports"
+    },
+    {
+      "kunci": "ab_m2h",
+      "id": "Kebutuhan",
+      "en": "Requirements"
+    },
+    {
+      "kunci": "ab_m2",
+      "id": "SCQA, issue tree, survei & positioning",
+      "en": "SCQA, issue trees, surveys & positioning"
+    },
+    {
+      "kunci": "ab_m3h",
+      "id": "Delivery",
+      "en": "Delivery"
+    },
+    {
+      "kunci": "ab_m3",
+      "id": "Sprint, bug tracking, UAT & pelatihan user",
+      "en": "Sprints, bug tracking, UAT & user training"
+    },
+    {
+      "kunci": "ab_c1",
+      "id": "Mengolah data tiket dengan SQL Server dan Excel, membuat dashboard di Metabase dan Looker Studio, dan memastikan laporan SLA selalu akurat.",
+      "en": "Querying ticket data with SQL Server and Excel, building Metabase and Looker Studio dashboards, and keeping SLA reports accurate."
+    },
+    {
+      "kunci": "ab_c2",
+      "id": "Membedah masalah bisnis dengan SCQA dan issue tree, merancang survei, menentukan segmen dan positioning, lalu menyusun rekomendasi.",
+      "en": "Framing business problems with SCQA and issue trees, designing surveys, defining segments and positioning, and writing recommendations."
+    },
+    {
+      "kunci": "ab_c3",
+      "id": "Menyusun jadwal sprint dan S-curve, membagi tugas tim, mengawal bug tracking dan UAT, sampai melatih user saat aplikasi mulai dipakai.",
+      "en": "Planning sprints and S-curves, splitting team tasks, managing bug tracking and UAT, and training users at go-live."
+    },
+    {
+      "kunci": "about_title",
+      "id": "Tentang Saya",
+      "en": "About Me"
+    },
+    {
+      "kunci": "about_tag",
+      "id": "Membantu bisnis mengambil keputusan yang lebih tepat lewat data dan cara berpikir yang runtut.",
+      "en": "Using data and problem-solving to help businesses make better decisions."
+    },
+    {
+      "kunci": "a1",
+      "id": "SQL, Excel, dan dashboard Metabase untuk memantau tren tiket dan performa SLA.",
+      "en": "SQL, Excel, and Metabase dashboards to track ticket trends and SLA performance."
+    },
+    {
+      "kunci": "a2",
+      "id": "Requirements gathering, SCQA dan issue tree, STP dan positioning, serta analisis kompetitor.",
+      "en": "Requirements gathering, SCQA and issue trees, STP and positioning, and competitor analysis."
+    },
+    {
+      "kunci": "a4",
+      "id": "Ikut membangun aplikasi internal, mengelola bug dan permintaan fitur, serta melatih user.",
+      "en": "Building in-house applications, managing bugs and change requests, and training users."
+    },
+    {
+      "kunci": "a3",
+      "id": "Bidang yang ingin saya dalami: menerapkan analisis data untuk keputusan operasional dan rantai pasok.",
+      "en": "A field I want to grow in: applying data analysis to operations and supply chain decisions."
+    },
+    {
+      "kunci": "about_p1",
+      "id": "Mahasiswi Sistem Informasi (Business Intelligence) di BINUS University dengan IPK 3,67. Saya pernah masuk Top 10 Semifinalist lomba business case nasional dan menulis sendiri paper yang terbit di ICIC 2026.",
+      "en": "I am an Information Systems (Business Intelligence) student at BINUS University with a 3.67 GPA. I was a Top 10 semifinalist in a national business case competition and am the sole author of a paper published at ICIC 2026."
+    },
+    {
+      "kunci": "about_p2",
+      "id": "Sekarang saya sedang magang 12 bulan di Kalbe Farma. Awalnya sebagai Data Analyst yang membuat dashboard layanan IT, lalu lanjut sebagai Project Management Officer yang ikut membangun dan meluncurkan aplikasi internal dengan bantuan AI. Saya sedang mencari posisi Data Analyst, Business Analyst, atau Project Manager di tempat yang mengambil keputusan berdasarkan data.",
+      "en": "I am in a 12-month internship at Kalbe Farma, first as a Data Analyst building IT service dashboards, then as a Project Management Officer helping build and launch an internal application with AI. I am looking for a Data Analyst, Business Analyst, or Project Manager role in an organization that makes decisions based on data."
+    },
+    {
+      "kunci": "i_edu",
+      "id": "Pendidikan",
+      "en": "Education"
+    },
+    {
+      "kunci": "i_edu_v",
+      "id": "S1 Sistem Informasi, BINUS University",
+      "en": "Information Systems, BINUS University"
+    },
+    {
+      "kunci": "i_loc",
+      "id": "Lokasi",
+      "en": "Location"
+    },
+    {
+      "kunci": "i_loc_v",
+      "id": "Jakarta",
+      "en": "Jakarta"
+    },
+    {
+      "kunci": "i_lang",
+      "id": "Bahasa",
+      "en": "Languages"
+    },
+    {
+      "kunci": "i_lang_v",
+      "id": "Indonesia (native), Inggris (intermediate)",
+      "en": "Indonesian (native), English (intermediate)"
+    },
+    {
+      "kunci": "i_avail",
+      "id": "Ketersediaan",
+      "en": "Availability"
+    },
+    {
+      "kunci": "i_avail_v",
+      "id": "Magang di Kalbe Farma sampai Januari 2027",
+      "en": "Interning at Kalbe Farma until January 2027"
+    },
+    {
+      "kunci": "sk_label",
+      "id": "Keahlian",
+      "en": "Skills"
+    },
+    {
+      "kunci": "sk_h",
+      "id": "Tools & Teknologi",
+      "en": "Tools & Technologies"
+    },
+    {
+      "kunci": "sk_sub",
+      "id": "Tools yang saya gunakan untuk analisis data, BI, analisis bisnis, dan manajemen proyek.",
+      "en": "Tools and methods I use across data analysis, business intelligence, business analysis, and project management."
+    },
+    {
+      "kunci": "cat",
+      "id": "Kategori",
+      "en": "Category"
+    },
+    {
+      "kunci": "tools_n",
+      "id": "tools",
+      "en": "tools"
+    },
+    {
+      "kunci": "sk_more",
+      "id": "Lihat proyek pilihan ↓",
+      "en": "Explore selected projects ↓"
+    },
+    {
+      "kunci": "adv",
+      "id": "Mahir",
+      "en": "Advanced"
+    },
+    {
+      "kunci": "mid",
+      "id": "Menengah",
+      "en": "Intermediate"
+    },
+    {
+      "kunci": "proj_h",
+      "id": "Studi kasus pilihan",
+      "en": "Selected case studies"
+    },
+    {
+      "kunci": "all",
+      "id": "Semua",
+      "en": "All"
+    },
+    {
+      "kunci": "see_case",
+      "id": "Lihat studi kasus →",
+      "en": "View case study →"
+    },
+    {
+      "kunci": "details",
+      "id": "Lihat Detail Proyek",
+      "en": "View Project Details"
+    },
+    {
+      "kunci": "back",
+      "id": "← Kembali ke proyek",
+      "en": "← Back to projects"
+    },
+    {
+      "kunci": "back_p",
+      "id": "Kembali ke Proyek",
+      "en": "Back to Projects"
+    },
+    {
+      "kunci": "ov",
+      "id": "Ringkasan",
+      "en": "Overview"
+    },
+    {
+      "kunci": "kdeliv",
+      "id": "Hasil Kerja Utama",
+      "en": "Key Deliverables"
+    },
+    {
+      "kunci": "proc",
+      "id": "Proses",
+      "en": "Process"
+    },
+    {
+      "kunci": "meth",
+      "id": "Metode",
+      "en": "Methods"
+    },
+    {
+      "kunci": "contrib",
+      "id": "Kontribusi Saya",
+      "en": "My Contributions"
+    },
+    {
+      "kunci": "deliv",
+      "id": "Tools & Metode",
+      "en": "Tools & Methods"
+    },
+    {
+      "kunci": "preview",
+      "id": "Pratinjau Proyek",
+      "en": "Project Preview"
+    },
+    {
+      "kunci": "g_hint",
+      "id": "Klik gambar untuk memperbesar",
+      "en": "Click image to enlarge"
+    },
+    {
+      "kunci": "conf_note",
+      "id": "Ini proyek internal perusahaan, jadi dashboard, aplikasi, dan datanya tidak bisa ditampilkan.",
+      "en": "Internal company project. Dashboards, the application, and data are confidential and cannot be shown."
+    },
+    {
+      "kunci": "conf_tag",
+      "id": "Proyek internal",
+      "en": "Internal project"
+    },
+    {
+      "kunci": "role",
+      "id": "Peran",
+      "en": "Role"
+    },
+    {
+      "kunci": "dur",
+      "id": "Durasi",
+      "en": "Duration"
+    },
+    {
+      "kunci": "exec",
+      "id": "Ringkasan Eksekutif",
+      "en": "Executive Summary"
+    },
+    {
+      "kunci": "ctx",
+      "id": "Gambaran Umum",
+      "en": "Overview"
+    },
+    {
+      "kunci": "data",
+      "id": "Data",
+      "en": "Data"
+    },
+    {
+      "kunci": "appr",
+      "id": "Pendekatan",
+      "en": "Approach"
+    },
+    {
+      "kunci": "res",
+      "id": "Hasil",
+      "en": "Results"
+    },
+    {
+      "kunci": "rec",
+      "id": "Rekomendasi",
+      "en": "Recommendation"
+    },
+    {
+      "kunci": "fig",
+      "id": "Pratinjau segera hadir",
+      "en": "Preview coming soon"
+    },
+    {
+      "kunci": "report",
+      "id": "Laporan PDF",
+      "en": "PDF Report"
+    },
+    {
+      "kunci": "prev",
+      "id": "← Sebelumnya",
+      "en": "← Previous"
+    },
+    {
+      "kunci": "next",
+      "id": "Berikutnya →",
+      "en": "Next →"
+    },
+    {
+      "kunci": "exp_h",
+      "id": "Riwayat kerja dan pendidikan",
+      "en": "Work history and education"
+    },
+    {
+      "kunci": "exp_title",
+      "id": "Pengalaman Profesional",
+      "en": "Professional Experience"
+    },
+    {
+      "kunci": "exp_sub",
+      "id": "Magang 12 bulan di Kalbe Farma dan kerja paruh waktu selama kuliah.",
+      "en": "A 12-month internship at Kalbe Farma and part-time work."
+    },
+    {
+      "kunci": "xp_more",
+      "id": "Lihat tools & metode ↓",
+      "en": "Explore tools & methods ↓"
+    },
+    {
+      "kunci": "t_full",
+      "id": "Full-time",
+      "en": "Full-time"
+    },
+    {
+      "kunci": "t_part",
+      "id": "Paruh waktu",
+      "en": "Part-time"
+    },
+    {
+      "kunci": "t_intern",
+      "id": "Magang",
+      "en": "Internship"
+    },
+    {
+      "kunci": "t_edu",
+      "id": "Pendidikan",
+      "en": "Education"
+    },
+    {
+      "kunci": "certs_h",
+      "id": "Sertifikasi",
+      "en": "Certifications"
+    },
+    {
+      "kunci": "th_cert",
+      "id": "Sertifikat",
+      "en": "Certificate"
+    },
+    {
+      "kunci": "th_iss",
+      "id": "Penerbit",
+      "en": "Issuer"
+    },
+    {
+      "kunci": "th_year",
+      "id": "Tahun",
+      "en": "Year"
+    },
+    {
+      "kunci": "view_cert",
+      "id": "Lihat Sertifikat",
+      "en": "View Certificate"
+    },
+    {
+      "kunci": "close",
+      "id": "Tutup",
+      "en": "Close"
+    },
+    {
+      "kunci": "open_drive",
+      "id": "Buka di Google Drive",
+      "en": "Open in Google Drive"
+    },
+    {
+      "kunci": "no_link",
+      "id": "Link Google Drive untuk sertifikat ini belum diisi.",
+      "en": "The Google Drive link for this certificate has not been added yet."
+    },
+    {
+      "kunci": "cv_label",
+      "id": "CV & Kontak",
+      "en": "CV & Contact"
+    },
+    {
+      "kunci": "cv_p",
+      "id": "Ringkasan pengalaman, proyek, dan keahlian saya. CV tersedia dalam bahasa Inggris.",
+      "en": "A summary of my experience, projects, and skills."
+    },
+    {
+      "kunci": "dl_pdf",
+      "id": "Download CV (PDF)",
+      "en": "Download CV (PDF)"
+    },
+    {
+      "kunci": "cv_note",
+      "id": "Format PDF, 2 halaman (bahasa Inggris).",
+      "en": "PDF format, 2 pages."
+    },
+    {
+      "kunci": "cv_demo",
+      "id": "Pratinjau: setelah di-hosting, tombol ini mengunduh file PDF dari folder /cv/.",
+      "en": "Preview: once hosted, this button downloads the PDF from the /cv/ folder."
+    },
+    {
+      "kunci": "reply",
+      "id": "Biasanya saya balas dalam satu hari kerja.",
+      "en": "I usually reply within one business day."
+    },
+    {
+      "kunci": "ct_label",
+      "id": "Terima kasih sudah melihat portofolio saya",
+      "en": "Thank you for exploring my portfolio"
+    },
+    {
+      "kunci": "ct_h",
+      "id": "Mari Wujudkan Ide Menjadi Hasil Nyata.",
+      "en": "Let's Turn Ideas into Real Results."
+    },
+    {
+      "kunci": "ct_p",
+      "id": "Saya sedang mencari peluang sebagai Data Analyst, Business Analyst, atau Project Manager. Kalau ada yang ingin didiskusikan, jangan ragu untuk menghubungi saya.",
+      "en": "I'm looking for opportunities as a Data Analyst, Business Analyst, or Project Manager. If you'd like to talk, feel free to reach out."
+    },
+    {
+      "kunci": "rights",
+      "id": "Hak cipta dilindungi.",
+      "en": "All rights reserved."
+    },
+    {
+      "kunci": "copy",
+      "id": "Salin",
+      "en": "Copy"
+    },
+    {
+      "kunci": "copied",
+      "id": "Tersalin",
+      "en": "Copied"
+    },
+    {
+      "kunci": "f_name",
+      "id": "Nama",
+      "en": "Name"
+    },
+    {
+      "kunci": "f_msg",
+      "id": "Pesan",
+      "en": "Message"
+    },
+    {
+      "kunci": "f_send",
+      "id": "Kirim Pesan",
+      "en": "Send Message"
+    },
+    {
+      "kunci": "f_sent",
+      "id": "Ini versi pratinjau, pesan belum terkirim. Setelah website di-hosting, form ini disambungkan ke Formspree.",
+      "en": "This is a preview, the message was not sent. Once the site is hosted, this form will be connected to Formspree."
+    },
+    {
+      "kunci": "cv_sum",
+      "id": "Ringkasan",
+      "en": "Summary"
+    },
+    {
+      "kunci": "cv_exp",
+      "id": "Pengalaman",
+      "en": "Experience"
+    },
+    {
+      "kunci": "cv_edu",
+      "id": "Pendidikan",
+      "en": "Education"
+    },
+    {
+      "kunci": "cv_sk",
+      "id": "Keahlian",
+      "en": "Skills"
+    },
+    {
+      "kunci": "cv_text",
+      "id": "Mahasiswi Sistem Informasi BINUS yang suka mengolah data, membedah masalah bisnis, dan mengawal proyek.",
+      "en": "Information Systems student at BINUS with experience in data analysis, business analysis, and project management."
+    }
+  ]
+}

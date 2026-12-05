@@ -1,0 +1,220 @@
+{
+  "bidang": [
+    {
+      "nama": {
+        "id": "Data Analysis",
+        "en": "Data Analysis"
+      },
+      "deskripsi": {
+        "id": "Mengolah data operasional mentah jadi dashboard dan laporan yang benar-benar dipakai tim. Saya mengambil, merapikan, dan memvalidasi data, lalu menyajikan trennya dengan jelas.",
+        "en": "Turning raw operational data into dashboards and reports that teams actually use. I query, clean, and validate data, then present trends clearly."
+      },
+      "poin": [
+        {
+          "judul": {
+            "id": "SQL Querying & Data Cleaning",
+            "en": "SQL Querying & Data Cleaning"
+          },
+          "deskripsi": {
+            "id": "Menulis query di SQL Server, BigQuery, dan PostgreSQL dengan JOIN, CTE, dan CASE WHEN, lalu merapikan data di Excel.",
+            "en": "Querying SQL Server, BigQuery, and PostgreSQL with JOINs, CTEs, and CASE WHEN, and cleaning data in Excel."
+          }
+        },
+        {
+          "judul": {
+            "id": "Pembuatan Dashboard",
+            "en": "Dashboard Development"
+          },
+          "deskripsi": {
+            "id": "Membuat dashboard Metabase dan Looker Studio lengkap dengan filter dan scorecard untuk pemantauan harian.",
+            "en": "Building Metabase and Looker Studio dashboards with filters and scorecards for daily monitoring."
+          }
+        },
+        {
+          "judul": {
+            "id": "Analisis Tiket & SLA",
+            "en": "SLA & Ticket Analysis"
+          },
+          "deskripsi": {
+            "id": "Menganalisis tiket service request dan insiden untuk melihat tren, alasan waiting, dan pencapaian SLA.",
+            "en": "Analyzing service request and incident tickets for trends, waiting reasons, and SLA achievement."
+          }
+        },
+        {
+          "judul": {
+            "id": "Laporan Bulanan",
+            "en": "Monthly Reporting"
+          },
+          "deskripsi": {
+            "id": "Menyusun laporan bulanan yang dipakai tim IT Service Management dalam review operasional.",
+            "en": "Preparing monthly reports used by the IT Service Management team in operational reviews."
+          }
+        },
+        {
+          "judul": {
+            "id": "Validasi Data",
+            "en": "Data Validation"
+          },
+          "deskripsi": {
+            "id": "Mengecek ulang angka sebelum laporan dikirim agar data SLA tetap akurat dan konsisten.",
+            "en": "Cross-checking figures before reports go out so SLA numbers stay accurate and consistent."
+          }
+        },
+        {
+          "judul": {
+            "id": "Insight & Rekomendasi",
+            "en": "Insight & Recommendation"
+          },
+          "deskripsi": {
+            "id": "Mengubah hasil analisis menjadi insight dan call to action yang jelas untuk tim marketing dan operasional.",
+            "en": "Turning analysis results into clear insights and calls to action for marketing and operations."
+          }
+        }
+      ]
+    },
+    {
+      "nama": {
+        "id": "Business Analysis",
+        "en": "Business Analysis"
+      },
+      "deskripsi": {
+        "id": "Pahami dulu masalah yang sebenarnya, baru tawarkan solusi. Saya mengumpulkan kebutuhan, mengurai akar masalah, dan mengukur peluang dengan data.",
+        "en": "Framing the right problem before proposing a solution. I gather requirements, structure root causes, and size the opportunity with evidence."
+      },
+      "poin": [
+        {
+          "judul": {
+            "id": "Requirements Gathering",
+            "en": "Requirements Gathering"
+          },
+          "deskripsi": {
+            "id": "Mewawancarai user dan stakeholder, lalu merangkum temuannya jadi use case dan daftar fitur.",
+            "en": "Interviewing users and stakeholders, then turning findings into use cases and feature lists."
+          }
+        },
+        {
+          "judul": {
+            "id": "SCQA & Issue Tree",
+            "en": "SCQA & Issue Tree"
+          },
+          "deskripsi": {
+            "id": "Menyusun masalah bisnis dari situasi sampai akar masalah dengan MECE issue tree.",
+            "en": "Structuring business problems from situation to root cause with MECE issue trees."
+          }
+        },
+        {
+          "judul": {
+            "id": "STP & Positioning",
+            "en": "STP & Positioning"
+          },
+          "deskripsi": {
+            "id": "Membagi segmen pasar, memilih target prioritas, dan menulis positioning statement yang jelas.",
+            "en": "Segmenting the market, choosing priority targets, and writing a clear positioning statement."
+          }
+        },
+        {
+          "judul": {
+            "id": "Survei & Analisis Tematik",
+            "en": "Survey & Thematic Analysis"
+          },
+          "deskripsi": {
+            "id": "Merancang kuesioner dan mengelompokkan jawaban wawancara menjadi tema dan persona.",
+            "en": "Designing questionnaires and coding interview answers into themes and personas."
+          }
+        },
+        {
+          "judul": {
+            "id": "Analisis Kompetitor",
+            "en": "Competitor Analysis"
+          },
+          "deskripsi": {
+            "id": "Membandingkan fitur dan positioning dengan kompetitor untuk menemukan pembeda yang jelas.",
+            "en": "Comparing features and positioning against competitors to find a clear differentiator."
+          }
+        },
+        {
+          "judul": {
+            "id": "KPI & Impact Framework",
+            "en": "KPI & Impact Framework"
+          },
+          "deskripsi": {
+            "id": "Menentukan KPI yang terukur, target, dan risiko untuk tiap inisiatif.",
+            "en": "Defining measurable KPIs, targets, and risks for proposed initiatives."
+          }
+        }
+      ]
+    },
+    {
+      "nama": {
+        "id": "Project Management",
+        "en": "Project Management"
+      },
+      "deskripsi": {
+        "id": "Menjaga tim tetap satu arah dari ide sampai selesai. Saya menyusun jadwal, membagi pekerjaan, memantau progres, dan memastikan semuanya dicek sebelum rilis.",
+        "en": "Keeping teams aligned from idea to delivery. I plan the schedule, split work, track progress, and make sure quality is checked before release."
+      },
+      "poin": [
+        {
+          "judul": {
+            "id": "Sprint & S-Curve Planning",
+            "en": "Sprint & S-Curve Planning"
+          },
+          "deskripsi": {
+            "id": "Menyusun rencana sprint, timeline Gantt, dan S-curve dengan bobot progres.",
+            "en": "Building sprint plans, Gantt timelines, and S-curves with weighted progress."
+          }
+        },
+        {
+          "judul": {
+            "id": "Pembagian Tugas",
+            "en": "Task Delegation"
+          },
+          "deskripsi": {
+            "id": "Membagi pekerjaan sesuai keahlian anggota, mulai dari analisis, UI/UX, sampai dokumentasi, lalu memantaunya di Notion.",
+            "en": "Splitting work by strength across analysis, UI/UX, and documentation, tracked in Notion."
+          }
+        },
+        {
+          "judul": {
+            "id": "Perencanaan Anggaran",
+            "en": "Budget & Cost Planning"
+          },
+          "deskripsi": {
+            "id": "Menyusun anggaran proposal sesuai batas tiap pos dan rencana biaya pengembangan dengan dana cadangan risiko.",
+            "en": "Preparing proposal budgets within category limits and development cost plans with risk reserves."
+          }
+        },
+        {
+          "judul": {
+            "id": "Bug Tracking & UAT",
+            "en": "Bug Tracking & UAT"
+          },
+          "deskripsi": {
+            "id": "Mencatat bug bersama QA, menguji ulang setiap perbaikan, dan menjalankan UAT sampai disetujui.",
+            "en": "Logging bugs with QA, retesting every fix, and running user acceptance checks until approval."
+          }
+        },
+        {
+          "judul": {
+            "id": "Change Request Management",
+            "en": "Change Request Management"
+          },
+          "deskripsi": {
+            "id": "Menilai permintaan fitur sesuai SOP dan hanya menjalankan perubahan yang sudah disetujui.",
+            "en": "Assessing feature requests against SOPs and implementing only approved changes."
+          }
+        },
+        {
+          "judul": {
+            "id": "Migrasi Data & Pelatihan User",
+            "en": "Data Migration & User Training"
+          },
+          "deskripsi": {
+            "id": "Memindahkan data tiket ke sistem baru dan melatih user sebelum aplikasi mulai dipakai.",
+            "en": "Migrating ticket data to a new system and training end users for go-live."
+          }
+        }
+      ]
+    }
+  ]
+}

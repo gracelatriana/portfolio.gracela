@@ -1,23 +1,456 @@
 # Konfigurasi Pages CMS (https://app.pagescms.org)
-# Dipakai untuk upload file lewat browser.
+# Semua isi website ada di folder konten/ dan bisa diedit lewat form di Pages CMS.
+# Setiap kali klik "Save", perubahan otomatis masuk GitHub dan Vercel meng-update website (±1 menit).
+
+settings:
+  content:
+    merge: true   # data yang tidak ada di form tetap disimpan, tidak terhapus
+
 media:
-  - name: foto
-    label: Foto Profil (nama file harus foto.png)
-    input: foto
-    output: foto
-    extensions: [png]
+  - name: proyek
+    label: Gambar Proyek
+    input: proyek
+    output: proyek
+    extensions: [jpg, jpeg, png, webp, gif]
+  - name: dokumen
+    label: Dokumen Proyek (PDF, dll)
+    input: proyek/docs
+    output: proyek/docs
+    extensions: [pdf, jpg, jpeg, png, xlsx, pptx]
   - name: cv
-    label: CV (nama file harus CV_Gracela_Triana_ATS.pdf)
+    label: CV
     input: cv
     output: cv
     extensions: [pdf]
+  - name: foto
+    label: Foto Profil
+    input: foto
+    output: foto
+    extensions: [png, jpg, jpeg, webp]
   - name: sertifikat
     label: Sertifikat
     input: sertifikat
     output: sertifikat
     extensions: [pdf, jpg, jpeg, png]
+
+content:
+  # ------------------------------------------------------------------ PROYEK
   - name: proyek
-    label: Gambar Proyek (nama = id proyek, .jpg)
-    input: proyek
-    output: proyek
-    extensions: [jpg, jpeg]
+    label: Proyek
+    type: file
+    path: konten/proyek.json
+    format: json
+    fields:
+      - name: proyek
+        label: Daftar Proyek (urutan di sini = urutan di website)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{index}. {id}"
+        fields:
+          - name: id
+            label: ID proyek
+            type: string
+            required: true
+            pattern: '^[a-z0-9-]+$'
+            description: "Huruf kecil dan tanda - saja, tanpa spasi. Contoh: analisis-penjualan. Dipakai sebagai link (#analisis-penjualan)."
+          - name: judul
+            label: Judul
+            type: object
+            fields:
+              - { name: id, label: Indonesia, type: string }
+              - { name: en, label: English, type: string, description: "Boleh dikosongkan, nanti otomatis pakai versi Indonesia." }
+          - name: ringkasan
+            label: Ringkasan singkat (tampil di kartu proyek)
+            type: object
+            fields:
+              - { name: id, label: Indonesia, type: text }
+              - { name: en, label: English, type: text }
+          - name: kategori
+            label: Kategori (untuk filter tab)
+            type: select
+            options:
+              values: [Data Analysis, Business Analysis, Project Management]
+          - name: role
+            label: Peran kamu
+            type: string
+            description: "Contoh: Data Analyst, Project Manager & Business Analyst"
+          - name: durasi
+            label: Waktu pengerjaan
+            type: object
+            fields:
+              - { name: id, label: Indonesia, type: string, description: "Contoh: Maret – Mei 2026" }
+              - { name: en, label: English, type: string }
+          - name: cover
+            label: Gambar cover (kartu proyek)
+            type: image
+            options: { media: proyek }
+          - name: tools
+            label: Tools
+            type: string
+            list: true
+            description: "Satu tool per baris. Nama yang sama dengan daftar Ikon (menu Tools & Ikon) akan tampil dengan logo."
+          - name: konteks
+            label: Ringkasan / latar belakang (detail proyek)
+            type: object
+            fields:
+              - { name: id, label: Indonesia, type: text }
+              - { name: en, label: English, type: text }
+          - name: data
+            label: Data / sumber yang dipakai (kalimat kecil di bawah ringkasan)
+            type: object
+            fields:
+              - { name: id, label: Indonesia, type: text }
+              - { name: en, label: English, type: text }
+          - name: kontribusi
+            label: Kontribusi saya
+            type: object
+            fields:
+              - { name: id, label: Indonesia (satu poin per baris), type: text, list: true }
+              - { name: en, label: English (satu poin per baris), type: text, list: true }
+          - name: proses
+            label: Proses / langkah kerja
+            type: object
+            fields:
+              - { name: id, label: Indonesia (satu langkah per baris), type: text, list: true }
+              - { name: en, label: English (satu langkah per baris), type: text, list: true }
+          - name: hasil
+            label: Hasil (angka besar, idealnya 3)
+            type: object
+            list:
+              max: 4
+            fields:
+              - name: angka
+                label: Angka / teks besar
+                type: object
+                fields:
+                  - { name: id, label: Indonesia, type: string, description: "Contoh: Rp6,99 jt / Top 30 / 75%" }
+                  - { name: en, label: English, type: string }
+              - name: label
+                label: Keterangan
+                type: object
+                fields:
+                  - { name: id, label: Indonesia, type: string }
+                  - { name: en, label: English, type: string }
+          - name: rekomendasi
+            label: Rekomendasi
+            type: object
+            fields:
+              - { name: id, label: Indonesia, type: text }
+              - { name: en, label: English, type: text }
+          - name: dokumen
+            label: Hasil kerja utama (tombol link)
+            type: object
+            list: true
+            description: "Tombol pertama tampil paling menonjol."
+            fields:
+              - name: label
+                label: Nama tombol
+                type: object
+                fields:
+                  - { name: id, label: Indonesia, type: string, description: "Contoh: Proposal (PDF)" }
+                  - { name: en, label: English, type: string }
+              - name: link
+                label: Link
+                type: string
+                description: "Link Figma/Notion/Drive, ATAU path file yang di-upload di media 'Dokumen Proyek', contoh: proyek/docs/nama-file.pdf"
+          - name: galeri
+            label: Pratinjau proyek (gambar di halaman detail, maks 4)
+            type: object
+            list:
+              max: 4
+            description: "Gambar pertama tampil besar. Untuk proyek desain, taruh desainnya paling atas."
+            fields:
+              - name: label
+                label: Keterangan gambar
+                type: object
+                fields:
+                  - { name: id, label: Indonesia, type: string }
+                  - { name: en, label: English, type: string }
+              - name: gambar
+                label: Gambar
+                type: image
+                options: { media: proyek, path: proyek/prev }
+              - name: link
+                label: Link saat gambar diklik (opsional)
+                type: string
+                description: "Kosongkan = gambar diperbesar. Isi link (PDF/Notion/Drive) kalau mau membuka halaman lain."
+              - name: video
+                label: Ini video? (tampilkan ikon play)
+                type: boolean
+          - name: rahasia
+            label: Proyek rahasia (tanpa gambar, tampil ikon gembok)
+            type: boolean
+          - name: sorotan
+            label: Sorotan singkat (opsional)
+            type: object
+            fields:
+              - { name: id, label: Indonesia, type: string }
+              - { name: en, label: English, type: string }
+          - name: nama_singkat
+            label: Nama singkat (opsional)
+            type: string
+          - name: ikon
+            label: Ikon proyek rahasia (opsional)
+            type: string
+            description: "Nama ikon dari lucide.dev, contoh: app-window, bar-chart-3. Hanya dipakai kalau proyek rahasia."
+          - name: grafik
+            label: Ilustrasi latar kartu (opsional)
+            type: select
+            options:
+              values: [flow, bar, line, scatter, doc]
+            description: "Hiasan di belakang gambar cover. Boleh dibiarkan."
+
+  # -------------------------------------------------------------- PENGALAMAN
+  - name: pengalaman
+    label: Pengalaman Kerja
+    type: file
+    path: konten/pengalaman.json
+    format: json
+    fields:
+      - name: pengalaman
+        label: Daftar pengalaman (paling atas = terbaru)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{index}. {posisi}"
+        fields:
+          - name: posisi
+            label: Posisi
+            type: object
+            fields:
+              - { name: id, label: Indonesia, type: string }
+              - { name: en, label: English, type: string }
+          - name: tempat
+            label: Perusahaan / tempat
+            type: object
+            fields:
+              - { name: id, label: Indonesia, type: string }
+              - { name: en, label: English, type: string }
+          - name: waktu
+            label: Waktu
+            type: object
+            fields:
+              - { name: id, label: Indonesia, type: string, description: "Contoh: Juli 2026 sampai sekarang" }
+              - { name: en, label: English, type: string }
+          - name: poin
+            label: Tugas / pencapaian
+            type: object
+            fields:
+              - { name: id, label: Indonesia (satu poin per baris), type: text, list: true }
+              - { name: en, label: English (satu poin per baris), type: text, list: true }
+
+  # -------------------------------------------------------------- SERTIFIKAT
+  - name: sertifikat
+    label: Sertifikat
+    type: file
+    path: konten/sertifikat.json
+    format: json
+    fields:
+      - name: sertifikat
+        label: Daftar sertifikat
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{index}. {nama}"
+        fields:
+          - { name: nama, label: Nama sertifikat, type: string }
+          - { name: penerbit, label: Penerbit, type: string }
+          - { name: tahun, label: Tahun, type: string }
+          - name: file
+            label: File sertifikat
+            type: file
+            options: { media: sertifikat }
+
+  # ---------------------------------------------------------------- CV
+  - name: cv
+    label: CV
+    type: file
+    path: konten/cv.json
+    format: json
+    fields:
+      - name: file_cv
+        label: File CV (PDF) yang di-download pengunjung
+        type: file
+        options: { media: cv }
+      - { name: nama, label: Nama, type: string }
+      - { name: headline, label: Headline, type: string }
+      - { name: kontak, label: Kontak, type: string }
+      - { name: profil, label: Profile, type: text }
+      - name: pendidikan
+        label: Education
+        type: object
+        list: true
+        fields:
+          - { name: judul, label: Gelar & kampus, type: string }
+          - { name: waktu, label: Waktu, type: string }
+          - { name: poin, label: Poin (opsional), type: text, list: true }
+      - name: pengalaman
+        label: Experience
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{judul}"
+        fields:
+          - { name: judul, label: Posisi & perusahaan, type: string }
+          - { name: waktu, label: Waktu, type: string }
+          - { name: poin, label: Poin, type: text, list: true }
+      - { name: prestasi, label: Projects & Achievements, type: text, list: true }
+      - { name: skills, label: Skills, type: text }
+
+  # ---------------------------------------------------------- TOOLS & IKON
+  - name: keahlian
+    label: Tools & Ikon
+    type: file
+    path: konten/keahlian.json
+    format: json
+    fields:
+      - name: grup
+        label: Grup tools (bagian Tools di website)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{index}. {nama.id}"
+        fields:
+          - name: nama
+            label: Nama grup
+            type: object
+            fields:
+              - { name: id, label: Indonesia, type: string }
+              - { name: en, label: English, type: string }
+          - name: tools
+            label: Tools
+            type: object
+            list: true
+            fields:
+              - name: nama
+                label: Nama tool
+                type: object
+                fields:
+                  - { name: id, label: Indonesia, type: string }
+                  - { name: en, label: English, type: string }
+              - name: level
+                label: Level
+                type: select
+                options:
+                  values:
+                    - { value: adv, label: Mahir }
+                    - { value: mid, label: Menengah }
+      - name: ikon
+        label: Ikon / logo tools
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{nama}"
+        description: "Logo berwarna: https://cdn.simpleicons.org/NAMA (cari nama di simpleicons.org). Ikon garis: https://api.iconify.design/lucide/NAMA.svg?color=%234A1F24 (cari di lucide.dev)."
+        fields:
+          - { name: nama, label: Nama tool (harus sama persis dengan nama di Tools), type: string }
+          - { name: url, label: Link gambar ikon, type: string }
+      - name: kategori_proyek
+        label: Tab kategori di bagian Proyek
+        type: string
+        list: true
+        description: "Kalau menambah kategori di sini, tambahkan juga pilihannya di .pages.yml (field kategori proyek)."
+
+  # ---------------------------------------------------- KEAHLIAN PROFESIONAL
+  - name: keahlian-profesional
+    label: Keahlian Profesional
+    type: file
+    path: konten/keahlian-profesional.json
+    format: json
+    fields:
+      - name: bidang
+        label: Bidang keahlian
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{index}. {nama.en}"
+        fields:
+          - name: nama
+            label: Nama bidang
+            type: object
+            fields:
+              - { name: id, label: Indonesia, type: string }
+              - { name: en, label: English, type: string }
+          - name: deskripsi
+            label: Deskripsi
+            type: object
+            fields:
+              - { name: id, label: Indonesia, type: text }
+              - { name: en, label: English, type: text }
+          - name: poin
+            label: Kartu keahlian
+            type: object
+            list: true
+            fields:
+              - name: judul
+                label: Judul
+                type: object
+                fields:
+                  - { name: id, label: Indonesia, type: string }
+                  - { name: en, label: English, type: string }
+              - name: deskripsi
+                label: Deskripsi
+                type: object
+                fields:
+                  - { name: id, label: Indonesia, type: text }
+                  - { name: en, label: English, type: text }
+
+  # ------------------------------------------------------------ TEKS UMUM
+  - name: teks
+    label: Teks Website (hero, about, kontak, tombol, dll)
+    type: file
+    path: konten/teks.json
+    format: json
+    fields:
+      - name: peran_hero
+        label: Peran yang berganti-ganti di hero (efek mengetik)
+        type: string
+        list: true
+      - name: teks
+        label: Semua teks
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{kunci}: {id}"
+        description: "Cari teks yang mau diubah (lihat ringkasan tiap baris), lalu ubah kolom Indonesia/English. JANGAN ubah 'kunci'."
+        fields:
+          - { name: kunci, label: Kunci (jangan diubah), type: string, readonly: true }
+          - { name: id, label: Indonesia, type: text }
+          - { name: en, label: English, type: text }
+
+  # -------------------------------------------------------------- TAMPILAN
+  - name: tampilan
+    label: Tampilan (warna, font, foto)
+    type: file
+    path: konten/tampilan.json
+    format: json
+    fields:
+      - name: foto
+        label: Foto profil (di kartu hero)
+        type: image
+        options: { media: foto }
+      - name: font_judul
+        label: Font judul
+        type: string
+        description: "Nama font dari fonts.google.com, tulis persis. Asli: Instrument Serif"
+      - name: font_teks
+        label: Font teks
+        type: string
+        description: "Nama font dari fonts.google.com. Asli: Inter"
+      - { name: warna_latar, label: Warna latar, type: string, pattern: '^#[0-9A-Fa-f]{6}$', description: "Kode warna hex, contoh #FAF7F2. Cari warna di htmlcolorcodes.com" }
+      - { name: warna_latar_2, label: Warna latar kedua, type: string, pattern: '^#[0-9A-Fa-f]{6}$' }
+      - { name: warna_kartu, label: Warna kartu, type: string, pattern: '^#[0-9A-Fa-f]{6}$' }
+      - { name: warna_teks, label: Warna teks utama, type: string, pattern: '^#[0-9A-Fa-f]{6}$' }
+      - { name: warna_teks_pudar, label: Warna teks pudar, type: string, pattern: '^#[0-9A-Fa-f]{6}$' }
+      - { name: warna_aksen, label: Warna aksen (tombol, header gelap), type: string, pattern: '^#[0-9A-Fa-f]{6}$' }
+      - { name: warna_aksen_2, label: Warna aksen kedua, type: string, pattern: '^#[0-9A-Fa-f]{6}$' }
+      - { name: warna_garis, label: Warna garis, type: string, pattern: '^#[0-9A-Fa-f]{6}$' }

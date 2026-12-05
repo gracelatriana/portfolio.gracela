@@ -1,0 +1,1354 @@
+{
+  "proyek": [
+    {
+      "id": "eppm-kalbe",
+      "judul": {
+        "id": "EPPM: Aplikasi ITSM Pengganti Ivanti di Kalbe Farma",
+        "en": "EPPM: In-house ITSM App Replacing Ivanti at Kalbe Farma"
+      },
+      "ringkasan": {
+        "id": "Dari proyek yang awalnya kurang didukung, dalam sekitar enam bulan EPPM jadi pengganti resmi Ivanti di seluruh Kalbe Group.",
+        "en": "From a project with little initial support to the official Ivanti replacement across Kalbe Group in about six months."
+      },
+      "kategori": "Project Management",
+      "role": "Project Management Officer Intern",
+      "durasi": {
+        "id": "Juli 2026 – sekarang",
+        "en": "July 2026 – present"
+      },
+      "sorotan": {
+        "id": "Dari pilot ke seluruh Kalbe Group",
+        "en": "From pilot to all of Kalbe Group"
+      },
+      "nama_singkat": "EPPM",
+      "rahasia": true,
+      "ikon": "app-window",
+      "grafik": "flow",
+      "cover": "",
+      "tools": [
+        "Claude",
+        "VS Code",
+        "GitHub",
+        "Red Hat",
+        "Excel"
+      ],
+      "konteks": {
+        "id": "Kalbe Farma tadinya memakai Ivanti untuk tiket layanan IT. Tim PMO lalu membangun EPPM sebagai gantinya, tapi di awal hampir tidak ada yang mendukung. Approval BOD susah didapat karena banyak yang ragu hasilnya akan sesuai, bahkan ragu aplikasinya bisa selesai. EPPM mulai dibuat awal Juni 2026 dan hanya dikerjakan oleh tim PMO.",
+        "en": "Kalbe Farma used Ivanti for IT service tickets. The internal PMO team built EPPM to replace it, but support was scarce at first: BOD approval was hard because of doubts that it would fit or even get finished. EPPM started in early June 2026, built only by the PMO team."
+      },
+      "data": {
+        "id": "Tim PMO hanya berisi 4 orang (2 intern, 2 karyawan tetap), dengan manager yang mendukung penuh. Kami dibagi jadi dua pasang: satu intern dan mentornya menangani data input, sementara saya dan mentor saya menangani development dan testing EPPM. Tapi dalam praktiknya, kami saling bantu.",
+        "en": "The PMO team had 4 people (2 interns, 2 permanent staff) under a manager who backed us fully. We split into two pairs: one intern and mentor on data input, and my mentor and me on EPPM development and testing. In practice we helped each other."
+      },
+      "kontribusi": {
+        "id": [
+          "Mengembangkan dan menguji EPPM bersama mentor, bolak-balik testing dan perbaikan bug sampai stabil",
+          "Melatih user sejak Agustus dan menjadi IT support saat pilot di satu project",
+          "Testing aplikasi bersama tim QA setelah BOD memberi persetujuan",
+          "Mendukung migrasi seluruh tim dari Ivanti ke EPPM pada akhir November",
+          "Melatih berbagai tim dan perusahaan di Kalbe Group, sekaligus jadi tempat user bertanya"
+        ],
+        "en": [
+          "Developed and tested EPPM with my mentor through repeated testing and bug-fix cycles",
+          "Trained users from August and acted as IT support during the single-project pilot",
+          "Worked with the QA team on application testing once the BOD backed the project",
+          "Supported the migration of all teams from Ivanti to EPPM in late November",
+          "Ran training for teams and Kalbe Group companies and answered user questions"
+        ]
+      },
+      "proses": {
+        "id": [
+          "Akhir Juli: mulai testing, lalu siklus fix bug dan testing ulang oleh tim PMO",
+          "Agustus: mulai training user sambil terus memperbaiki bug",
+          "Awal Oktober: pilot di satu project setelah beberapa kali training, kami juga jadi IT support",
+          "Oktober: pilot berjalan lancar, BOD mulai percaya dan EPPM dikembangkan untuk seluruh Kalbe Group",
+          "Akhir Oktober: testing aplikasi bersama tim QA",
+          "Akhir November: migrasi penuh ke EPPM dan Ivanti berhenti dipakai, diikuti training ke tiap tim dan perusahaan Kalbe Group"
+        ],
+        "en": [
+          "Late July: testing began, followed by repeated bug-fix and retest cycles by the PMO team",
+          "August: user training started while bugs kept being fixed",
+          "Early October: pilot on one project after several training sessions, with us as IT support",
+          "October: the pilot ran smoothly, the BOD gained trust, and EPPM was extended for all of Kalbe Group",
+          "Late October: application testing with the QA team",
+          "Late November: full migration to EPPM and Ivanti retired, followed by training for every team and Kalbe Group company"
+        ]
+      },
+      "hasil": [
+        {
+          "angka": {
+            "id": "± 6 bulan",
+            "en": "~6 months"
+          },
+          "label": {
+            "id": "Dari build sampai migrasi penuh",
+            "en": "From build to full migration"
+          }
+        },
+        {
+          "angka": {
+            "id": "Didukung BOD",
+            "en": "BOD-backed"
+          },
+          "label": {
+            "id": "Setelah pilot berhasil",
+            "en": "After a successful pilot"
+          }
+        },
+        {
+          "angka": {
+            "id": "Kalbe Group",
+            "en": "Kalbe Group"
+          },
+          "label": {
+            "id": "Ivanti tidak dipakai lagi",
+            "en": "Ivanti retired"
+          }
+        }
+      ],
+      "rekomendasi": {
+        "id": "Sekarang EPPM sudah dipakai dan terus ditambah fitur baru. Tim PMO juga masih jadi tempat user bertanya.",
+        "en": "EPPM is live and keeps gaining new features, with the PMO team still the go-to point for user questions."
+      },
+      "dokumen": [],
+      "galeri": []
+    },
+    {
+      "id": "itsm-dashboard-kalbe",
+      "judul": {
+        "id": "Dashboard Monitoring Layanan IT & Monthly Review di Kalbe Farma",
+        "en": "IT Service Monitoring Dashboards & Monthly Review at Kalbe Farma"
+      },
+      "ringkasan": {
+        "id": "Dari kebutuhan user sampai Monthly Review: mengolah data tiket menjadi dashboard, laporan SLA, dan PICAPA untuk project yang melewati deadline.",
+        "en": "From user needs to Monthly Review: turning ticket data into dashboards, SLA reports, and PICAPA for breached projects."
+      },
+      "kategori": "Data Analysis",
+      "role": "Data Analyst Intern",
+      "durasi": {
+        "id": "Februari – Juni 2026",
+        "en": "February – June 2026"
+      },
+      "sorotan": {
+        "id": "Performa layanan dipantau",
+        "en": "Service performance tracked"
+      },
+      "nama_singkat": "SLA",
+      "rahasia": true,
+      "ikon": "layout-dashboard",
+      "grafik": "bar",
+      "cover": "",
+      "tools": [
+        "SQL Server (SSMS)",
+        "Excel",
+        "Metabase",
+        "Python",
+        "Jupyter",
+        "PowerPoint"
+      ],
+      "konteks": {
+        "id": "Tim IT Service Management Kalbe Farma membutuhkan gambaran yang jelas tentang tiket, pencapaian SLA, dan project yang melewati deadline (breach). Setiap project yang breach wajib dibuatkan PICAPA yang berisi nama project, siapa penanggung jawabnya, dan alasannya, lalu dibahas di Monthly Review.",
+        "en": "Kalbe Farma's IT Service Management team needed a clear view of tickets, SLA achievement, and projects that missed their deadline (breach). Every breached project requires a PICAPA stating the project, the person responsible, and the reason, which is then discussed in the Monthly Review."
+      },
+      "data": {
+        "id": "Data tiket Incident dan Service Request, aktivitas pengguna, dan data operasional lainnya dari database SQL Server.",
+        "en": "Incident and Service Request tickets, user activity, and other operational data from the SQL Server database."
+      },
+      "kontribusi": {
+        "id": [
+          "Mengambil data Incident dan Service Request dengan query SQL di SSMS",
+          "Mengolah dan memvalidasi data dengan SQL dan Excel",
+          "Menganalisis SLA: jumlah tiket, status, pencapaian SLA, breach, dan waiting time",
+          "Membangun dashboard Metabase dan laporan Excel",
+          "Menyusun PPT Monthly Review, termasuk project yang breach dan PICAPA-nya",
+          "Mengotomatiskan sebagian reporting dengan Python dan Jupyter Notebook"
+        ],
+        "en": [
+          "Extracted Incident and Service Request data with SQL queries in SSMS",
+          "Processed and validated data with SQL and Excel",
+          "Analyzed SLA: ticket volume, status, SLA achievement, breaches, and waiting time",
+          "Built Metabase dashboards and Excel reports",
+          "Prepared the Monthly Review deck, including breached projects and their PICAPA",
+          "Automated parts of reporting with Python and Jupyter Notebook"
+        ]
+      },
+      "proses": {
+        "id": [
+          "Requirement Gathering: memahami kebutuhan user, tujuan laporan, dan indikator yang perlu dimonitor",
+          "Data Extraction: mengambil data dengan query SQL di SSMS",
+          "Data Processing & Validation: mengecek kelengkapan, format, dan kesesuaian data",
+          "Data Analysis: menganalisis indikator SLA dan mencari insight",
+          "Data Visualization: menyajikan hasil di dashboard Metabase dan laporan Excel",
+          "Reporting: menyusun PPT Monthly Review, termasuk project yang breach, PICAPA, dan alasan lonjakan di bulan tersebut",
+          "Monitoring & Improvement: update laporan tiap periode dan otomatisasi dengan Python dan Jupyter"
+        ],
+        "en": [
+          "Requirement Gathering: understanding user needs, report goals, and indicators to monitor",
+          "Data Extraction: pulling data with SQL queries in SSMS",
+          "Data Processing & Validation: checking completeness, format, and fit of the data",
+          "Data Analysis: analyzing SLA indicators and finding insights",
+          "Data Visualization: presenting results in Metabase dashboards and Excel reports",
+          "Reporting: preparing the Monthly Review deck, covering breached projects, PICAPA, and reasons behind monthly spikes",
+          "Monitoring & Improvement: refreshing reports each period and automating with Python and Jupyter"
+        ]
+      },
+      "hasil": [
+        {
+          "angka": {
+            "id": "Metabase",
+            "en": "Metabase"
+          },
+          "label": {
+            "id": "Dashboard monitoring",
+            "en": "Monitoring dashboards"
+          }
+        },
+        {
+          "angka": {
+            "id": "Bulanan",
+            "en": "Monthly"
+          },
+          "label": {
+            "id": "Monthly Review & PICAPA",
+            "en": "Monthly Review & PICAPA"
+          }
+        },
+        {
+          "angka": {
+            "id": "Python",
+            "en": "Python"
+          },
+          "label": {
+            "id": "Reporting lebih efisien",
+            "en": "More efficient reporting"
+          }
+        }
+      ],
+      "rekomendasi": {
+        "id": "Laporan diperbarui tiap periode supaya tim bisa membandingkan performa dari waktu ke waktu, dan datanya selalu dicek dulu sebelum dikirim.",
+        "en": "Reports are refreshed each period so the team can compare performance over time, with data validated before every report goes out."
+      },
+      "dokumen": [],
+      "galeri": []
+    },
+    {
+      "id": "tokopedia-analytics",
+      "judul": {
+        "id": "Analisis E-commerce Tokopedia",
+        "en": "Tokopedia E-commerce Analytics"
+      },
+      "ringkasan": {
+        "id": "Menganalisis dua tahun data penjualan Tokopedia dengan SQL di BigQuery dan dashboard Looker Studio (MySkill Bootcamp).",
+        "en": "Analyzing two years of Tokopedia sales data with SQL in BigQuery and a Looker Studio dashboard (MySkill Bootcamp)."
+      },
+      "kategori": "Data Analysis",
+      "role": "Data Analyst",
+      "durasi": {
+        "id": "Maret – Mei 2025",
+        "en": "March – May 2025"
+      },
+      "sorotan": {
+        "id": "Pertumbuhan Mobiles & Tablets 2021→2022",
+        "en": "Mobiles & Tablets growth, 2021→2022"
+      },
+      "nama_singkat": {
+        "id": "+Rp547,8 jt",
+        "en": "+IDR 547.8M"
+      },
+      "rahasia": false,
+      "ikon": "",
+      "grafik": "line",
+      "cover": "proyek/tokopedia-analytics.jpg",
+      "tools": [
+        "BigQuery (SQL)",
+        "Looker Studio"
+      ],
+      "konteks": {
+        "id": "Final project Data Analysis Fullstack Bootcamp MySkill. Di studi kasus ini, tim marketing ingin tahu tren penjualan, kategori, metode pembayaran, dan hasil kampanye 2022 sebelum menentukan langkah berikutnya.",
+        "en": "Final project of the MySkill Data Analysis Fullstack Bootcamp: the marketing team needed to understand sales trends, categories, payment methods, and 2022 campaign results to decide next steps."
+      },
+      "data": {
+        "id": "Data transaksi Tokopedia 2021–2022 (bukan data sebenarnya) dari empat tabel: order_detail, sku_detail, customer_detail, dan payment_detail.",
+        "en": "Tokopedia transaction data for 2021–2022 (not real data) across four tables: order_detail, sku_detail, customer_detail, and payment_detail."
+      },
+      "kontribusi": {
+        "id": [
+          "Menulis query SQL untuk mencari bulan dengan transaksi terbesar 2021: Agustus, Rp227,9 juta",
+          "Menulis query SQL untuk kategori dengan transaksi terbesar 2022: Mobiles & Tablets",
+          "Mengelompokkan produk ke 5 brand dengan CASE WHEN dan LIKE, lalu meranking nilai transaksinya (Samsung teratas, Rp588,8 juta)",
+          "Membangun dashboard Campaign Trend 2022 di Looker Studio: Value Sales, Net Profit, dan AOV dengan slicer tanggal, kategori, dan pembayaran",
+          "Menyusun insight dan call to action bersama tim untuk analisis SQL dan dashboard"
+        ],
+        "en": [
+          "Wrote SQL to find the peak transaction month of 2021: August, IDR 227.9M",
+          "Wrote SQL to find the top category of 2022: Mobiles & Tablets",
+          "Grouped products into 5 brands with CASE WHEN and LIKE, then ranked their transaction value (Samsung on top, IDR 588.8M)",
+          "Built the 2022 Campaign Trend dashboard in Looker Studio: Value Sales, Net Profit, and AOV with date, category, and payment slicers",
+          "Wrote the insights and calls to action together with the team for both the SQL analysis and the dashboard"
+        ]
+      },
+      "proses": {
+        "id": [
+          "Menulis query SQL di BigQuery dengan JOIN, CTE, dan CASE WHEN, hanya untuk transaksi valid",
+          "Membandingkan nilai transaksi per kategori 2021 vs 2022 dan meranking brand (Samsung teratas, Rp588,8 juta)",
+          "Membangun dashboard Looker Studio untuk value sales, net profit, dan AOV dengan slicer tanggal, kategori, dan pembayaran",
+          "Menyusun insight dan call to action untuk tim marketing"
+        ],
+        "en": [
+          "Wrote SQL queries in BigQuery with JOINs, CTEs, and CASE WHEN, using valid transactions only",
+          "Compared category sales for 2021 vs 2022 and ranked brands (Samsung on top at IDR 588.8M)",
+          "Built a Looker Studio dashboard for value sales, net profit, and AOV with date, category, and payment slicers",
+          "Wrote insights and calls to action for the marketing team"
+        ]
+      },
+      "hasil": [
+        {
+          "angka": {
+            "id": "Rp227,9 jt",
+            "en": "IDR 227.9M"
+          },
+          "label": {
+            "id": "Puncak Agustus 2021",
+            "en": "August 2021 peak"
+          }
+        },
+        {
+          "angka": {
+            "id": "+Rp547,8 jt",
+            "en": "+IDR 547.8M"
+          },
+          "label": {
+            "id": "Pertumbuhan Mobiles & Tablets",
+            "en": "Mobiles & Tablets growth"
+          }
+        },
+        {
+          "angka": {
+            "id": "1.809",
+            "en": "1,809"
+          },
+          "label": {
+            "id": "Pesanan COD 2022",
+            "en": "COD orders, 2022"
+          }
+        }
+      ],
+      "rekomendasi": {
+        "id": "Ulangi pola kampanye Agustus–September, fokuskan promo pada kategori yang sedang tumbuh, dan beri insentif untuk pembayaran non-COD.",
+        "en": "Repeat the August–September campaign pattern, focus promotion on growing categories, and offer incentives for non-COD payments."
+      },
+      "dokumen": [
+        {
+          "label": {
+            "id": "Analisis SQL (PDF)",
+            "en": "SQL Analysis (PDF)"
+          },
+          "link": "proyek/docs/tokopedia-sql.pdf"
+        },
+        {
+          "label": {
+            "id": "Dashboard Looker Studio (PDF)",
+            "en": "Looker Studio Dashboard (PDF)"
+          },
+          "link": "proyek/docs/tokopedia-dashboard.pdf"
+        }
+      ],
+      "galeri": [
+        {
+          "label": {
+            "id": "Query SQL",
+            "en": "SQL Query"
+          },
+          "gambar": "proyek/prev/tokopedia-analytics-1.jpg",
+          "link": "",
+          "video": false
+        },
+        {
+          "label": {
+            "id": "Dashboard Looker Studio",
+            "en": "Looker Studio Dashboard"
+          },
+          "gambar": "proyek/prev/tokopedia-analytics-2.jpg",
+          "link": "",
+          "video": false
+        },
+        {
+          "label": {
+            "id": "Hasil Analisis",
+            "en": "Analysis Result"
+          },
+          "gambar": "proyek/prev/tokopedia-analytics-3.jpg",
+          "link": "",
+          "video": false
+        },
+        {
+          "label": {
+            "id": "Presentasi (PPT)",
+            "en": "Presentation (PPT)"
+          },
+          "gambar": "proyek/prev/tokopedia-analytics-4.jpg",
+          "link": "proyek/docs/tokopedia-sql.pdf",
+          "video": false
+        }
+      ]
+    },
+    {
+      "id": "sate-ratu-gibcc",
+      "judul": {
+        "id": "Sate Ratu: Strategi Pertumbuhan Organik (GIBCC 2026)",
+        "en": "Sate Ratu: Organic Growth Strategy (GIBCC 2026)"
+      },
+      "ringkasan": {
+        "id": "Strategi \"Tell, Sign, Share\" agar Sate Ratu menjadi destinasi kuliner wajib di Yogyakarta.",
+        "en": "\"Tell, Sign, Share\", a strategy to make Sate Ratu a must-stop culinary destination in Yogyakarta."
+      },
+      "kategori": "Business Analysis",
+      "role": "Business Consultant",
+      "durasi": {
+        "id": "November 2026",
+        "en": "November 2026"
+      },
+      "sorotan": {
+        "id": "Semifinalis GIBCC 2026",
+        "en": "GIBCC 2026 semifinalist"
+      },
+      "nama_singkat": "Top 10",
+      "rahasia": false,
+      "ikon": "",
+      "grafik": "bar",
+      "cover": "proyek/sate-ratu-gibcc.jpg",
+      "tools": [
+        "Excel",
+        "Google Forms",
+        "Google Slides",
+        "Survey",
+        "TAM–SAM–SOM",
+        "Funnel Analysis"
+      ],
+      "konteks": {
+        "id": "Sate Ratu ingin lebih dikenal wisatawan dan Gen Z di Yogyakarta tanpa menambah menu, memberi diskon, atau memakai influencer berbayar.",
+        "en": "Sate Ratu wanted to be known by tourists and Gen Z in Yogyakarta without new menus, discounts, or paid influencers."
+      },
+      "data": {
+        "id": "Survei 51 responden, market sizing TAM–SAM–SOM, serta analisis customer journey, funnel, dan kompetitor.",
+        "en": "A 51-respondent survey, TAM–SAM–SOM market sizing, and customer journey, funnel, and competitor analysis."
+      },
+      "kontribusi": {
+        "id": [
+          "Menentukan segmen prioritas dengan STP (skoring 4 segmen Gen Z × wisatawan) dan menulis positioning statement",
+          "Menyusun Needs–Motivations–Barriers dan customer funnel 5 tahap untuk menemukan titik bocor pelanggan",
+          "Merangkai temuan survei, interview, dan data sekunder jadi rantai Fact → Insight → Implication",
+          "Membuat Value Proposition Canvas dan memetakan 3 akar masalah ke strategi (Insight to Strategy)",
+          "Menyusun alur komunikasi AIDA dan marketing mix 4P sesuai batasan kasus",
+          "Membuat roadmap implementasi 12 bulan (Gantt: Prepare → Pilot → Rollout) lengkap dengan PIC dan milestone",
+          "Mewawancarai owner Sate Ratu bersama tim dan membawakan 4 dari 8 pertanyaan"
+        ],
+        "en": [
+          "Prioritized target segments with STP (scoring 4 Gen Z × tourist segments) and wrote the positioning statement",
+          "Built the Needs–Motivations–Barriers table and the 5-stage customer funnel to find where customers drop off",
+          "Turned survey, interview, and secondary data into Fact → Insight → Implication chains",
+          "Created the Value Proposition Canvas and mapped the 3 root causes to strategy (Insight to Strategy)",
+          "Designed the AIDA communication path and 4P marketing mix within the case constraints",
+          "Built the 12-month implementation roadmap (Gantt: Prepare → Pilot → Rollout) with owners and milestones",
+          "Interviewed the Sate Ratu owner with the team, leading 4 of the 8 questions"
+        ]
+      },
+      "proses": {
+        "id": [
+          "Merancang dan menganalisis survei 51 responden",
+          "Menghitung TAM–SAM–SOM serta memetakan customer journey dan funnel",
+          "Analisis kompetitor untuk menemukan tiga akar masalah",
+          "Menyusun strategi \"Tell, Sign, Share\" dan anggaran tiga skenario"
+        ],
+        "en": [
+          "Designed and analyzed a 51-respondent survey",
+          "Sized TAM–SAM–SOM and mapped the customer journey and funnel",
+          "Ran competitor analysis to find three root causes",
+          "Built the \"Tell, Sign, Share\" strategy and a three-scenario budget"
+        ]
+      },
+      "hasil": [
+        {
+          "angka": {
+            "id": "18.000",
+            "en": "18,000"
+          },
+          "label": {
+            "id": "Target pelanggan baru",
+            "en": "New customer target"
+          }
+        },
+        {
+          "angka": {
+            "id": "41–55%",
+            "en": "41–55%"
+          },
+          "label": {
+            "id": "Target brand recognition",
+            "en": "Brand recognition target"
+          }
+        },
+        {
+          "angka": {
+            "id": "123,7%",
+            "en": "123.7%"
+          },
+          "label": {
+            "id": "ROI skenario base",
+            "en": "Base-case ROI"
+          }
+        }
+      ],
+      "rekomendasi": {
+        "id": "Jalankan strategi \"Tell, Sign, Share\" secara bertahap selama tiga tahun, dan ukur brand recognition secara berkala.",
+        "en": "Roll out the organic \"Tell, Sign, Share\" strategy in phases over three years and track brand recognition regularly."
+      },
+      "dokumen": [
+        {
+          "label": {
+            "id": "Website Interaktif 3D",
+            "en": "Interactive 3D Website"
+          },
+          "link": "proyek/sate-ratu-3d.html"
+        },
+        {
+          "label": {
+            "id": "Proposal Semifinal (PDF)",
+            "en": "Semifinal Proposal (PDF)"
+          },
+          "link": "proyek/docs/sate-ratu-gibcc.pdf"
+        }
+      ],
+      "galeri": [
+        {
+          "label": {
+            "id": "Issue Tree",
+            "en": "Issue Tree"
+          },
+          "gambar": "proyek/prev/sate-ratu-gibcc-1.jpg",
+          "link": "",
+          "video": false
+        },
+        {
+          "label": {
+            "id": "Customer Funnel",
+            "en": "Customer Funnel"
+          },
+          "gambar": "proyek/prev/sate-ratu-gibcc-2.jpg",
+          "link": "",
+          "video": false
+        },
+        {
+          "label": {
+            "id": "Payoff Matrix",
+            "en": "Payoff Matrix"
+          },
+          "gambar": "proyek/prev/sate-ratu-gibcc-3.jpg",
+          "link": "",
+          "video": false
+        }
+      ]
+    },
+    {
+      "id": "agrinexa",
+      "judul": {
+        "id": "AgriNexa: Platform Agribisnis Digital",
+        "en": "AgriNexa: Digital Agribusiness Platform"
+      },
+      "ringkasan": {
+        "id": "Konsep platform yang memudahkan calon agripreneur dan petani mendapatkan edukasi, data pasar, serta akses ke pembeli dan pemasok.",
+        "en": "A platform concept helping aspiring agripreneurs and farmers access education, market data, and buyer–supplier connections."
+      },
+      "kategori": "Business Analysis",
+      "role": "Business Analyst",
+      "durasi": {
+        "id": "November 2026",
+        "en": "November 2026"
+      },
+      "sorotan": {
+        "id": "Finalis BINUS Business Idea Competition",
+        "en": "BINUS Business Idea Competition finalist"
+      },
+      "nama_singkat": "Top 30",
+      "rahasia": false,
+      "ikon": "",
+      "grafik": "flow",
+      "cover": "proyek/agrinexa.jpg",
+      "tools": [
+        "Figma",
+        "Business Model",
+        "SDGs"
+      ],
+      "konteks": {
+        "id": "Calon agripreneur dan petani masih kesulitan mendapatkan edukasi, data pasar, serta akses ke pembeli dan pemasok.",
+        "en": "Aspiring agripreneurs and active farmers struggle to get education, market data, and access to buyers and suppliers."
+      },
+      "data": {
+        "id": "Riset kebutuhan agripreneur dan petani, serta keselarasan dengan SDGs 2, 8, dan 9.",
+        "en": "Research on agripreneur and farmer needs, aligned with SDGs 2, 8, and 9."
+      },
+      "kontribusi": {
+        "id": [
+          "Merancang ide bisnis AgriNexa bersama tim, termasuk mencari data dan sumber pendukung",
+          "Mendiskusikan bersama tim fitur apa saja yang masuk ke aplikasi",
+          "Mendesain seluruh flow aplikasi di Figma sampai selesai, lalu menguji prototype-nya",
+          "Menyusun anggaran beserta sumber biayanya"
+        ],
+        "en": [
+          "Shaped the AgriNexa business idea with the team, including researching supporting data and sources",
+          "Decided with the team which features would go into the app",
+          "Designed the full app flow in Figma end to end, then tested the prototype",
+          "Prepared the budget along with its cost sources"
+        ]
+      },
+      "proses": {
+        "id": [
+          "Merumuskan masalah agripreneur dan petani",
+          "Merancang framework G.R.O.W. dengan fitur AI untuk simulasi bisnis, analisis komoditas, dan monitoring tanaman",
+          "Membuat prototype aplikasi",
+          "Menyusun model bisnis"
+        ],
+        "en": [
+          "Defined the problems agripreneurs and farmers face",
+          "Designed the G.R.O.W. framework with AI features for business simulation, commodity analysis, and crop monitoring",
+          "Built an app prototype",
+          "Developed the business model"
+        ]
+      },
+      "hasil": [
+        {
+          "angka": {
+            "id": "Top 30",
+            "en": "Top 30"
+          },
+          "label": {
+            "id": "Finalis",
+            "en": "Finalist"
+          }
+        },
+        {
+          "angka": {
+            "id": "G.R.O.W.",
+            "en": "G.R.O.W."
+          },
+          "label": {
+            "id": "Framework",
+            "en": "Framework"
+          }
+        },
+        {
+          "angka": {
+            "id": "3",
+            "en": "3"
+          },
+          "label": {
+            "id": "Sumber pendapatan",
+            "en": "Revenue streams"
+          }
+        }
+      ],
+      "rekomendasi": {
+        "id": "Uji prototype bersama petani dan agripreneur sebelum dikembangkan lebih jauh.",
+        "en": "Validate the prototype with farmers and agripreneurs before further development."
+      },
+      "dokumen": [
+        {
+          "label": {
+            "id": "Prototype Figma",
+            "en": "Figma Prototype"
+          },
+          "link": "https://www.figma.com/proto/9XVlGi4zEvUA9z3GQ4bK6D/AgriNexa?node-id=5-6&scaling=scale-down"
+        },
+        {
+          "label": {
+            "id": "Video Penjelasan",
+            "en": "Explanation Video"
+          },
+          "link": "https://drive.google.com/file/d/1WSgR3Ri5qtO-R0wuAErnmM5kmRWyhMYx/view?usp=drivesdk"
+        },
+        {
+          "label": {
+            "id": "Poster (PDF)",
+            "en": "Poster (PDF)"
+          },
+          "link": "proyek/docs/agrinexa.pdf"
+        }
+      ],
+      "galeri": [
+        {
+          "label": {
+            "id": "Tampilan Aplikasi",
+            "en": "App Overview"
+          },
+          "gambar": "proyek/prev/agrinexa-1.jpg",
+          "link": "",
+          "video": false
+        },
+        {
+          "label": {
+            "id": "Framework G.R.O.W.",
+            "en": "G.R.O.W. Framework"
+          },
+          "gambar": "proyek/prev/agrinexa-2.jpg",
+          "link": "",
+          "video": false
+        },
+        {
+          "label": {
+            "id": "Poster",
+            "en": "Poster"
+          },
+          "gambar": "proyek/prev/agrinexa-3.jpg",
+          "link": "proyek/docs/agrinexa.pdf",
+          "video": false
+        },
+        {
+          "label": {
+            "id": "Video Penjelasan",
+            "en": "Explanation Video"
+          },
+          "gambar": "proyek/prev/agrinexa-4.jpg",
+          "link": "https://drive.google.com/file/d/1WSgR3Ri5qtO-R0wuAErnmM5kmRWyhMYx/view?usp=drivesdk",
+          "video": true
+        }
+      ]
+    },
+    {
+      "id": "telkomsel-be-connext",
+      "judul": {
+        "id": "Telkomsel: BE Connext (GIBCC 2026)",
+        "en": "Telkomsel: BE Connext (GIBCC 2026)"
+      },
+      "ringkasan": {
+        "id": "Ekosistem 12 bulan yang menghubungkan fresh graduate dengan pekerjaan di ekonomi AI.",
+        "en": "A 12-month ecosystem linking fresh graduates to AI-economy jobs."
+      },
+      "kategori": "Business Analysis",
+      "role": "Business Consultant",
+      "durasi": {
+        "id": "Oktober 2026",
+        "en": "October 2026"
+      },
+      "sorotan": {
+        "id": "Target penempatan kerja",
+        "en": "Job placement target"
+      },
+      "nama_singkat": "75%",
+      "rahasia": false,
+      "ikon": "",
+      "grafik": "doc",
+      "cover": "proyek/telkomsel-be-connext.jpg",
+      "tools": [
+        "Google Slides",
+        "SCQA",
+        "Issue Tree",
+        "Stakeholder Mapping"
+      ],
+      "konteks": {
+        "id": "Fresh graduate butuh waktu lama untuk dapat pekerjaan pertama, apalagi sekarang ekonomi mulai bergeser ke AI.",
+        "en": "Fresh graduates take a long time to land a first job as the economy shifts toward AI."
+      },
+      "data": {
+        "id": "Framing masalah dengan SCQA dan issue tree, serta pemetaan enam kelompok stakeholder.",
+        "en": "Problem framing with SCQA and an issue tree, plus a map of six stakeholder groups."
+      },
+      "kontribusi": {
+        "id": [
+          "Merumuskan masalah dengan SCQA: lulusan makin sulit terserap padahal kebutuhan skill AI naik, dan kebocorannya ada di antara belajar dan direkrut",
+          "Membangun MECE issue tree yang mengerucut ke 3 akar masalah: Practice, Proof, dan Connection",
+          "Memetakan tiap akar masalah ke strategi lewat Root Cause to Strategy Map (how might we → move → aset → KPI)",
+          "Menyusun North Star BE Connext dan tiga langkah solusinya: Build, Earn/Prove, Connect"
+        ],
+        "en": [
+          "Framed the problem with SCQA: graduate outcomes fall as AI skill demand rises, and the leak sits between learning and hiring",
+          "Built a MECE issue tree narrowing down to 3 root causes: Practice, Proof, and Connection",
+          "Mapped each root cause to strategy in a Root Cause to Strategy Map (how might we → move → assets → KPI)",
+          "Wrote the BE Connext North Star and its three solution moves: Build, Earn/Prove, Connect"
+        ]
+      },
+      "proses": {
+        "id": [
+          "Merumuskan masalah dengan SCQA dan issue tree",
+          "Meranking solusi berdasarkan dampak dan kelayakan",
+          "Memetakan enam kelompok stakeholder",
+          "Menyusun KPI, roadmap implementasi, dan penilaian risiko"
+        ],
+        "en": [
+          "Framed the problem with SCQA and an issue tree",
+          "Ranked solutions by impact and feasibility",
+          "Mapped six stakeholder groups",
+          "Set KPIs, an implementation roadmap, and a risk assessment"
+        ]
+      },
+      "hasil": [
+        {
+          "angka": {
+            "id": "75%",
+            "en": "75%"
+          },
+          "label": {
+            "id": "Penempatan kerja dalam 6 bulan",
+            "en": "Placement within 6 months"
+          }
+        },
+        {
+          "angka": {
+            "id": "6,5 → 3,5",
+            "en": "6.5 → 3.5"
+          },
+          "label": {
+            "id": "Bulan ke pekerjaan pertama",
+            "en": "Months to first job"
+          }
+        },
+        {
+          "angka": {
+            "id": "6",
+            "en": "6"
+          },
+          "label": {
+            "id": "Kelompok stakeholder",
+            "en": "Stakeholder groups"
+          }
+        }
+      ],
+      "rekomendasi": {
+        "id": "Mulai dari pilot bersama beberapa employer, lalu jadikan waktu hingga mendapat pekerjaan pertama sebagai KPI utama.",
+        "en": "Start with a pilot alongside a few employers and track time to first job as the main KPI."
+      },
+      "dokumen": [
+        {
+          "label": {
+            "id": "Executive Summary (PDF)",
+            "en": "Executive Summary (PDF)"
+          },
+          "link": "proyek/docs/telkomsel-be-connext.pdf"
+        }
+      ],
+      "galeri": [
+        {
+          "label": {
+            "id": "Desain Website BE Connext",
+            "en": "BE Connext Website Design"
+          },
+          "gambar": "proyek/prev/telkomsel-be-connext-1.jpg",
+          "link": "",
+          "video": false
+        },
+        {
+          "label": {
+            "id": "SCQA",
+            "en": "SCQA"
+          },
+          "gambar": "proyek/prev/telkomsel-be-connext-2.jpg",
+          "link": "",
+          "video": false
+        },
+        {
+          "label": {
+            "id": "MECE Issue Tree",
+            "en": "MECE Issue Tree"
+          },
+          "gambar": "proyek/prev/telkomsel-be-connext-3.jpg",
+          "link": "",
+          "video": false
+        },
+        {
+          "label": {
+            "id": "North Star BE Connext",
+            "en": "BE Connext North Star"
+          },
+          "gambar": "proyek/prev/telkomsel-be-connext-4.jpg",
+          "link": "",
+          "video": false
+        }
+      ]
+    },
+    {
+      "id": "pawcation",
+      "judul": {
+        "id": "Pawcation: Aplikasi Booking Pet Hotel",
+        "en": "Pawcation: Pet Hotel Booking App"
+      },
+      "ringkasan": {
+        "id": "Aplikasi booking pet hotel dengan live CCTV dan chat dengan caretaker. Saya memimpin riset pasar dan analisis kompetitor (tim 5 orang, BINUS).",
+        "en": "A pet hotel booking app with live CCTV and caretaker chat. I led market research and competitor analysis (team of 5, BINUS)."
+      },
+      "kategori": "Business Analysis",
+      "role": "CMO (Market Research & Competitor Analysis)",
+      "durasi": {
+        "id": "Oktober – Desember 2025",
+        "en": "October – December 2025"
+      },
+      "sorotan": {
+        "id": "SOM per tahun di Tangerang",
+        "en": "Annual SOM in Tangerang"
+      },
+      "nama_singkat": {
+        "id": "Rp6,95 M",
+        "en": "IDR 6.95B"
+      },
+      "rahasia": false,
+      "ikon": "",
+      "grafik": "scatter",
+      "cover": "proyek/pawcation.jpg",
+      "tools": [
+        "Figma",
+        "Google Forms",
+        "Survey",
+        "User Interview",
+        "Positioning Map",
+        "10 Keys Product & Market"
+      ],
+      "konteks": {
+        "id": "Proyek business proposal. Tantangannya, aplikasi booking pet hotel ini harus terasa lebih aman dan lebih mudah dipakai dibanding kompetitor.",
+        "en": "Business proposal project: a pet hotel booking app needed to stand out on trust and ease of use versus competitors."
+      },
+      "data": {
+        "id": "Kuesioner riset pasar, wawancara user, dan perbandingan dengan Haipet dan PetBacker.",
+        "en": "A market research questionnaire, user interviews, and a comparison with Haipet and PetBacker."
+      },
+      "kontribusi": {
+        "id": [
+          "Menyusun 10 Keys Product and Market untuk memetakan produk dan pasar Pawcation",
+          "Merancang kuesioner riset pasar untuk memahami kebutuhan pemilik hewan peliharaan",
+          "Mewawancarai user untuk mendapatkan feedback prototype, lalu mengubahnya menjadi perbaikan keterbacaan, konsistensi desain, dan kontras warna",
+          "Menulis bagian analisis kompetitor di business proposal, membandingkan Pawcation dengan Haipet dan PetBacker lewat positioning map"
+        ],
+        "en": [
+          "Built the 10 Keys Product and Market to map Pawcation's product and market",
+          "Designed the market research questionnaire to understand pet owners' needs",
+          "Interviewed users for prototype feedback, turning it into improvements in readability, design consistency, and color contrast",
+          "Wrote the competitor analysis section of the business proposal, comparing Pawcation with Haipet and PetBacker on a positioning map"
+        ]
+      },
+      "proses": {
+        "id": [
+          "Membandingkan aplikasi dengan Haipet dan PetBacker lewat positioning map",
+          "Merancang kuesioner riset pasar",
+          "Wawancara user untuk menguji prototype",
+          "Mengubah feedback menjadi perbaikan desain"
+        ],
+        "en": [
+          "Compared the app with Haipet and PetBacker on a positioning map",
+          "Designed a market research questionnaire",
+          "Interviewed users to test the prototype",
+          "Turned feedback into design improvements"
+        ]
+      },
+      "hasil": [
+        {
+          "angka": {
+            "id": "Rp13,89 T",
+            "en": "IDR 13.89T"
+          },
+          "label": {
+            "id": "TAM",
+            "en": "TAM"
+          }
+        },
+        {
+          "angka": {
+            "id": "Rp2,78 T",
+            "en": "IDR 2.78T"
+          },
+          "label": {
+            "id": "SAM (Jabodetabek)",
+            "en": "SAM (Jabodetabek)"
+          }
+        },
+        {
+          "angka": {
+            "id": "Rp6,95 M",
+            "en": "IDR 6.95B"
+          },
+          "label": {
+            "id": "SOM (Tangerang)",
+            "en": "SOM (Tangerang)"
+          }
+        }
+      ],
+      "rekomendasi": {
+        "id": "Jadikan rasa aman dan kemudahan pakai sebagai pembeda utama dari kompetitor.",
+        "en": "Lead with trust and ease of use as the main differentiators from competitors."
+      },
+      "dokumen": [
+        {
+          "label": {
+            "id": "Business Proposal (PDF)",
+            "en": "Business Proposal (PDF)"
+          },
+          "link": "proyek/docs/pawcation.pdf"
+        },
+        {
+          "label": {
+            "id": "Prototype Figma",
+            "en": "Figma Prototype"
+          },
+          "link": "https://www.figma.com/proto/YpW52yPRZLDnITGZuYLFsQ/Pawcation?node-id=0-1&t=aZAxnsPBLqRWSqJV-1"
+        }
+      ],
+      "galeri": [
+        {
+          "label": {
+            "id": "Desain Booking",
+            "en": "Booking Design"
+          },
+          "gambar": "proyek/prev/pawcation-1.jpg",
+          "link": "",
+          "video": false
+        },
+        {
+          "label": {
+            "id": "Positioning Map Kompetitor",
+            "en": "Competitor Positioning Map"
+          },
+          "gambar": "proyek/prev/pawcation-2.jpg",
+          "link": "",
+          "video": false
+        },
+        {
+          "label": {
+            "id": "TAM–SAM–SOM",
+            "en": "TAM–SAM–SOM"
+          },
+          "gambar": "proyek/prev/pawcation-3.jpg",
+          "link": "",
+          "video": false
+        },
+        {
+          "label": {
+            "id": "Fitur CCTV",
+            "en": "CCTV Feature"
+          },
+          "gambar": "proyek/prev/pawcation-4.jpg",
+          "link": "",
+          "video": false
+        }
+      ]
+    },
+    {
+      "id": "dorm-laundry",
+      "judul": {
+        "id": "Dorm Laundry: Aplikasi Laundry Terpadu untuk UMKM (PKM-KC)",
+        "en": "Dorm Laundry: Integrated Laundry App for MSMEs (PKM-KC)"
+      },
+      "ringkasan": {
+        "id": "Proyek kuliah: merancang aplikasi laundry untuk UMKM di sekitar BINUS Alam Sutera, dari ide sampai UI/UX dan presentasi. Sebagai ketua tim, saya mengatur jadwal, pembagian tugas, dan anggaran (tim 4 orang).",
+        "en": "Course project: designing a laundry app for MSMEs near BINUS Alam Sutera, from idea to UI/UX and presentation. As team lead I ran the schedule, task split, and budget (team of 4)."
+      },
+      "kategori": "Project Management",
+      "role": "Project Manager & Business Analyst",
+      "durasi": {
+        "id": "September 2025 – Januari 2026",
+        "en": "September 2025 – January 2026"
+      },
+      "sorotan": {
+        "id": "Anggota tim yang saya pimpin",
+        "en": "Team members led"
+      },
+      "nama_singkat": "4",
+      "rahasia": false,
+      "ikon": "",
+      "grafik": "flow",
+      "cover": "proyek/dorm-laundry.jpg",
+      "tools": [
+        "Notion",
+        "Google Sheets",
+        "Figma",
+        "Project Scheduling",
+        "Task Delegation",
+        "Budgeting",
+        "Quality Checklist",
+        "Interview",
+        "Use Case",
+        "ERD",
+        "Information Architecture"
+      ],
+      "konteks": {
+        "id": "Di bawah BINUS Dormitory Alam Sutera ada laundry yang masih sangat sederhana: dijaga satu orang, hanya mengandalkan mesin cuci, dan belum punya aplikasi sama sekali. Jadi pesanan, antrean, dan pembayaran semuanya diurus manual. Lewat mata kuliah Advanced Business Application Development (sekaligus proposal PKM-KC), tim kami merancang aplikasi Dorm Laundry untuk memudahkan pelanggan dan penjaga laundry, dengan fitur antar jemput, self laundry, cek status cucian, pembayaran cashless, membership, dan chatbot. Proyeknya sampai tahap UI/UX dan presentasi, jadi aplikasinya belum dibangun.",
+        "en": "A laundry under BINUS Dormitory Alam Sutera still ran in a very basic way: one person on duty, a row of washing machines, and no app at all, so orders, queues, and payments were all handled by hand. For the Advanced Business Application Development course (also written up as a PKM-KC proposal), our team designed the Dorm Laundry app to make things easier for customers and the attendant: pickup and delivery, self laundry, laundry status tracking, cashless payment, membership, and a chatbot. The project went through UI/UX and a final presentation; the app was not built or launched."
+      },
+      "data": {
+        "id": "Jadwal kegiatan dan pembagian tugas di proposal, project scheduling dan project budgeting di dokumen proyek, checklist format PKM-KC, serta hasil wawancara pekerja laundry dan 3 pelanggan.",
+        "en": "The activity schedule and task split in the proposal, project scheduling and budgeting in the project document, the PKM-KC format checklist, and interviews with laundry staff and 3 customers."
+      },
+      "kontribusi": {
+        "id": [
+          "Memimpin tim 4 orang dari ide sampai prototipe UI/UX dan presentasi akhir",
+          "Menyusun jadwal 4 bulan (9 sprint, 20 tugas) dengan penanggung jawab tiap kegiatan, dan memantaunya di Notion",
+          "Membagi tugas sesuai keahlian: diagram sistem, IA, wireframe, desain UI, PPT, dan konten media sosial",
+          "Menyusun anggaran proposal PKM-KC Rp6,99 juta sesuai batas persentase tiap pos, serta rencana biaya pengembangan Rp279,4 juta termasuk dana cadangan risiko",
+          "Mengecek kelengkapan dan format proposal dengan checklist sebelum dikumpulkan",
+          "Ikut wawancara pengguna, serta menyusun use case diagram dan use case description, ERD, data dictionary, dan gambaran implementasi Information Architecture"
+        ],
+        "en": [
+          "Led a team of 4 from idea to UI/UX prototype and final presentation",
+          "Built a 4-month schedule (9 sprints, 20 tasks) with an owner for each, and tracked it in Notion",
+          "Split tasks by strength: system diagrams, IA, wireframes, UI design, slides, and social media content",
+          "Prepared the IDR 6.99M PKM-KC proposal budget within each category limit, plus an IDR 279.4M development cost plan with a risk reserve",
+          "Checked the proposal against a format checklist before submission",
+          "Joined the user interviews and built the use case diagram and use case descriptions, ERD, data dictionary, and the Information Architecture implementation overview"
+        ]
+      },
+      "proses": {
+        "id": [
+          "Inisiasi: menentukan ide dan ruang lingkup bersama tim",
+          "Perencanaan: jadwal 4 bulan, 15 kegiatan, dan penanggung jawab di Notion",
+          "Eksekusi: wawancara, diagram sistem, IA, ERD, wireframe, dan desain UI dikerjakan paralel",
+          "Kontrol: memantau progres mingguan dan mengecek proposal dengan checklist",
+          "Penutupan: prototipe Figma, poster, dokumen akhir, dan presentasi"
+        ],
+        "en": [
+          "Initiation: set the idea and scope with the team",
+          "Planning: 4-month schedule, 15 activities, and owners in Notion",
+          "Execution: interviews, system diagrams, IA, ERD, wireframes, and UI design in parallel",
+          "Control: tracked weekly progress and checked the proposal against a checklist",
+          "Closing: Figma prototype, poster, final document, and presentation"
+        ]
+      },
+      "hasil": [
+        {
+          "angka": {
+            "id": "4 bln",
+            "en": "4 mo"
+          },
+          "label": {
+            "id": "9 sprint, 20 tugas",
+            "en": "9 sprints, 20 tasks"
+          }
+        },
+        {
+          "angka": {
+            "id": "Rp6,99 jt",
+            "en": "IDR 6.99M"
+          },
+          "label": {
+            "id": "Anggaran PKM-KC sesuai batas",
+            "en": "PKM-KC budget within limits"
+          }
+        },
+        {
+          "angka": {
+            "id": "Rp279,4 jt",
+            "en": "IDR 279.4M"
+          },
+          "label": {
+            "id": "Rencana biaya pengembangan",
+            "en": "Development cost plan"
+          }
+        }
+      ],
+      "rekomendasi": {
+        "id": "Kalau dilanjutkan, langkah pertamanya adalah MVP antar jemput dan cek status cucian, lalu uji coba di satu UMKM laundry sebelum menambah fitur lain.",
+        "en": "If continued, start with an MVP of pickup ordering and status tracking, pilot it with one laundry MSME, then add more features."
+      },
+      "dokumen": [
+        {
+          "label": {
+            "id": "Notion Workspace",
+            "en": "Notion Workspace"
+          },
+          "link": "https://app.notion.com/p/Dorm-Laundry-Semester-Ganjil-2025-2026-4292a8c4b88d812992c4d88d37fc775b"
+        },
+        {
+          "label": {
+            "id": "Prototype Figma",
+            "en": "Figma Prototype"
+          },
+          "link": "https://www.figma.com/proto/xkJVU3GOU1hd2Zm822xZLI/UI-Laundry?node-id=51-606&t=mEEDZdmaZR07C7s4-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=83%3A1330&show-proto-sidebar=1"
+        },
+        {
+          "label": {
+            "id": "Timeline (Google Sheets)",
+            "en": "Timeline (Google Sheets)"
+          },
+          "link": "https://docs.google.com/spreadsheets/d/1ZbfQj1k8y0Q_45pYGP9lC4wuRfvtD7UM9ov-JN-fNzI/edit?usp=sharing"
+        },
+        {
+          "label": {
+            "id": "Artefak Proyek",
+            "en": "Project Artifacts"
+          },
+          "link": "proyek/dorm-laundry-artifacts.html"
+        }
+      ],
+      "galeri": [
+        {
+          "label": {
+            "id": "Desain Aplikasi",
+            "en": "App Design"
+          },
+          "gambar": "proyek/prev/dorm-laundry-1.jpg",
+          "link": "",
+          "video": false
+        },
+        {
+          "label": {
+            "id": "Notion Board",
+            "en": "Notion Board"
+          },
+          "gambar": "proyek/prev/dorm-laundry-2.jpg",
+          "link": "https://app.notion.com/p/Dorm-Laundry-Semester-Ganjil-2025-2026-4292a8c4b88d812992c4d88d37fc775b",
+          "video": false
+        },
+        {
+          "label": {
+            "id": "Timeline Sprint",
+            "en": "Sprint Timeline"
+          },
+          "gambar": "proyek/prev/dorm-laundry-3.jpg",
+          "link": "https://docs.google.com/spreadsheets/d/1ZbfQj1k8y0Q_45pYGP9lC4wuRfvtD7UM9ov-JN-fNzI",
+          "video": false
+        },
+        {
+          "label": {
+            "id": "Presentasi (PPT)",
+            "en": "Presentation (PPT)"
+          },
+          "gambar": "proyek/prev/dorm-laundry-4.jpg",
+          "link": "proyek/docs/dorm-laundry-presentasi.pdf",
+          "video": false
+        }
+      ]
+    },
+    {
+      "id": "mygame-isad",
+      "judul": {
+        "id": "MyGame: Analisis & Desain Sistem Informasi",
+        "en": "MyGame: Information System Analysis & Design"
+      },
+      "ringkasan": {
+        "id": "Memodelkan sistem penjualan dan penyewaan console game dengan diagram UML (proyek tim 4 orang, BINUS).",
+        "en": "Modeling a console game sales and rental system with UML diagrams (team of 4, BINUS)."
+      },
+      "kategori": "Business Analysis",
+      "role": "System Analyst",
+      "durasi": {
+        "id": "Semester Ganjil 2024/2025",
+        "en": "Odd semester 2024/2025"
+      },
+      "sorotan": {
+        "id": "Use case dimodelkan",
+        "en": "Use cases modeled"
+      },
+      "nama_singkat": "8",
+      "rahasia": false,
+      "ikon": "",
+      "grafik": "flow",
+      "cover": "proyek/mygame-isad.jpg",
+      "tools": [
+        "UML",
+        "Visual Paradigm"
+      ],
+      "konteks": {
+        "id": "MyGame membutuhkan sistem untuk menjual dan menyewakan console game, lengkap dengan forum komunitas dan laporan sewa bulanan untuk manajer.",
+        "en": "MyGame needed a system to sell and rent console games, host a community forum, and produce monthly rental statistics for the manager."
+      },
+      "data": {
+        "id": "Kebutuhan proses bisnis MyGame untuk tiga aktor: pengguna, admin, dan manajer.",
+        "en": "MyGame's business process requirements for three actors: user, admin, and manager."
+      },
+      "kontribusi": {
+        "id": [
+          "Memodelkan 8 use case untuk pengguna dan admin: registrasi, pemesanan, penyewaan, forum, feedback, input console, dan laporan bulanan",
+          "Merancang domain model dengan 10 class dan state machine untuk alur pemesanan dan penyewaan",
+          "Menyusun matriks CRUD use case vs entity"
+        ],
+        "en": [
+          "Modeled 8 use cases for users and admins: registration, ordering, rental, forum, feedback, console input, and monthly reports",
+          "Designed a 10-class domain model and state machines for the order and rental flows",
+          "Built a use case vs entity CRUD matrix"
+        ]
+      },
+      "proses": {
+        "id": [
+          "Activity diagram end-to-end dengan swimlane pengguna, sistem, admin, dan manajer",
+          "Use case diagram dan use case description",
+          "Domain model class diagram dan state machine diagram",
+          "System sequence diagram dan matriks CRUD"
+        ],
+        "en": [
+          "End-to-end activity diagram with user, system, admin, and manager swimlanes",
+          "Use case diagram and use case descriptions",
+          "Domain model class diagram and state machine diagrams",
+          "System sequence diagrams and a CRUD matrix"
+        ]
+      },
+      "hasil": [
+        {
+          "angka": {
+            "id": "8",
+            "en": "8"
+          },
+          "label": {
+            "id": "Use case",
+            "en": "Use case"
+          }
+        },
+        {
+          "angka": {
+            "id": "10",
+            "en": "10"
+          },
+          "label": {
+            "id": "Class domain",
+            "en": "Domain classes"
+          }
+        },
+        {
+          "angka": {
+            "id": "3",
+            "en": "3"
+          },
+          "label": {
+            "id": "Aktor",
+            "en": "Actors"
+          }
+        }
+      ],
+      "rekomendasi": {
+        "id": "Model ini bisa jadi dasar untuk membangun aplikasinya, mulai dari alur pemesanan dan penyewaan.",
+        "en": "Use these models as the basis for building the app, starting with the order and rental flows."
+      },
+      "dokumen": [
+        {
+          "label": {
+            "id": "Dokumen Analisis Sistem (PDF)",
+            "en": "System Analysis Document (PDF)"
+          },
+          "link": "proyek/docs/mygame-isad.pdf"
+        }
+      ],
+      "galeri": [
+        {
+          "label": {
+            "id": "Use Case Diagram",
+            "en": "Use Case Diagram"
+          },
+          "gambar": "proyek/prev/mygame-isad-1.jpg",
+          "link": "",
+          "video": false
+        },
+        {
+          "label": {
+            "id": "Class Diagram",
+            "en": "Class Diagram"
+          },
+          "gambar": "proyek/prev/mygame-isad-2.jpg",
+          "link": "",
+          "video": false
+        },
+        {
+          "label": {
+            "id": "Matriks CRUD",
+            "en": "CRUD Matrix"
+          },
+          "gambar": "proyek/prev/mygame-isad-3.jpg",
+          "link": "",
+          "video": false
+        }
+      ]
+    }
+  ]
+}

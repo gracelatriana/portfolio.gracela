@@ -1,0 +1,397 @@
+{
+  "kategori_proyek": [
+    "Data Analysis",
+    "Business Analysis",
+    "Project Management"
+  ],
+  "grup": [
+    {
+      "nama": {
+        "id": "Analisis Data",
+        "en": "Data Analysis"
+      },
+      "tools": [
+        {
+          "nama": {
+            "id": "SQL Server",
+            "en": "SQL Server"
+          },
+          "level": "adv"
+        },
+        {
+          "nama": {
+            "id": "BigQuery",
+            "en": "BigQuery"
+          },
+          "level": "adv"
+        },
+        {
+          "nama": {
+            "id": "Microsoft Excel",
+            "en": "Microsoft Excel"
+          },
+          "level": "adv"
+        },
+        {
+          "nama": {
+            "id": "PostgreSQL",
+            "en": "PostgreSQL"
+          },
+          "level": "mid"
+        },
+        {
+          "nama": {
+            "id": "Python",
+            "en": "Python"
+          },
+          "level": "mid"
+        },
+        {
+          "nama": {
+            "id": "Jupyter",
+            "en": "Jupyter"
+          },
+          "level": "mid"
+        }
+      ]
+    },
+    {
+      "nama": {
+        "id": "Business Intelligence",
+        "en": "Business Intelligence"
+      },
+      "tools": [
+        {
+          "nama": {
+            "id": "Metabase",
+            "en": "Metabase"
+          },
+          "level": "adv"
+        },
+        {
+          "nama": {
+            "id": "Looker Studio",
+            "en": "Looker Studio"
+          },
+          "level": "adv"
+        },
+        {
+          "nama": {
+            "id": "Power BI",
+            "en": "Power BI"
+          },
+          "level": "mid"
+        },
+        {
+          "nama": {
+            "id": "Tableau",
+            "en": "Tableau"
+          },
+          "level": "mid"
+        }
+      ]
+    },
+    {
+      "nama": {
+        "id": "Business Analysis",
+        "en": "Business Analysis"
+      },
+      "tools": [
+        {
+          "nama": {
+            "id": "Requirements Gathering",
+            "en": "Requirements Gathering"
+          },
+          "level": "adv"
+        },
+        {
+          "nama": {
+            "id": "SCQA & Issue Tree",
+            "en": "SCQA & Issue Tree"
+          },
+          "level": "adv"
+        },
+        {
+          "nama": {
+            "id": "STP & Positioning",
+            "en": "STP & Positioning"
+          },
+          "level": "adv"
+        },
+        {
+          "nama": {
+            "id": "Analisis Kompetitor",
+            "en": "Competitor Analysis"
+          },
+          "level": "adv"
+        },
+        {
+          "nama": {
+            "id": "Survey Design",
+            "en": "Survey Design"
+          },
+          "level": "adv"
+        },
+        {
+          "nama": {
+            "id": "KPI Setting",
+            "en": "KPI Setting"
+          },
+          "level": "adv"
+        }
+      ]
+    },
+    {
+      "nama": {
+        "id": "Manajemen Proyek",
+        "en": "Project Management"
+      },
+      "tools": [
+        {
+          "nama": {
+            "id": "Jira",
+            "en": "Jira"
+          },
+          "level": "mid"
+        },
+        {
+          "nama": {
+            "id": "Notion",
+            "en": "Notion"
+          },
+          "level": "adv"
+        },
+        {
+          "nama": {
+            "id": "Stakeholder Management",
+            "en": "Stakeholder Management"
+          },
+          "level": "adv"
+        },
+        {
+          "nama": {
+            "id": "Change Request",
+            "en": "Change Request"
+          },
+          "level": "adv"
+        },
+        {
+          "nama": {
+            "id": "Bug Tracking",
+            "en": "Bug Tracking"
+          },
+          "level": "adv"
+        },
+        {
+          "nama": {
+            "id": "UAT",
+            "en": "UAT"
+          },
+          "level": "adv"
+        },
+        {
+          "nama": {
+            "id": "Data Migration",
+            "en": "Data Migration"
+          },
+          "level": "adv"
+        },
+        {
+          "nama": {
+            "id": "User Training",
+            "en": "User Training"
+          },
+          "level": "adv"
+        },
+        {
+          "nama": {
+            "id": "Agile / Scrum",
+            "en": "Agile / Scrum"
+          },
+          "level": "mid"
+        }
+      ]
+    },
+    {
+      "nama": {
+        "id": "AI & Pengembangan",
+        "en": "AI & Development"
+      },
+      "tools": [
+        {
+          "nama": {
+            "id": "Claude",
+            "en": "Claude"
+          },
+          "level": "adv"
+        },
+        {
+          "nama": {
+            "id": "VS Code",
+            "en": "VS Code"
+          },
+          "level": "adv"
+        },
+        {
+          "nama": {
+            "id": "GitHub",
+            "en": "GitHub"
+          },
+          "level": "adv"
+        },
+        {
+          "nama": {
+            "id": "Red Hat",
+            "en": "Red Hat"
+          },
+          "level": "mid"
+        },
+        {
+          "nama": {
+            "id": "Figma",
+            "en": "Figma"
+          },
+          "level": "adv"
+        }
+      ]
+    }
+  ],
+  "ikon": [
+    {
+      "nama": "SQL Server",
+      "url": "https://api.iconify.design/devicon/microsoftsqlserver.svg"
+    },
+    {
+      "nama": "BigQuery",
+      "url": "https://cdn.simpleicons.org/googlebigquery"
+    },
+    {
+      "nama": "Microsoft Excel",
+      "url": "https://api.iconify.design/vscode-icons/file-type-excel.svg"
+    },
+    {
+      "nama": "PostgreSQL",
+      "url": "https://api.iconify.design/logos/postgresql.svg"
+    },
+    {
+      "nama": "Python",
+      "url": "https://api.iconify.design/logos/python.svg"
+    },
+    {
+      "nama": "Jupyter",
+      "url": "https://api.iconify.design/logos/jupyter.svg"
+    },
+    {
+      "nama": "Red Hat",
+      "url": "https://api.iconify.design/logos/redhat-icon.svg"
+    },
+    {
+      "nama": "Metabase",
+      "url": "https://api.iconify.design/logos/metabase.svg"
+    },
+    {
+      "nama": "Looker Studio",
+      "url": "https://api.iconify.design/logos/looker-icon.svg"
+    },
+    {
+      "nama": "Power BI",
+      "url": "https://api.iconify.design/logos/microsoft-power-bi.svg"
+    },
+    {
+      "nama": "Tableau",
+      "url": "https://api.iconify.design/logos/tableau-icon.svg"
+    },
+    {
+      "nama": "Jira",
+      "url": "https://api.iconify.design/logos/jira.svg"
+    },
+    {
+      "nama": "Notion",
+      "url": "https://api.iconify.design/logos/notion-icon.svg"
+    },
+    {
+      "nama": "Claude",
+      "url": "https://api.iconify.design/logos/claude-icon.svg"
+    },
+    {
+      "nama": "VS Code",
+      "url": "https://api.iconify.design/logos/visual-studio-code.svg"
+    },
+    {
+      "nama": "GitHub",
+      "url": "https://api.iconify.design/logos/github-icon.svg"
+    },
+    {
+      "nama": "Figma",
+      "url": "https://api.iconify.design/logos/figma.svg"
+    },
+    {
+      "nama": "Google Forms",
+      "url": "https://cdn.simpleicons.org/googleforms/7248B9"
+    },
+    {
+      "nama": "Google Slides",
+      "url": "https://cdn.simpleicons.org/googleslides/FBBC04"
+    },
+    {
+      "nama": "Canva",
+      "url": "https://cdn.simpleicons.org/canva/00C4CC"
+    },
+    {
+      "nama": "Google Sheets",
+      "url": "https://cdn.simpleicons.org/googlesheets/34A853"
+    },
+    {
+      "nama": "Requirements Gathering",
+      "url": "https://api.iconify.design/lucide/clipboard-list.svg?color=%234A1F24"
+    },
+    {
+      "nama": "SCQA & Issue Tree",
+      "url": "https://api.iconify.design/lucide/git-branch.svg?color=%234A1F24"
+    },
+    {
+      "nama": "STP & Positioning",
+      "url": "https://api.iconify.design/lucide/target.svg?color=%234A1F24"
+    },
+    {
+      "nama": "Competitor Analysis",
+      "url": "https://api.iconify.design/lucide/search.svg?color=%234A1F24"
+    },
+    {
+      "nama": "Survey Design",
+      "url": "https://api.iconify.design/lucide/file-question.svg?color=%234A1F24"
+    },
+    {
+      "nama": "KPI Setting",
+      "url": "https://api.iconify.design/lucide/bar-chart-3.svg?color=%234A1F24"
+    },
+    {
+      "nama": "Stakeholder Management",
+      "url": "https://api.iconify.design/lucide/users.svg?color=%234A1F24"
+    },
+    {
+      "nama": "Change Request",
+      "url": "https://api.iconify.design/lucide/file-diff.svg?color=%234A1F24"
+    },
+    {
+      "nama": "Bug Tracking",
+      "url": "https://api.iconify.design/lucide/bug.svg?color=%234A1F24"
+    },
+    {
+      "nama": "UAT",
+      "url": "https://api.iconify.design/lucide/check-circle.svg?color=%234A1F24"
+    },
+    {
+      "nama": "Data Migration",
+      "url": "https://api.iconify.design/lucide/database-zap.svg?color=%234A1F24"
+    },
+    {
+      "nama": "User Training",
+      "url": "https://api.iconify.design/lucide/graduation-cap.svg?color=%234A1F24"
+    },
+    {
+      "nama": "Agile / Scrum",
+      "url": "https://api.iconify.design/lucide/repeat.svg?color=%234A1F24"
+    }
+  ]
+}

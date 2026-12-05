@@ -1,0 +1,13 @@
+{
+  "foto": "foto/foto.png",
+  "font_judul": "Instrument Serif",
+  "font_teks": "Inter",
+  "warna_latar": "#FAF7F2",
+  "warna_latar_2": "#F1EBE2",
+  "warna_kartu": "#FFFDF9",
+  "warna_teks": "#4A2525",
+  "warna_teks_pudar": "#654635",
+  "warna_aksen": "#4A2525",
+  "warna_aksen_2": "#654635",
+  "warna_garis": "#E6DACB"
+}

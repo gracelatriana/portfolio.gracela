@@ -1,0 +1,80 @@
+{
+  "pengalaman": [
+    {
+      "waktu": {
+        "id": "Juli 2026 sampai sekarang",
+        "en": "July 2026 to present"
+      },
+      "posisi": {
+        "id": "Project Management Officer Intern",
+        "en": "Project Management Officer Intern"
+      },
+      "tempat": {
+        "id": "Kalbe Farma, Corporate IT – IT Service Management",
+        "en": "Kalbe Farma, Corporate IT – IT Service Management"
+      },
+      "poin": {
+        "id": [
+          "Mengembangkan EPPM, aplikasi IT service management internal pengganti Ivanti, dengan AI-assisted development (Claude, VS Code, GitHub)",
+          "Mengelola bug-tracking log bersama QA dan supervisor IT, serta menguji ulang setiap perbaikan sampai disetujui",
+          "Mengumpulkan permintaan fitur dari user saat demo dan meeting mingguan, menilainya terhadap SOP, lalu mengimplementasikan yang disetujui",
+          "Memigrasikan data tiket dari Ivanti ke EPPM dan melatih end user menggunakan sistem baru"
+        ],
+        "en": [
+          "Developed EPPM, an in-house IT service management app replacing Ivanti, through AI-assisted development (Claude, VS Code, GitHub)",
+          "Managed a bug-tracking log with QA and IT supervisors and retested every fix until approved",
+          "Gathered feature requests from users in demos and weekly meetings, assessed them against SOPs, and implemented approved changes",
+          "Migrated ticket data from Ivanti to EPPM and trained end users on the new system"
+        ]
+      }
+    },
+    {
+      "waktu": {
+        "id": "Februari 2026 sampai Juni 2026",
+        "en": "February 2026 to June 2026"
+      },
+      "posisi": {
+        "id": "Data Analyst Intern",
+        "en": "Data Analyst Intern"
+      },
+      "tempat": {
+        "id": "Kalbe Farma, Corporate IT – IT Service Management",
+        "en": "Kalbe Farma, Corporate IT – IT Service Management"
+      },
+      "poin": {
+        "id": [
+          "Menganalisis tiket service request dan insiden dengan SQL Server Management Studio dan Excel untuk melihat tren, alasan waiting, dan performa SLA",
+          "Membangun dashboard Metabase dan laporan bulanan untuk monitoring layanan tim ITSM",
+          "Mendukung validasi data agar laporan SLA akurat dan konsisten"
+        ],
+        "en": [
+          "Analyzed IT service request and incident tickets with SQL Server Management Studio and Excel to identify trends, waiting reasons, and SLA performance",
+          "Built Metabase dashboards and monthly reports used by the ITSM team for service monitoring",
+          "Supported data validation to keep SLA reports accurate and consistent"
+        ]
+      }
+    },
+    {
+      "waktu": {
+        "id": "April 2025 sampai Januari 2026",
+        "en": "April 2025 to January 2026"
+      },
+      "posisi": {
+        "id": "Part-Time Marketing Promotion Team",
+        "en": "Part-Time Marketing Promotion Team"
+      },
+      "tempat": {
+        "id": "Bina Nusantara University",
+        "en": "Bina Nusantara University"
+      },
+      "poin": {
+        "id": [
+          "Mempresentasikan program akademik dan kehidupan kampus BINUS kepada calon mahasiswa melalui presentasi sekolah dan campus tour"
+        ],
+        "en": [
+          "Presented BINUS academic programs and student life to prospective students through school presentations and guided campus tours"
+        ]
+      }
+    }
+  ]
+}
