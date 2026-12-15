@@ -3,12 +3,12 @@
     {
       "id": "eppm-kalbe",
       "judul": {
-        "id": "EPPM: Aplikasi ITSM Pengganti Ivanti di Kalbe Farma",
-        "en": "EPPM: In-house ITSM App Replacing Ivanti at Kalbe Farma"
+        "id": "EPPM (Enterprise Project Portfolio Management) at Kalbe Farma",
+        "en": "EPPM(Enterprise Project Portfolio Management) at Kalbe Farma"
       },
       "ringkasan": {
-        "id": "Dari proyek yang awalnya kurang didukung, dalam sekitar enam bulan EPPM jadi pengganti resmi Ivanti di seluruh Kalbe Group.",
-        "en": "From a project with little initial support to the official Ivanti replacement across Kalbe Group in about six months."
+        "id": "Pengembangan dan penyempurnaan aplikasi Enterprise Project Portfolio Management (EPPM) Kalbe Farma, platform untuk mengelola dan memantau portofolio serta progres proyek perusahaan. Berkontribusi dalam melakukan testing aplikasi dan penambahan fitur berdasarkan kebutuhan bisnis dengan memanfaatkan Claude AI untuk mendukung proses pengembangan.",
+        "en": "Contributed to the development and enhancement of Kalbe Farma's Enterprise Project Portfolio Management (EPPM) application, a platform designed to manage and monitor project portfolios and progress. Involved in application testing and feature development based on business requirements, leveraging Claude AI to support the development process."
       },
       "kategori": "Project Management",
       "role": "Project Management Officer Intern",
