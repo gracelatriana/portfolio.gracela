@@ -24,8 +24,8 @@
         "Excel"
       ],
       "konteks": {
-        "id": "Kalbe Farma tadinya memakai Ivanti untuk tiket layanan IT. Tim PMO lalu membangun EPPM sebagai gantinya, tapi di awal hampir tidak ada yang mendukung. Approval BOD susah didapat karena banyak yang ragu hasilnya akan sesuai, bahkan ragu aplikasinya bisa selesai. EPPM mulai dibuat awal Juni 2026 dan hanya dikerjakan oleh tim PMO.",
-        "en": "Kalbe Farma used Ivanti for IT service tickets. The internal PMO team built EPPM to replace it, but support was scarce at first: BOD approval was hard because of doubts that it would fit or even get finished. EPPM started in early June 2026, built only by the PMO team."
+        "id": "Kalbe Farma sebelumnya menggunakan Ivanti sebagai sistem untuk mengelola tiket layanan IT. Sebagai alternatif pengganti sistem tersebut, Tim PMO menginisiasi pengembangan aplikasi internal EPPM yang mulai dikerjakan pada Mei 2026 secara mandiri oleh Tim PMO. Namun, pada tahap awal pengembangan, proyek ini menghadapi tantangan dalam memperoleh dukungan dan persetujuan dari BOD karena masih terdapat keraguan terkait kelayakan dan keberhasilan pengembangan aplikasi.",
+        "en": "Previously, Kalbe Farma used Ivanti as its system for managing IT service tickets. As an alternative to replace the existing system, the PMO Team initiated the development of an internal application called EPPM, which began in May 2026 and was independently developed by the PMO Team. However, during the early stages of development, the project faced challenges in securing support and approval from the Board of Directors (BOD) due to concerns regarding the feasibility and potential success of the application."
       },
       "data": {
         "id": "Tim PMO hanya berisi 4 orang (2 intern, 2 karyawan tetap), dengan manager yang mendukung penuh. Kami dibagi jadi dua pasang: satu intern dan mentornya menangani data input, sementara saya dan mentor saya menangani development dan testing EPPM. Tapi dalam praktiknya, kami saling bantu.",
