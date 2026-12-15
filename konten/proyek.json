@@ -114,8 +114,8 @@
         "en": "IT Service Monitoring Dashboards & Monthly Review at Kalbe Farma"
       },
       "ringkasan": {
-        "id": "Dari kebutuhan user sampai Monthly Review: mengolah data tiket menjadi dashboard, laporan SLA, dan PICAPA untuk project yang melewati deadline.",
-        "en": "From user needs to Monthly Review: turning ticket data into dashboards, SLA reports, and PICAPA for breached projects."
+        "id": "Mengolah kebutuhan pengguna dan data tiket menjadi dashboard, laporan SLA, serta pemantauan PICAPA untuk mendukung Monthly Review dan memantau proyek yang melewati tenggat waktu.",
+        "en": "Transforming user requirements and ticket data into dashboards, SLA reports, and PICAPA tracking to support monthly reviews and monitor overdue projects."
       },
       "kategori": "Data Analysis",
       "role": "Data Analyst Intern",
